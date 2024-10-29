@@ -1,0 +1,14 @@
+# neutrino Launcher Compatibility List.
+
+This page is to document the compatibility of commercially released PS2 games with this plugin, and by extinction, the neutrino back-end that it uses. Compatibility is typically similar to that of OPL, but there are enough differences that it's worth maintaining a separate list just for neutrino.
+
+Feel free to add to this list by editing this page. Please try to keep entries sorted alphabetically by title.
+Multiple devices can be listed in the `Device` column for each title. If settings for a title differ between devices or title IDs, create a second entry in the table for the same title.
+
+| Title                      |Title ID   |Works?|Device|Accurate Reads|Syncronus Reads|Unhook Syscalls|Boot Logo|Notes|
+| :-------------------------:|:---------:|:----:|:----:|:------------:|:-------------:|:-------------:|:-------:|:-----------------------------:|
+|Klanoa 2                    |SCES_503.54|✅    |HDD    | ✅           |❌             |❌             | ❌       |Accurate reads fixes audio issue.|
+|Jak & Daxter                |SCUS_971.24|✅    |HDD MX4SIO|✅        |   ❌          |✅             |  ❌        |
+|Jet X2O                     |SCUS_971.73|✅    |HDD    | ❌           |❌             |❌             | ❌       | |
+|Killzone                    |SCUS_974.02|✅    |MX4SIO | ❌           |❌             |❌             | ❌       | |
+|Whiplash                    |SLUS_206.84|✅    |HDD MX4SIO| ❌ |❌  |❌  | ❌ | |

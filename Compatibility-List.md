@@ -7,8 +7,8 @@ Multiple devices can be listed in the `Device` column for each title. If setting
 
 | Title                      |Title ID   |Works?|Device|Accurate Reads|Syncronus Reads|Unhook Syscalls|Boot Logo|Notes|
 | :-------------------------:|:---------:|:----:|:----:|:------------:|:-------------:|:-------------:|:-------:|:-----------------------------:|
-|Klanoa 2                    |SCES_503.54|✅    |HDD    | ✅           |❌             |❌             | ❌       |Accurate reads fixes audio issue.|
 |Jak & Daxter                |SCUS_971.24|✅    |HDD MX4SIO|✅         |   ❌          |✅             |  ❌      |
 |Jet X2O                     |SCUS_971.73|✅    |HDD    | ❌           |❌             |❌             | ❌       | |
 |Killzone                    |SCUS_974.02|✅    |MX4SIO | ❌           |❌             |❌             | ❌       | |
+|Klanoa 2                    |SCES_503.54|✅    |HDD    | ✅           |❌             |❌             | ❌       |Accurate reads fixes audio issue.|
 |Whiplash                    |SLUS_206.84|✅    |HDD MX4SIO| ❌        |❌             |❌             | ❌       | |

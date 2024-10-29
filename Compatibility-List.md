@@ -1,6 +1,6 @@
 # neutrino Launcher Compatibility List.
 
-This page is to document the compatibility of commercially released PS2 games with this plugin, and by extintion, the neutrino back-end that it uses. Compatibility is typically similar to that of OPL, but there are enough differences that it's worth maintaining a separate list just for neutrino.
+This page is to document the compatibility of commercially released PS2 games with this plugin, and by extension, the neutrino back-end that it uses. Compatibility is typically similar to that of OPL, but there are enough differences that it's worth maintaining a separate list just for neutrino.
 
 Feel free to add to this list by editing this page. Please try to keep entries sorted alphabetically by title.
 Multiple devices can be listed in the `Device` column for each title. If settings for a title differ between devices or title IDs, create a second entry in the table for the same title.

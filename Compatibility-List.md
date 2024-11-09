@@ -7,7 +7,9 @@ Multiple devices can be listed in the `Device` column for each title. If setting
 
 | Title                      |Title ID   |Works?|Device|Accurate Reads|Synchronous Reads|Unhook Syscalls|Boot Logo|Notes|
 | :-------------------------:|:---------:|:----:|:----:|:------------:|:-------------:|:-------------:|:-------:|:-----------------------------:|
+|Aggressive Inline           |SLUS_203.27|✅    |HDD    | ✅           |❌             |❌             | ❌       | |
 |Aggressive Inline           |SLUS_203.27|✅    |MX4SIO | ❌           |❌             |❌             | ❌       | |
+|ATV Offroad Fury 2          |SCUS_972.11|✅    |HDD    | ❌           |❌             |❌             | ❌       | |
 |Jak & Daxter                |SCUS_971.24|✅    |HDD MX4SIO|✅         |   ❌          |✅             |  ❌      |
 |Jet X2O                     |SCUS_971.73|✅    |HDD    | ❌           |❌             |❌             | ❌       | |
 |Killzone                    |SCUS_974.02|✅    |MX4SIO | ❌           |❌             |❌             | ❌       | |

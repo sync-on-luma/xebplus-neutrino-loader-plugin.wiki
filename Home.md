@@ -1,4 +1,4 @@
-# Welcome to the XEB+ neutrino Launcher wiki!
+# Welcome to the XEB+ neutrino Launcher Wiki
 
 [neutrino Launcher compatiblity list](https://github.com/sync-on-luma/xebplus-neutrino-loader-plugin/wiki/Compatibility-List)
 

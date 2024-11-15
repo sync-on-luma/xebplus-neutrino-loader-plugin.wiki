@@ -2,15 +2,15 @@ When using virtual memory cards (VMCs) with the PlayStation 2, the standard appr
 
 The purpose of this page is to document PlayStation 2 titles that can access save data that is not their own, and define groups of title IDs that should all be assigned to the same VMC according to these features. These groups are primarily intended to be used in an upcoming VMC implementation for the XEB+ neutrino Launcher plugin, but the information gathered here may be useful for other purposes. 
 
-Cross-Game save data access among PS2 games has historically been very poorly documented. As such, the information on this page is known to be incomplete, and may contain inaccuracies. Do not hesitate to make additions or changes to this page if you know any of the information presented here to be missing, incomplete, or inaccurate. You can also contribute by helping to validate the information that is already here.
+Cross-game save data access among PS2 games has historically been very poorly documented. As such, the information on this page is known to be incomplete, and may contain inaccuracies. Do not hesitate to make additions or changes to this page if you know any of the information presented here to be missing, incomplete, or inaccurate. You can also contribute by helping to validate the information that is already here.
 
 
 ## Cross-Game Groups
-Th following groups contain title IDs that must all share a common PS2 memory card in order for the cross-game feature(s) in at least one of that group's games to remain fully functional. A Cross-Game feature is defined as any feature that interacts with save data created by a different game.
+The following groups contain title IDs that must all share a common PS2 memory card in order for the cross-game feature(s) in at least one of that group's games to remain fully functional. A Cross-Game feature is defined as any feature that interacts with save data created by a different game.
   
 In general, it assumed that every title ID a game is released under has identical compatibly when it comes to cross-game features, regardless of version or region. If this turns out not to be the case for a given title or group, (such as if certain cross-game features are dependent on region) then it can be broken into multiple groups as necessary.  
 
-Please bear in mind that individual title IDs may only appear in one group each. For multi-disc games, the title IDs of all discs are listed together without distinction.
+Please note that individual title IDs may only appear in one group each. For multi-disc games, the title IDs of all discs are listed together without distinction.
 #### Group 01
 | Game Title                  |Title IDs   |Cross-Game Features                                      |
 |:--------------------------:|:-----------:|:-------------------------------------------------------:|

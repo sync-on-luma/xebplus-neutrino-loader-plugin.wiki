@@ -80,62 +80,62 @@ Please bear in mind that individual title IDs may only appear in one group each.
 |LEGO Star Wars              |SCES-53194, SLES-53194, SLUS-21083, SLPS-20423||
 |LEGO Star Wars II           |SCES-54221, SLES-54221, SLPM-66572, SLUS-21409|Import extras from LEGO Star Wars.|
 
-
+#### Group 11
 | Game Title                  |Title IDs   |Cross-Game Features                                     |
 |:--------------------------:|:-----------:|:-------------------------------------------------------:|
 |Resident Evil Outbreak      |SCES-50987, SCES-51589, SLES-51589, SLUS-20765|Unlock items purchased in RE Outbreak - File #2.|
 |Resident Evil Outbreak - File #2|SCES-53319, SLES-53319, SLUS-20984|Import save data from Resident Evil Outbreak.||
 
-#### Group 11
+#### Group 12
 | Game Title                  |Title IDs   |Cross-Game Features                                     |
 |:--------------------------:|:-----------:|:-------------------------------------------------------:|
 |Devil May Cry 3             |SLKA-25265, SLPM-65880, SLUS-20964, SCES-53038, SLES-53038||
 |Devil May Cray 3 - Special Edition|SCES-54186, SLES-54186, SLUS-21361, SLPM-74268, SLPM-66160, SLPM-74242|Load save games from Devil May Cry 3.|
 
-#### Group 12
+#### Group 13
 | Game Title                  |Title IDs   |Cross-Game Features                                     |
 |:--------------------------:|:-----------:|:-------------------------------------------------------:|
 |Suikoden Tactics            |SCES-53769, SLES-53769, SLUS-21245|Altered dialog and two extra characters unlocked if Suikoden IV save data is present.|
 |Suikoden IV                 |SCES-52913, SLES-52913, SLUS-20979||
 
-#### Group 13
+#### Group 14
 | Game Title                  |Title IDs   |Cross-Game Features                                     |
 |:--------------------------:|:-----------:|:-------------------------------------------------------:|
 |Dragon Ball Z Budokai Tenkaiachi|SCES-53200, SLES-53200, SLUS-21227||
 |Dragon Ball Z Budokai Tenkaiachi 2|SLUS-21441, SCES-54164, SLES-54164|Receive 100,000 Zenny if a DBZ Budokai Taenkaiachi save file is present.|
 
-#### Group 14
+#### Group 15
 | Game Title                  |Title IDs   |Cross-Game Features                                     |
 |:--------------------------:|:-----------:|:-------------------------------------------------------:|
 |Dragon Ball Z Budokai 2|SCES-51839, SLES-51839, SLPS-25330, SLUS-20779, SLPM-68513||
 |Dragon Ball Z Budokai 3|SCES-52730, SLES-52730, SLUS-20998, SCES-53346, SLES-53346, SLUS-21123|Unlock the Silver Membership Card if a DBZ Budokai 2 save file is present.|
 
-#### Group 15
+#### Group 16
 | Game Title                  |Title IDs   |Cross-Game Features                                     |
 |:--------------------------:|:-----------:|:-------------------------------------------------------:|
 |Growlanser II               |SLPM-62206, SLUS-20758, SLPS-20106, SLPS-20105||
 |Growlanser III              |SLPM-62207, SLPM-62208, SLUS-20759, SLPM-62440|Add characters from Growlanser II to your party if a save file is present.|
 
-#### Group 16
+#### Group 17
 | Game Title                  |Title IDs   |Cross-Game Features                                     |
 |:--------------------------:|:-----------:|:-------------------------------------------------------:|
 |Xenosaga - Episode I        |SLUS-20469, SLPS-29002, SLPS-73901, SLPS-29001, SLPS-29005, SCPS-55901, SCAJ-30001||
 |Xenosaga - Episode II       |SCAJ-20086, SLPS-25368, SCAJ-20087, SLPS-25369, SLPS-73224, SLPS-73225, SLPS-25366, SLPS-25367, SLES-82034, SLES-82035, SLUS-20892, SLUS-21133|Transfer stats and unlock bonus items if you have a completed Xenosaga I file when starting a new game.|
 |Xenosaga - Episode III      |SLUS-21389, SLUS-21417, SCAJ-20179, SLPS-25640, SCAJ-20180, SLPS-25641|Receive the Vector uniform if Xenosaga II save data is present when starting a new game.|
 
-#### Group 17
+#### Group 18
 | Game Title                  |Title IDs   |Cross-Game Features                                     |
 |:--------------------------:|:-----------:|:-------------------------------------------------------:|
 |Persona 3                   |SLES-55018, SLUS-21569, SCKA-20099, SLPM-66445||
 |Persona 3 FES               |SLES-55354, SLUS-21621, SLPM-66689, SLPM-83770|Load Persona 3 save data.|
 
-#### Group 18
+#### Group 19
 | Game Title                  |Title IDs   |Cross-Game Features                                     |
 |:--------------------------:|:-----------:|:-------------------------------------------------------:|
 |Phantasy Star Universe      |SCES-54308, SLES-54308, SLPM-66031, SLUS-21194, SLPM-74244||
 |Phantasy Star Universe: Ambition of the Illuminus|SLES-54892, SLPM-66663, SLUS-21631|Load Phantasy Star Universe save data.|
 
-#### Group 19
+#### Group 20
 | Game Title                  |Title IDs   |Cross-Game Features                                     |
 |:--------------------------:|:-----------:|:-------------------------------------------------------:|
 |Shin Megami Tensei: Digital Devil Saga|SCES-53458, SLES-53458, SLUS-20974, SCAJ-20095, SLPM-65597, SLPM-66372||

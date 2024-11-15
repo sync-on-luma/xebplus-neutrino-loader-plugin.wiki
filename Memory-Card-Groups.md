@@ -1,0 +1,167 @@
+When using virtual memory cards (VMCs) with the PlayStation 2, the standard approach is to create a fresh 8MB memory card image for each title ID that saves to a VMC. This method works well in most cases, and sidesteps a number of potential issues with using VMCs. However, there are cases where it is expected that multiple title IDs will share a single memory card. Multi-disc games are the most obvious example, but a number of single-disc titles contain features that only work if they can read save data created by other games. Any VMC implementation that wishes to maintain full compatibility with the PS2 library must account for these edge cases in it's design.
+
+The purpose of this page is to document PlayStation 2 titles that can access save data that is not their own, and define groups of title IDs that should all be assigned to the same VMC according to these features. These groups are primarily intended to be used in an upcoming VMC implementation for the XEB+ neutrino Launcher plugin, but the information gathered here may be useful for other purposes. 
+
+Cross-Game save data access among PS2 games has historically been very poorly documented. As such, the information on this page is known to be incomplete, and may contain inaccuracies. Do not hesitate to make additions or changes to this page if you know any of the information presented here to be missing, incomplete, or inaccurate. You can also contribute by helping to validate the information that is already here.
+
+
+## Cross-Game Groups
+Th following groups contain title IDs that must all share a common PS2 memory card in order for the cross-game feature(s) in at least one of that group's games to remain fully functional. A Cross-Game feature is defined as any feature that interacts with save data created by a different game.
+  
+In general, it assumed that every title ID a game is released under has identical compatibly when it comes to cross-game features, regardless of version or region. If this turns out not to be the case for a given title or group, (such as if certain cross-game features are dependent on region) then it can be broken into multiple groups as necessary.  
+
+Please bear in mind that individual title IDs may only appear in one group each. For multi-disc games, the title IDs of all discs are listed together without distinction.
+#### Group 01
+| Game Title                  |Title IDs   |Cross-Game Features                                      |
+|:--------------------------:|:-----------:|:-------------------------------------------------------:|
+|Jak-X: Combat Racing        |SCES-53286, SCUS-97429, SLES-53286|Reads save data of Ratchet Deadlocked and previous Jak games to unlock bonuses.|
+|Jak 3                      |SCED-52952, SCES-52460, SCKA-20040, SCUS-97330, SLES-52460, SCUS-97516||
+|Jak II (Renegade)          |SCPS-15021, SCPS-15057, SCES-51608, SLES-51608, SCKA-20010, SCUS-97265||
+|Jak & Daxter - The Precursor Legacy|SCES-50614, PAPX-90223, SCES-50361, SCUS-97124, SLES-50361|
+|Ratchet Deadlocked         |SCKA-20060, SCUS-97465, SCES-53285, SLES-53285, SCPS-15100, SCAJ-20157, SCPS-19321, SCPS-19328||
+
+#### Group 02
+| Game Title                  |Title IDs   |Cross-Game Features                                     |
+|:--------------------------:|:-----------:|:-------------------------------------------------------:|
+|Ratchet & Clank: Up Your Arsenal|SCES-52456, SCKA-20037, SCPS-15084, SLES-52456, SCAJ-20109, SCPS-19309|Unlock a bonus skin if Ratchet & Clank save data is present.|
+|Ratchet & Clank: Going Commando|SCKA-20011, SCPS-15056, SCPS-19317, SCUS-97268, SCUS-97513|Start the game with 5 weapons if you have a completed Ratchet & Clank save game.|
+|Ratchet & Clank             |PBPX-95516, SCED-51075, SCES-50916, SCKA-20120, SCPS-15037, SCUS-97199, SLES-50916||
+
+#### Group 03
+| Game Title                  |Title IDs   |Cross-Game Features                                     |
+|:--------------------------:|:-----------:|:-------------------------------------------------------:|
+|Secret Agent Clank          |SCES-55496, SCUS-97623|Unlock bonus skins if Ratchet & Clank: Size Matters save data is present.|
+|Ratchet & Clank: Size Matters|SCPS-15120, SCUS-97615||
+
+#### Group 04
+| Game Title                  |Title IDs   |Cross-Game Features                                     |
+|:--------------------------:|:-----------:|:-------------------------------------------------------:|
+|Gran Turismo 4              |PBPX-95601, SCAJ-30006, SCAJ-30007, SCES-51719, SCKA-30001, SCPS-17001, SCUS-97328, SLES-51719|Carry over data from GT3 and GT4 - Prologue.|
+|Gran Turismo 4 - Prologue   |PBPX-95523, PBPX-95524, SCAJ-20066, SCES-52438, SCPS-15055, SLES-52438, SCPS-19304||
+|Gran Turismo 3 - A-Spec     |PBPX-95502, SCPS-15009, SCPS-55007, SCUS-97102, SCUS-97512, SCPS-72001, PBPX-95503||
+
+#### Group 05
+| Game Title                  |Title IDs   |Cross-Game Features                                     |
+|:--------------------------:|:-----------:|:-------------------------------------------------------:|
+|Silent Hill 2               |SCES-50382, SLES-50382, SLPM-65051, SLUS-20228||
+|Silent Hill 2 - Director's Cut|SCES-51156, SLES-51156|Load save games from Silent Hill 2.|
+|Silent Hill 3               |SCES-51434, SLES-51434, SLPM-65257, SLUS-20622, SLPM-66018, SLPM-65622|Altered dialog if you have a completed Silent Hill 2 save game.|
+
+#### Group 06
+| Game Title                  |Title IDs   |Cross-Game Features                                     |
+|:--------------------------:|:-----------:|:-------------------------------------------------------:|
+|Final Fantasy X             |SCES-50490, SCES-50491, SCES-50492, SCES-50493, SCES-50494, SLES-50490, SLES-50491, SLES-50492, SLES-50493, SLES-50494, SLPS-25050, SLUS-20312, SLKA-25214, SLPM-66677, SLPM-66124, SLPM-65115, SLPM-67513, SLPS-25088||
+|Final Fantasy X-2           |SCAJ-25012, SCES-51815, SCES-51816, SCES-51817, SCES-51818, SCES-51819, SLAJ-25012, SLES-51815, SLES-51816, SLES-51817, SLES-51818, SLES-51819, SLKA-25144, SLPS-25250, SLUS-20672, SLPM-66678, SLPM-66125, SCAJ-20068, SLPM-65478|Import save data from Final Fantasy X.|
+
+#### Group 07
+| Game Title                  |Title IDs   |Cross-Game Features                                     |
+|:--------------------------:|:-----------:|:-------------------------------------------------------:|
+|Ico                         |SCAJ-20099, SCCS-40005, SCED-50844, SCES-50760, SCPS-11003, SCPS-55001, SCPS-56001, SCUS-97113, SLES-50760, SCKA-20028, SCPS-19103, SCPS-19151||
+|Shadow of the Colossus      |SCAJ-20196, SCAJ-20146, SCES-53326, SCUS-97472, SLES-53326|Aggro will have the Ico "I" on his forehead if an Ico save file is present.|
+
+#### Group 08
+| Game Title                  |Title IDs   |Cross-Game Features                                     |
+|:--------------------------:|:-----------:|:-------------------------------------------------------:|  
+|.hack//Part 1 - Infection   |SLKA-25080, SCES-52237, SLES-52237, SLUS-20267, SCPS-55029, SLPS-25121, SLPS-73230||
+|.hack//Part 2 - Mutation    |SLKA-25138, SCES-52467, SLES-52467, SLUS-20562, SLPS-73231, SCPS-55042, SLPS-25143|Import save data from .hack//Part 1|
+|.hack//Part 3 - Outbreak    |SLKA-25145, SCES-52469, SLES-52469, SLUS-20563, SCAJ-20004, SLPS-25158, SLPS-73232|Import save data from .hack//Part 2|
+|.hack//Part 4 - Quarantine  |SCES-52468, SLES-52468, SLUS-20564, SLKA-25174, SLPS-73233, SCAJ-20024, SLPS-25202|Import save data from .hack//Part 3|
+
+#### Group 09
+| Game Title                  |Title IDs   |Cross-Game Features                                     |
+|:--------------------------:|:-----------:|:-------------------------------------------------------:|  
+|.hack//G.U. Vol.1 - Rebirth |SLUS-21258, SLUS-29199, SLPS-25651, SLPS-25756, SLPS-73259, SLPS-25755|Begin the game at level 35 if a .hack//G.U. Vol.2 or Vol.3 save file is present.|
+|.hack//G.U. Vol.2 - Reminisce|SLPS-25655, SLPS-73266, SLUS-21488|Import save data from .hack//G.U. Vol.1<br>Begin the game at level 70 if a .hack//G.U. Vol.3 save file is present.|
+|.hack//G.U. Vol.3 - Redemption|SLPS-25656, SLPS-73267, SLUS-21489|Import save data from .hack//G.U. Vol.2|
+
+#### Group 10
+| Game Title                  |Title IDs   |Cross-Game Features                                     |
+|:--------------------------:|:-----------:|:-------------------------------------------------------:|
+|LEGO Star Wars              |SCES-53194, SLES-53194, SLUS-21083, SLPS-20423||
+|LEGO Star Wars II           |SCES-54221, SLES-54221, SLPM-66572, SLUS-21409|Import extras from LEGO Star Wars.|
+
+
+| Game Title                  |Title IDs   |Cross-Game Features                                     |
+|:--------------------------:|:-----------:|:-------------------------------------------------------:|
+|Resident Evil Outbreak      |SCES-50987, SCES-51589, SLES-51589, SLUS-20765|Unlock items purchased in RE Outbreak - File #2.|
+|Resident Evil Outbreak - File #2|SCES-53319, SLES-53319, SLUS-20984|Import save data from Resident Evil Outbreak.||
+
+#### Group 11
+| Game Title                  |Title IDs   |Cross-Game Features                                     |
+|:--------------------------:|:-----------:|:-------------------------------------------------------:|
+|Devil May Cry 3             |SLKA-25265, SLPM-65880, SLUS-20964, SCES-53038, SLES-53038||
+|Devil May Cray 3 - Special Edition|SCES-54186, SLES-54186, SLUS-21361, SLPM-74268, SLPM-66160, SLPM-74242|Load save games from Devil May Cry 3.|
+
+#### Group 12
+| Game Title                  |Title IDs   |Cross-Game Features                                     |
+|:--------------------------:|:-----------:|:-------------------------------------------------------:|
+|Suikoden Tactics            |SCES-53769, SLES-53769, SLUS-21245|Altered dialog and two extra characters unlocked if Suikoden IV save data is present.|
+|Suikoden IV                 |SCES-52913, SLES-52913, SLUS-20979||
+
+#### Group 13
+| Game Title                  |Title IDs   |Cross-Game Features                                     |
+|:--------------------------:|:-----------:|:-------------------------------------------------------:|
+|Dragon Ball Z Budokai Tenkaiachi|SCES-53200, SLES-53200, SLUS-21227||
+|Dragon Ball Z Budokai Tenkaiachi 2|SLUS-21441, SCES-54164, SLES-54164|Receive 100,000 Zenny if a DBZ Budokai Taenkaiachi save file is present.|
+
+#### Group 14
+| Game Title                  |Title IDs   |Cross-Game Features                                     |
+|:--------------------------:|:-----------:|:-------------------------------------------------------:|
+|Dragon Ball Z Budokai 2|SCES-51839, SLES-51839, SLPS-25330, SLUS-20779, SLPM-68513||
+|Dragon Ball Z Budokai 3|SCES-52730, SLES-52730, SLUS-20998, SCES-53346, SLES-53346, SLUS-21123|Unlock the Silver Membership Card if a DBZ Budokai 2 save file is present.|
+
+#### Group 15
+| Game Title                  |Title IDs   |Cross-Game Features                                     |
+|:--------------------------:|:-----------:|:-------------------------------------------------------:|
+|Growlanser II               |SLPM-62206, SLUS-20758, SLPS-20106, SLPS-20105||
+|Growlanser III              |SLPM-62207, SLPM-62208, SLUS-20759, SLPM-62440|Add characters from Growlanser II to your party if a save file is present.|
+
+#### Group 16
+| Game Title                  |Title IDs   |Cross-Game Features                                     |
+|:--------------------------:|:-----------:|:-------------------------------------------------------:|
+|Xenosaga - Episode I        |SLUS-20469, SLPS-29002, SLPS-73901, SLPS-29001, SLPS-29005, SCPS-55901, SCAJ-30001||
+|Xenosaga - Episode II       |SCAJ-20086, SLPS-25368, SCAJ-20087, SLPS-25369, SLPS-73224, SLPS-73225, SLPS-25366, SLPS-25367, SLES-82034, SLES-82035, SLUS-20892, SLUS-21133|Transfer stats and unlock bonus items if you have a completed Xenosaga I file when starting a new game.|
+|Xenosaga - Episode III      |SLUS-21389, SLUS-21417, SCAJ-20179, SLPS-25640, SCAJ-20180, SLPS-25641|Receive the Vector uniform if Xenosaga II save data is present when starting a new game.|
+
+#### Group 17
+| Game Title                  |Title IDs   |Cross-Game Features                                     |
+|:--------------------------:|:-----------:|:-------------------------------------------------------:|
+|Persona 3                   |SLES-55018, SLUS-21569, SCKA-20099, SLPM-66445||
+|Persona 3 FES               |SLES-55354, SLUS-21621, SLPM-66689, SLPM-83770|Load Persona 3 save data.|
+
+#### Group 18
+| Game Title                  |Title IDs   |Cross-Game Features                                     |
+|:--------------------------:|:-----------:|:-------------------------------------------------------:|
+|Phantasy Star Universe      |SCES-54308, SLES-54308, SLPM-66031, SLUS-21194, SLPM-74244||
+|Phantasy Star Universe: Ambition of the Illuminus|SLES-54892, SLPM-66663, SLUS-21631|Load Phantasy Star Universe save data.|
+
+#### Group 19
+| Game Title                  |Title IDs   |Cross-Game Features                                     |
+|:--------------------------:|:-----------:|:-------------------------------------------------------:|
+|Shin Megami Tensei: Digital Devil Saga|SCES-53458, SLES-53458, SLUS-20974, SCAJ-20095, SLPM-65597, SLPM-66372||
+|Shin Megami Tensei: Digital Devil Saga 2|SCES-54555, SLES-54555, SLUS-21152, SCAJ-20120, SLPM-65795, SLPM-66373|Unlock hard mode if you have a completed Digital Devil Saga save file.|
+
+
+## Multi-Disc Games
+The following is a list of multi-disc games that do not appear in any of the above groups. All title IDs for all discs are listed in the Title IDs field, and together form a single memory card group.
+
+
+| Game Title                                 |Title IDs    |
+|:------------------------------------------:|:-----------:|
+|Armored Core Nexus                          |SLES-82036, SLPS-25338, SCAJ-20076, SLUS-20986, SLKA-25201, SLPS-73202, SLPS-25339, SLES-82037, SLUS-21079, SLKA-25202, SCAJ-20077, SLPS-73203|
+|Ayumi Hamasaki Dome Tour 2001 - A Visual Mix|SLPM-65086, SLPM-65087|
+|Basic Studio                                |SLPS-20084, SLPS-20085|
+|Bravo Music - Chou-Meikyokuban Limited Edition|SCPS-11019, SCPS-11020|
+|Cy Girls                                    |SLES-8201, SLES-82020, SLUS-20697, SLUS-20854, SLES-82021, SLPM-65506, SLPM-65507, SLPM-65742, SLPM-65743, SLPM-65504, SLPM-65505|
+|Devil May Cry 2                             |SLES-82011, SLPM-65232, SCCS-40002, SLUS-20484, SCCS-40003, SLUS-20627, SLES-82012, SLPM-65233|
+|Dream Audition Super Hit                    |SLPS-20140, SLPS-20141|
+|The Fear                                    |SLPM-65040, SLPM-65041, SLPM-65042, SLPM-65043|
+|Grandia III                                 |SCAJ-20141, SLPM-65976, SLPM-85976, SLUS-21334, SLUS-21335|
+|Love Story                                  |SLPM-65002, SLPM-65003|
+|Metal Gear Solid 3 - Subsistance            |SLES-82042, SLES-82044, SLES-82046, SLES-82048, SLES-82050, SLES-82052, SLES-82043, SLES-82045, SLES-82047, SLES-82049, SLES-82051, SLES-82053, SLKA-25353, SLKA-25354, SLUS-21243, SLPM-66223, SLPM-66224,SLPM-66220, SLPM-66221, SLPM-66222, SLUS-21359, SLUS-21360, SLPM-66117, SLPM-66118, SLPM-66119|
+|Ryu ga Gotoku 2                             |SLPM-66602, SLKA-25280, SLKA-25281, SLPM-74301|
+|Shadow Hearts - Covenant                    |SLES-82030, SLES-82031, SLUS-21041, SLUS-21044|
+|Onimusha - Dawn of Dreams                   |SLES-82038, SLES-82039, SLUS-21180, SLUS-21362, SCKA-20086, SCKA-20087, SLPM-66275, SLPM-66276, SLPM-74251, SLPM-74232|
+|Shin Sangoku Musou 5 Special                |SLAJ-25104, SLAJ-25105, SLPM-55082, SLPM-74286|
+|Star Ocean 3 - Till the End of Time         |SCPS-55019, SLES-82028, SLES-82029, SLUS-20488, SLUS-20891, SLPM-66478, SLPM-66479, SCAJ-20070, SLPM-65438, SLPM-65439, SLPM-65209|
+|Stepping Selection                          |SLPS-20018, SLPS-20019|

@@ -6,7 +6,7 @@ Cross-game save data access among PS2 games has historically been very poorly do
 
 
 ## Cross-Game Groups
-The following groups contain title IDs that must all share a common PS2 memory card in order for the cross-game feature(s) in at least one of that group's games to remain fully functional. A Cross-Game feature is defined as any feature that interacts with save data created by a different game.
+The following groups contain title IDs that must all share a common PS2 memory card, in order for the cross-game feature(s) of at least one game within that group to remain fully functional. A Cross-Game feature is defined as any feature that interacts with save data created by a different game.
   
 In general, it assumed that every title ID a game is released under has identical compatibly when it comes to cross-game features, regardless of version or region. If this turns out not to be the case for a given title or group, (such as if certain cross-game features are dependent on region) then it can be broken into multiple groups as necessary.  
 

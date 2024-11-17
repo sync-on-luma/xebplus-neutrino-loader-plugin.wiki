@@ -10,6 +10,7 @@ Multiple devices can be listed in the `Device` column for each title. If setting
 |Aggressive Inline           |SLUS_203.27|✅    |HDD    | ✅           |❌             |❌             | ❌       | |
 |Aggressive Inline           |SLUS_203.27|✅    |MX4SIO | ❌           |❌             |❌             | ❌       | |
 |ATV Offroad Fury 2          |SCUS_972.11|✅    |HDD, UDPBD| ❌         |❌             |❌             | ❌       | |
+|God of War                  |SCUS_973.99|✅    |UDPBD  | ❌         |❌             |❌             | ❌       | |
 |Jak & Daxter                |SCUS_971.24|✅    |HDD MX4SIO|✅         |   ❌          |✅             |  ❌      |
 |Jak-X: Combat Racing        |SCUS_974.29|✅    |HDD    |❌            |   ❌          |❌            |  ❌      |
 |Jet X2O                     |SCUS_971.73|✅    |HDD    | ❌           |❌             |❌             | ❌       | |
@@ -18,4 +19,4 @@ Multiple devices can be listed in the `Device` column for each title. If setting
 |Pac-Man World 2             |SLUS_202.24|✅    |MX4SIO | ❌           |❌             |❌             | ❌       | |
 |Ratchet & Clank             |SCUS_971.99|✅    |HDD    |✅            |   ❌          |✅             |  ❌      |
 |Whiplash                    |SLUS_206.84|✅    |HDD MX4SIO| ❌        |❌             |❌             | ❌       | |
-|WRC World Rally Championship|SCES_501.39|✅    |UDPBD| ❌        |❌             |❌             | ❌       | |
+|WRC: World Rally Championship|SCES_501.39|✅   |UDPBD  | ❌           |❌             |❌             | ❌       | |

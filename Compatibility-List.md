@@ -18,3 +18,4 @@ Multiple devices can be listed in the `Device` column for each title. If setting
 |Pac-Man World 2             |SLUS_202.24|✅    |MX4SIO | ❌           |❌             |❌             | ❌       | |
 |Ratchet & Clank             |SCUS_971.99|✅    |HDD    |✅            |   ❌          |✅             |  ❌      |
 |Whiplash                    |SLUS_206.84|✅    |HDD MX4SIO| ❌        |❌             |❌             | ❌       | |
+|WRC World Rally Championship|SCES_501.39|✅    |UDPBD| ❌        |❌             |❌             | ❌       | |

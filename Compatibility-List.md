@@ -11,6 +11,7 @@ Multiple devices and title IDs can be listed in their respective columns for eac
 |Aggressive Inline           |SLUS_203.27|✅    |MX4SIO USB| ❌           |❌             |❌             | ❌       | |
 |ATV Offroad Fury 2          |SCUS_972.11|✅    |HDD UDPBD| ❌         |❌             |❌             | ❌       | |
 |Bloody Roar 3               |SLUS_202.12|✅    |HDD    | ❌         |❌             |❌             | ❌       | |
+|Capcom vs SNK 2             |SLUS_202.46|✅    |UDPBD  | ❌          |❌             |❌             | ❌       | |
 |God of War                  |SCUS_973.99|✅    |UDPBD  | ❌         |❌             |❌             | ❌       | |
 |Jak & Daxter                |SCUS_971.24|✅    |HDD MX4SIO|✅         |   ❌          |✅             |  ❌      |
 |Jak-X: Combat Racing        |SCUS_974.29|✅    |HDD    |❌            |   ❌          |❌            |  ❌      |

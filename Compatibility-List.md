@@ -3,13 +3,14 @@
 This page is to document the compatibility of commercially released PS2 games with this plugin, and by extension, the neutrino back-end that it uses. Compatibility is typically similar to that of OPL, but there are enough differences that it's worth maintaining a separate list just for neutrino.
 
 Feel free to add to this list by editing this page. Please try to keep entries sorted alphabetically by title.
-Multiple devices can be listed in the `Device` column for each title. If settings for a title differ between devices or title IDs, create a second entry in the table for the same title.
+Multiple devices and title IDs can be listed in their respective columns for each title. If settings for a title differ between devices or title IDs, create a second entry in the table for the same title.
 
 | Title                      |Title ID   |Works?|Device|Accurate Reads|Synchronous Reads|Unhook Syscalls|Boot Logo|Notes|
 | :-------------------------:|:---------:|:----:|:----:|:------------:|:-------------:|:-------------:|:-------:|:-----------------------------:|
 |Aggressive Inline           |SLUS_203.27|✅    |HDD    | ✅           |❌             |❌             | ❌       | |
-|Aggressive Inline           |SLUS_203.27|✅    |MX4SIO | ❌           |❌             |❌             | ❌       | |
-|ATV Offroad Fury 2          |SCUS_972.11|✅    |HDD, UDPBD| ❌         |❌             |❌             | ❌       | |
+|Aggressive Inline           |SLUS_203.27|✅    |MX4SIO USB| ❌           |❌             |❌             | ❌       | |
+|ATV Offroad Fury 2          |SCUS_972.11|✅    |HDD UDPBD| ❌         |❌             |❌             | ❌       | |
+|Bloody Roar 3               |SLUS_202.12|✅    |HDD    | ❌         |❌             |❌             | ❌       | |
 |God of War                  |SCUS_973.99|✅    |UDPBD  | ❌         |❌             |❌             | ❌       | |
 |Jak & Daxter                |SCUS_971.24|✅    |HDD MX4SIO|✅         |   ❌          |✅             |  ❌      |
 |Jak-X: Combat Racing        |SCUS_974.29|✅    |HDD    |❌            |   ❌          |❌            |  ❌      |

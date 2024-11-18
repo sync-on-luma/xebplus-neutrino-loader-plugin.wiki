@@ -141,6 +141,20 @@ Please note that individual title IDs may only appear in one group each. For mul
 |Shin Megami Tensei: Digital Devil Saga|SCES-53458, SLES-53458, SLUS-20974, SCAJ-20095, SLPM-65597, SLPM-66372||
 |Shin Megami Tensei: Digital Devil Saga 2|SCES-54555, SLES-54555, SLUS-21152, SCAJ-20120, SLPM-65795, SLPM-66373|Unlock hard mode if you have a completed Digital Devil Saga save file.|
 
+#### Group 21
+Only the Japanese regional versions of Dance Dance Revolution have cross game save data features. Unlocking requires going to the settings of each game and selecting System Data Support. There are no known bonuses for having a previous game's save file, just the ability to unlock everything. For more information, see [JP DDR CS System Data Support](https://remywiki.com/JP_DDR_CS_System_Data_Support).
+| Game Title                  |Title IDs   |Cross-Game Features                                     |
+|:--------------------------:|:-----------:|:-------------------------------------------------------:|
+|DDRMAX: Dance Dance Revolution 6th MIX|SLPM-62154||
+|DDRMAX2: Dance Dance Revolution 7th MIX|SLPM-65277|Modifies the DDRMAX save file so all content is unlocked.|
+|Dance Dance Revolution EXTREME|SLPM-65358|Modifies the DDRMAX2 save file so all content is unlocked.|
+|Dance Dance Revolution Party Collection|SLPM-62427|Modifies DDRMAX, MAX2, or EXTREME save data to unlock all content.|
+|DDR FESTIVAL|SLPM-65775|Modifies DDR Party Collection save data to unlock all content.|
+|DDR STRIKE|SLPM-66242|Modifies DDR FESTIVAL save data to unlock all content.|
+|DanceDanceRevolution SuperNOVA|SLPM-66609|Modifies DDR STRIKE save data to unlock almost all content.|
+|DanceDanceRevolution SuperNOVA 2|SLPM-66930|Modifies SuperNOVA save data to unlock almost all content.|
+|DanceDanceRevolution X|SLPM-55090|Modifies SuperNOVA 2 save data to unlock almost all content.|
+
 
 ## Multi-Disc Games
 The following is a list of multi-disc games that do not appear in any of the above groups. All title IDs for all discs are listed in the Title IDs field, and together form a single memory card group.
@@ -151,6 +165,7 @@ The following is a list of multi-disc games that do not appear in any of the abo
 |Armored Core Nexus                          |SLES-82036, SLPS-25338, SCAJ-20076, SLUS-20986, SLKA-25201, SLPS-73202, SLPS-25339, SLES-82037, SLUS-21079, SLKA-25202, SCAJ-20077, SLPS-73203|
 |Ayumi Hamasaki Dome Tour 2001 - A Visual Mix|SLPM-65086, SLPM-65087|
 |Basic Studio                                |SLPS-20084, SLPS-20085|
+|beatmania IIDX 16 EMPRESS + PREMIUM BEST|SLPM-55221, SLPM-55222|
 |Bravo Music - Chou-Meikyokuban Limited Edition|SCPS-11019, SCPS-11020|
 |Cy Girls                                    |SLES-8201, SLES-82020, SLUS-20697, SLUS-20854, SLES-82021, SLPM-65506, SLPM-65507, SLPM-65742, SLPM-65743, SLPM-65504, SLPM-65505|
 |Devil May Cry 2                             |SLES-82011, SLPM-65232, SCCS-40002, SLUS-20484, SCCS-40003, SLUS-20627, SLES-82012, SLPM-65233|

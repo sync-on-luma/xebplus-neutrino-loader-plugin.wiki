@@ -14,6 +14,8 @@ Multiple devices and title IDs can be listed in their respective columns for eac
 |Capcom vs SNK 2             |SLUS_202.46|✅    |UDPBD  | ❌          |❌             |❌             | ❌       | |
 |Dragon Ball Z Budokai Tenkaiachi 3|SLES_549.43|✅    |UDPBD  | ❌          |❌             |❌             | ❌       | |
 |God of War                  |SCUS_973.99|✅    |UDPBD  | ❌         |❌             |❌             | ❌       | |
+|Grand Theft Auto III        |SLUS_200.62|✅    |UDPBD  | ❌         |❌             |❌             | ❌       | |
+|Gran Turismo 3: A-Spec      |PBPX_955.03|❌    |UDPBD  | ❌         |❌             |❌             | ❌       |Can't reach main menu even with various settings|
 |Jak & Daxter                |SCUS_971.24|✅    |HDD MX4SIO|✅         |   ❌          |✅             |  ❌      |
 |Jak-X: Combat Racing        |SCUS_974.29|✅    |HDD    |❌            |   ❌          |❌            |  ❌      |
 |Jet X2O                     |SCUS_971.73|✅    |HDD    | ❌           |❌             |❌             | ❌       | |
@@ -22,5 +24,6 @@ Multiple devices and title IDs can be listed in their respective columns for eac
 |Klonoa 2                    |SCES_503.54|✅    |HDD    | ✅           |❌             |❌             | ❌       |Accurate reads fixes audio issue.|
 |Pac-Man World 2             |SLUS_202.24|✅    |MX4SIO | ❌           |❌             |❌             | ❌       | |
 |Ratchet & Clank             |SCUS_971.99|✅    |HDD    |✅            |   ❌          |✅             |  ❌      |
+|Shadow of the Colossus      |SCUS_974.72|✅    |UDPBD  | ❌         |❌             |❌             | ❌       | |
 |Whiplash                    |SLUS_206.84|✅    |HDD MX4SIO| ❌        |❌             |❌             | ❌       | |
 |WRC: World Rally Championship|SCES_501.39|✅   |UDPBD  | ❌           |❌             |❌             | ❌       | |

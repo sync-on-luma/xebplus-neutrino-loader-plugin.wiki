@@ -155,6 +155,13 @@ Only the Japanese regional versions of Dance Dance Revolution have cross game sa
 |DanceDanceRevolution SuperNOVA 2|SLPM-66930|Modifies SuperNOVA save data to unlock almost all content.|
 |DanceDanceRevolution X|SLPM-55090|Modifies SuperNOVA 2 save data to unlock almost all content.|
 
+#### Group 22
+See these videos for more details: https://www.youtube.com/watch?v=xK-peWcfcvo and https://www.youtube.com/watch?v=wNOQ7ErevX0
+| Game Title                  |Title IDs   |Cross-Game Features                                     |
+|:--------------------------:|:-----------:|:-------------------------------------------------------:|
+|ATV Offroad Fury            |SCUS-97104, SCES-50293||
+|ATV Offroad Fury 2          |SCUS-97211, SLES-51814|Unlocks the G-Ride ATV, gear, helmet, goggles, gloves, and boots if ATV Offroad Fury save data is found.|
+|ATV Offroad Fury 3          |SCUS-97405, SLES-53754|Unlocks the G-Ride ATV if ATV Offroad Fury 2 save data is found.|
 
 ## Multi-Disc Games
 The following is a list of multi-disc games that do not appear in any of the above groups. All title IDs for all discs are listed in the Title IDs field, and together form a single memory card group.

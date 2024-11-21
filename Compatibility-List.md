@@ -10,6 +10,7 @@ Multiple devices and title IDs can be listed in their respective columns for eac
 |Aggressive Inline           |SLUS_203.27|✅    |HDD    | ✅           |❌             |❌             | ❌       | |
 |Aggressive Inline           |SLUS_203.27|✅    |MX4SIO USB| ❌           |❌             |❌             | ❌       | |
 |ATV Offroad Fury 2          |SCUS_972.11|✅    |HDD UDPBD| ❌         |❌             |❌             | ❌       | |
+|ATV Offroad Fury 3          |SCUS_975.14|✅    |HDD    | ❌         |❌             |❌             | ❌       | |
 |Bloody Roar 3               |SLUS_202.12|✅    |HDD    | ❌         |❌             |❌             | ❌       | |
 |Capcom vs SNK 2             |SLUS_202.46|✅    |UDPBD  | ❌          |❌             |❌             | ❌       | |
 |Dragon Ball Z Budokai Tenkaiachi 3|SLES_549.43|✅    |UDPBD  | ❌          |❌             |❌             | ❌       | |

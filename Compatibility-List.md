@@ -14,7 +14,7 @@ Multiple devices and title IDs can be listed in their respective columns for eac
 |Bloody Roar 3               |SLUS_202.12|✅    |HDD    | ❌         |❌             |❌             | ❌       | |
 |Capcom vs SNK 2             |SLUS_202.46|✅    |UDPBD  | ❌          |❌             |❌             | ❌       | |
 |Dragon Ball Z Budokai Tenkaiachi 3|SLES_549.43| ✅      |UDPBD  | ❌          |❌             |❌             | ❌       | |
-|The Getaway                 |SCUS_974.08|✅    |HDD    | ❌         |❌             |❌             | ❌       | |
+|The Getaway                 |SCUS_971.33|✅    |HDD    | ❌         |❌             |❌             | ❌       | |
 |God of War                  |SCUS_973.99|✅    |UDPBD  | ❌         |❌             |❌             | ❌       | |
 |Grand Theft Auto III        |SLUS_200.62 SLES_507.93|✅    |HDD UDPBD|  ❌         |❌             |❌             | ❌       | |
 |Gran Turismo 3: A-Spec      |PBPX_955.03|❌    |UDPBD  | ❌         |❌             |❌             | ❌       |Can't reach main menu even with various settings|

@@ -11,6 +11,7 @@ Multiple devices and title IDs can be listed in their respective columns for eac
 |Aggressive Inline           |SLUS_203.27|✅    |MX4SIO USB| ❌           |❌             |❌             | ❌       | |
 |ATV Offroad Fury 2          |SCUS_972.11|✅    |HDD UDPBD| ❌         |❌             |❌             | ❌       | |
 |ATV Offroad Fury 3          |SCUS_975.14|✅    |HDD    | ❌         |❌             |❌             | ❌       | |
+|Auto Modellista             |SLUS_206.42|✅    |UDPBD  | ❌         |❌             |❌             | ❌       | |
 |Bloody Roar 3               |SLUS_202.12|✅    |HDD    | ❌         |❌             |❌             | ❌       | |
 |Capcom vs SNK 2             |SLUS_202.46|✅    |UDPBD  | ❌          |❌             |❌             | ❌       | |
 |Dragon Ball Z Budokai Tenkaiachi 3|SLES_549.43| ✅      |UDPBD  | ❌          |❌             |❌             | ❌       | |
@@ -18,11 +19,13 @@ Multiple devices and title IDs can be listed in their respective columns for eac
 |God of War                  |SCUS_973.99|✅    |UDPBD  | ❌         |❌             |❌             | ❌       | |
 |Grand Theft Auto III        |SLUS_200.62 SLES_507.93|✅    |HDD UDPBD|  ❌         |❌             |❌             | ❌       | |
 |Gran Turismo 3: A-Spec      |PBPX_955.03|❌    |UDPBD  | ❌         |❌             |❌             | ❌       |Can't reach main menu even with various settings|
+|Gran Turismo Concept: 2002 Tokyo-Geneva|SCES_508.58|❌    |UDPBD  | ❌         |❌             |❌             | ❌       |Exact same as GT3. Needs further testing.|
 |Hyper Street Fighter II: The Anniversary Edition|SLES_524.44|✅    |UDPBD  | ❌         |❌             |❌             | ❌       | |
 |Jak & Daxter                |SCUS_971.24|✅    |HDD MX4SIO|✅         |   ❌          |✅             |  ❌      |
 |Jak-X: Combat Racing        |SCUS_974.29|✅    |HDD    |❌            |   ❌          |❌            |  ❌      |
 |Jet X2O                     |SCUS_971.73|✅    |HDD    | ❌           |❌             |❌             | ❌       | |
 |King Arthur                 |SLUS_210.46|✅    |USB    | ❌           |❌             |❌             | ❌       | |
+|Kingdom Hearts              |SLUS_203.70|✅    |UDPBD  | ❌         |❌             |❌             | ❌       | |
 |Killzone                    |SCUS_974.02|✅    |MX4SIO | ❌           |❌             |❌             | ❌       | |
 |Klonoa 2                    |SCES_503.54|✅    |HDD    | ✅           |❌             |❌             | ❌       |Accurate reads fixes audio issue.|
 |Marvel vs Capcom 2          |SLUS_204.86|✅    |UDPBD  | ❌         |❌             |❌             | ❌       | |

@@ -228,6 +228,57 @@ A number of EA Sports titles released between 2003-2004 contain a feature called
 |Madden NFL 10               |SLUS-21893   |Import custom players from NCAA Football 10.|
 |NCAA Football 10            |SLUS-21892   ||
 
+#### Group 32
+| Game Title                  |Title IDs   |Cross-Game Features                                     |
+|:--------------------------:|:-----------:|:-------------------------------------------------------:|
+|NBA 2K3                     |SCES-51340, SLAJ-25007, SLES-51340, SLPM-65269, SLUS-20476|Import players from NCAA Basketball 2k3.|
+|NCAA College Basketball 2k3 |SLUS-20538   ||
+
+#### Group 33
+| Game Title                  |Title IDs   |Cross-Game Features                                     |
+|:--------------------------:|:-----------:|:-------------------------------------------------------:|
+|NFL 2K3                     |SCES-51339, SLES-51339, SLPM-65224, SLUS-20457|Import players from NCAA Football 2k3.|
+|NCAA College Football 2k3   |SLUS-20453   ||
+
+#### Group 34
+| Game Title                  |Title IDs   |Cross-Game Features                                     |
+|:--------------------------:|:-----------:|:-------------------------------------------------------:|
+|NBA Live 2004               |SCES-52008, SLES-52008, SLPS-25297, SLUS-20755, SLPM-65666|Import draft class from NCAA March Madness 2004.|
+|NCAA March Madness 2004     |SLUS-20771   ||
+
+#### Group 35
+| Game Title                  |Title IDs   |Cross-Game Features                                     |
+|:--------------------------:|:-----------:|:-------------------------------------------------------:|
+|Dyanasty Warriors 4         |SCES-51661, SCES-51662, SCES-51663, SCES-51664, SCES-51665, SLES-51661, SLES-51662, SLES-51663, SLES-51664, SLES-51665, SLUS-20653, SLKA-25339||
+|Dynasty Warriors 4: Xtreme Legends|SCES-52171, SCES-52172, SCES-52174, SCES-52175, SLES-52171, SLES-52172, SLES-52173, SLES-52174, SLES-52175|Import save data from Dynasty Warriors 4.|
+|Dynasty Warriors 4: Empires |SCES-52591, SCES-52592, SCES-52593, SLES-52591, SLES-52592, SLES-52593, SLUS-20938, SLKA-25340, SLKA-25417|Import save data from Dynasty Warriors 4 and Xtreme Legends.|
+
+#### Group 36
+| Game Title                  |Title IDs   |Cross-Game Features                                     |
+|:--------------------------:|:-----------:|:-------------------------------------------------------:|
+|Dyanasty Warriors 5         |SCES-53339, SLES-53339, SLUS-21153||
+|Dynasty Warriors 5: Xtreme Legends|SCES-53860, SCES-53861, SCES-53862, SLES-53860, SLES-53861, SLES-53862, SLUS-21299|Import save data from Dynasty Warriors 5.|
+|Dynasty Warriors 5: Empires |SSCES-54095, SCES-54096, SCES-54097, SLES-54095, SLES-54096, SLES-54097, SLUS-21398|Import save data from Dynasty Warriors 5 and Xtreme Legends.|
+
+#### Group 37
+| Game Title                  |Title IDs   |Cross-Game Features                                     |
+|:--------------------------:|:-----------:|:-------------------------------------------------------:|
+|Samurai Warriors            |SCES-52551, SCES-52553, SCES-52555, SLUS-20878||
+|Samurai Warriors: Xtreme Legends|SLPM-62535, SLUS-21080, SLES-53002, SLES-53003, SLES-53004|Import save data from Samurai Warriors.|
+
+#### Group 38
+| Game Title                  |Title IDs   |Cross-Game Features                                     |
+|:--------------------------:|:-----------:|:-------------------------------------------------------:|
+|Samurai Warriors 2          |SCES-54340, SLES-54340, SLUS-21462, SLES-54624||
+|Samurai Warriors 2: Xtreme Legends|SLES-55108, SLUS-21726|Import save data from Samurai Warriors 2.|
+|Samurai Warriors 2: Empires |SLES-54624, SLUS-21585|Unlock extra characters and artwork if Samurai Warriors 2 save data is present.|
+
+#### Group 39
+| Game Title                  |Title IDs   |Cross-Game Features                                     |
+|:--------------------------:|:-----------:|:-------------------------------------------------------:|
+|Warriors Orochi             |SCES-54845, SLES-54845, SLUS-21662||
+|Warriors Orochi 2           |SLUS-21662, SLUS-21803|Start the game with unlocked character abilities if Warriors Orochi save data is present.|
+
 ## Multi-Disc Games
 The following is a list of multi-disc games that do not appear in any of the above groups. All title IDs for all discs are listed in the Title IDs field, and together form a single memory card group.
 

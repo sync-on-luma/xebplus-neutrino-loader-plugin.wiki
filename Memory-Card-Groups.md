@@ -163,6 +163,71 @@ See these videos for more details: https://www.youtube.com/watch?v=xK-peWcfcvo a
 |ATV Offroad Fury 2          |SCUS-97211, SLES-51814|Unlocks the G-Ride ATV, gear, helmet, goggles, gloves, and boots if ATV Offroad Fury save data is found.|
 |ATV Offroad Fury 3          |SCUS-97405, SLES-53754|Unlocks the G-Ride ATV if ATV Offroad Fury 2 save data is found.|
 
+#### Group 23
+| Game Title                  |Title IDs   |Cross-Game Features                                     |
+|:--------------------------:|:-----------:|:-------------------------------------------------------:|
+|Midnight Club 3: DUB Edition|SCES-52942, SLES-52942, SLUS-21029||
+|Midnight Club 3: DUB Edition Remix|SCES-53717, SLES-53717, SLUS-21355|Import save data from Midnight Club 3: DUB Edition.|
+
+#### Group 24
+A number of EA Sports titles released between 2003-2004 contain a feature called EA Sports Bio. This allows players to reuse the same profile and earn experience points across all supported games.
+| Game Title                  |Title IDs   |Cross-Game Features                                     |
+|:--------------------------:|:-----------:|:-------------------------------------------------------:|
+|Madden NFL 2004             |SCES-51797, SLES-51797, SLUS-20752|EA Sports Bio.<br>Import draft class from NCAA Football 2004.|
+|Madden NFL 2005             |SCES-52581, SLES-52581, SLUS-21000|EA Sports Bio.<br>Import draft class from NCAA Football 2005.|
+|Madden NFL 2005 - Collector's Edition|SLUS-21025|EA Sports Bio.<br>Import draft class from NCAA Football 2005.|
+|NCAA Football 2004          |SLUS-20719   |EA Sports Bio.|
+|NCAA Football 2005          |SLUS-20991   |EA Sports Bio.|
+|Tiger Woods PGA Tour 2004   |SCES-51887, SLES-51887, SLUS-20757|EA Sports Bio.|
+|NASCAR Thunder 2004         |SLUS_20754, SLUS_20824|EA Sports Bio.|
+|MVP Baseball   2004         |SLUS-20868   |EA Sports Bio.|
+|FIFA Soccer 2004            |SLUS-20750, SCES-51953, SCES-51963, SCES-51964, SLES-51953, SLES-51963, SLES-51964,|EA Sports Bio.|
+|Fight Night 2004            |SCES-52374, SLES-52374, SLPM-65587, SLUS-20906|EA Sports Bio.|
+|NHL 2004                    |SCES-51798, SLES-51798, SLUS-20756|EA Sports Bio.|
+
+#### Group 25
+| Game Title                  |Title IDs   |Cross-Game Features                                     |
+|:--------------------------:|:-----------:|:-------------------------------------------------------:|
+|Madden NFL 2002               |SCES_50422, SLES_50422, SLUS-20263, SLPS-25079|Import draft class from NCAA Football 2002.|
+|NCAA Football 2002            |SLUS-20241   ||
+
+#### Group 26
+| Game Title                  |Title IDs   |Cross-Game Features                                     |
+|:--------------------------:|:-----------:|:-------------------------------------------------------:|
+|Madden NFL 2003               |SCES_51154, SLES_51154, SLUS-20529, SLPS-25157|Import draft class from NCAA Football 2003.|
+|NCAA Football 2003            |SLUS-20530   ||
+
+#### Group 27
+| Game Title                  |Title IDs   |Cross-Game Features                                     |
+|:--------------------------:|:-----------:|:-------------------------------------------------------:|
+|Madden NFL 06               |SLPM-66204, SLUS-21213|Import custom players from NCAA Football 06 and NFL Street 2.|
+|NCAA Football 06            |SLUS-21214   ||
+|NFL Street 2                |SCES-52982, SLES-52982, SLUS-21118||
+
+#### Group 28
+| Game Title                  |Title IDs   |Cross-Game Features                                     |
+|:--------------------------:|:-----------:|:-------------------------------------------------------:|
+|Madden NFL 07               |SCES-54248, SLES-54248, SLPM-66600, SLUS-21476, SLUS-21477|Import custom players from NCAA Football 07.|
+|NCAA Football 07            |SLUS-21459   ||
+
+#### Group 29
+| Game Title                  |Title IDs   |Cross-Game Features                                     |
+|:--------------------------:|:-----------:|:-------------------------------------------------------:|
+|Madden NFL 08               |SLPM-66837, SLUS-21638|Import custom players from NCAA Football 08.|
+|NCAA Football 08            |SLUS-21620   ||
+
+#### Group 30
+| Game Title                  |Title IDs   |Cross-Game Features                                     |
+|:--------------------------:|:-----------:|:-------------------------------------------------------:|
+|Madden NFL 09               |SLUS-21770   |Import custom players from NCAA Football 09.|
+|NCAA Football 09            |SLUS-21752   ||
+
+#### Group 31
+| Game Title                  |Title IDs   |Cross-Game Features                                     |
+|:--------------------------:|:-----------:|:-------------------------------------------------------:|
+|Madden NFL 10               |SLUS-21893   |Import custom players from NCAA Football 10.|
+|NCAA Football 10            |SLUS-21892   ||
+
 ## Multi-Disc Games
 The following is a list of multi-disc games that do not appear in any of the above groups. All title IDs for all discs are listed in the Title IDs field, and together form a single memory card group.
 

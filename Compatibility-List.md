@@ -25,6 +25,7 @@ Multiple devices and title IDs can be listed in their respective columns for eac
 |Gran Turismo 4              |SCUS_973.28|✅    |UDPBD  | ❌         |❌             |❌             | ❌       | |
 |Gran Turismo Concept: 2002 Tokyo-Geneva|SCES_508.58|❌    |UDPBD  | ❌         |❌             |❌             | ❌       |May need DVD-DL enabled. Needs further testing.|
 |Guilty Gear XX Accent Core  |SLUS_216.52|✅    |UDPBD  | ❌         |❌             |❌             | ❌       | |
+|Harvey Birdman: Attorney at Law|SLUS_216.80|✅    |HDD  | ❌         |❌             |❌             | ❌       | |
 |Hyper Street Fighter II: The Anniversary Edition|SLES_524.44|✅    |UDPBD  | ❌         |❌             |❌             | ❌       | |
 |Jak & Daxter                |SCUS_971.24|✅    |HDD MX4SIO|✅         |   ❌          |✅             |  ❌      |
 |Jak-X: Combat Racing        |SCUS_974.29|✅    |HDD    |❌            |   ❌          |❌            |  ❌      |

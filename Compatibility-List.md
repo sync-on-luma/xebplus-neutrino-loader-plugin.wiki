@@ -42,6 +42,7 @@ Multiple devices and title IDs can be listed in their respective columns for eac
 |Outrun 2006                 |SLUS_212.74|✅    |UDPBD  | ❌         |❌             |❌             | ❌       | |
 |Pac-Man World 2             |SLUS_202.24|✅    |MX4SIO | ❌           |❌             |❌             | ❌       | |
 |Ratchet & Clank             |SCUS_971.99|✅    |HDD    |✅            |   ❌          |✅             |  ❌      |
+|Ratchet: Deadlocked         |SCUS_974.65|✅    |HDD  | ❌         |❌             |❌             | ❌       | |
 |Shadow of the Colossus      |SCUS_974.72|✅    |UDPBD  | ❌         |❌             |❌             | ❌       | |
 |Sonic Gems Collection       |SLES_533.50|✅    |UDPBD  | ❌         |❌             |❌             | ❌       | |
 |Sonic Mega Collection Plus  |SLUS_209.17|✅    |UDPBD  | ❌         |❌             |❌             | ❌       | |

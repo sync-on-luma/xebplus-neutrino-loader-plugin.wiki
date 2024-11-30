@@ -42,6 +42,7 @@ Multiple devices and title IDs can be listed in their respective columns for eac
 |Namco Museum 50th Anniversary|SLUS_202.73GH|✅ |UDPBD  | ❌         |❌             |❌             | ❌       | |
 |Outrun 2006                 |SLUS_212.74|✅    |UDPBD  | ❌         |❌             |❌             | ❌       | |
 |Pac-Man World 2             |SLUS_202.24|✅    |MX4SIO | ❌           |❌             |❌             | ❌       | |
+|Pro Evolution Soccer 2014   |SLES_556.76|✅    |UDPBD  | ❌         |❌             |❌             | ❌       | |
 |Ratchet & Clank             |SCUS_971.99|✅    |HDD    |✅            |   ❌          |✅             |  ❌      |
 |Ratchet: Deadlocked         |SCUS_974.65|✅    |HDD  | ❌         |❌             |❌             | ❌       | |
 |Shadow of the Colossus      |SCUS_974.72|✅    |UDPBD  | ❌         |❌             |❌             | ❌       | |

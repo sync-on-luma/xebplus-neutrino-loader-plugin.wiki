@@ -14,8 +14,9 @@ Multiple devices and title IDs can be listed in their respective columns for eac
 |ATV Offroad Fury 3          |SCUS_975.14|✅    |HDD    | ❌         |❌             |❌             | ❌       | |
 |Auto Modellista             |SLUS_206.42|✅    |UDPBD  | ❌         |❌             |❌             | ❌       | |
 |Bloody Roar 3               |SLUS_202.12|✅    |HDD    | ❌         |❌             |❌             | ❌       | |
-|Capcom vs SNK 2             |SLUS_202.46|✅    |UDPBD  | ❌          |❌             |❌             | ❌       | |
-|Devil May Cry               |SLUS_202.16|⚠️    |UDPBD  | ❌         |❌             |❌             | ❌       |Game sometimes crashes when using a yellow orb. Works otherwise.|
+|Capcom vs SNK 2             |SLUS_202.46|✅    |UDPBD  | ❌         |❌             |❌             | ❌       | |
+|Crazy Taxi                  |SLUS_202.02|✅    |UDPBD  | ❌         |❌             |❌             | ❌       | |
+|Devil May Cry               |SLUS_202.16|✅    |UDPBD  | ✅         |❌             |❌             | ❌       |Accurate Reads prevents crashes.|
 |Dragon Ball Z Budokai Tenkaiachi 3|SLES_549.43| ✅      |UDPBD  | ❌          |❌             |❌             | ❌       | |
 |Downhill Domination         |SCUS_971.77|✅    |UDPBD  | ❌         |❌             |❌             | ❌       | |
 |The Getaway                 |SCUS_971.33|✅    |HDD    | ❌         |❌             |❌             | ❌       | |
@@ -48,6 +49,7 @@ Multiple devices and title IDs can be listed in their respective columns for eac
 |Sonic Mega Collection Plus  |SLUS_209.17|✅    |UDPBD  | ❌         |❌             |❌             | ❌       | |
 |Sonic Unleashed             |SLUS_218.46|✅    |UDPBD  | ❌         |❌             |❌             | ❌       | |
 |Street Fighter Anniversary Collection|SLUS_209.49|✅    |UDPBD  | ❌         |❌             |❌             | ❌       | |
+|Street Fighter Alpha Anthology|SLUS_213.17|✅    |UDPBD  | ❌         |❌             |❌             | ❌       | |
 |Tekken 5                    |SLUS_210.59|✅    |UDPBD  | ❌         |❌             |❌             | ❌       | |
 |Ultimate Spider-Man         |SLUS_212.85|✅    |UDPBD  | ❌         |❌             |❌             | ❌       | |
 |Whiplash                    |SLUS_206.84|✅    |HDD MX4SIO| ❌        |❌             |❌             | ❌       | |

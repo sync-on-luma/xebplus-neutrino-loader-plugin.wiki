@@ -6,7 +6,7 @@ Cross-game save data access among PS2 games has historically been very poorly do
 
 
 ## Cross-Game Groups
-The following groups contain title IDs that must all share a common PS2 memory card, in order for the cross-game feature(s) of at least one game within that group to remain fully functional. A Cross-Game feature is defined as any feature that interacts with save data created by a different game.
+The following groups contain title IDs that must all share a common PS2 memory card in order for the cross-game feature(s) of at least one game within that group to remain fully functional. A Cross-Game feature is defined as any feature that interacts with save data created by a different game.
   
 In general, it assumed that every title ID a game is released under has identical compatibly when it comes to cross-game features, regardless of version or region. If this turns out not to be the case for a given title or group, (such as if certain cross-game features are dependent on region) then it can be broken into multiple groups as necessary.  
 
@@ -279,6 +279,24 @@ A number of EA Sports titles released between 2003-2004 contain a feature called
 |Warriors Orochi             |SCES-54845, SLES-54845, SLUS-21662||
 |Warriors Orochi 2           |SLUS-21662, SLUS-21803|Start the game with unlocked character abilities if Warriors Orochi save data is present.|
 
+#### Group 40
+| Game Title                  |Title IDs   |Cross-Game Features                                     |
+|:--------------------------:|:-----------:|:-------------------------------------------------------:|
+|Pro Evolution Soccer        |SCES-50412, SCES-50462, SLES-50412, SLES-50462||
+|Pro Evolution Soccer 2      |SLES-51114, SCES-51114||
+|Pro Evolution Soccer 3      |SCES-51912, SCES-51915, SLES-51912, SLES-51915|Import data from PES 1 & 2|
+|Pro Evolution Soccer 4      |SCES-52760, SCES-52800, SLES-52760, SLES-52800|Import data from PES 3|
+|Pro Evolution Soccer 5      |SCES-53444, SCES-53544, SCES-53545, SLES-53444, SLES-53544, SLES-53545, TLES-53544|Import data from PES 4|
+|Pro Evolution Soccer 6      |SCES-54203, SCES-54204, SCES-54360, SCES-54361, SCES-54362, SLES-54203, SLES-54204, SLES-54360, SLES-54361, SLES-54362|Import data from PES 5|
+|Pro Evolution Soccer 2008   |SLES-54913, SLUS-21685|Import data from PES 6|
+|Pro Evolution Soccer 2009   |SLES-55406, SLUS-21821|Import data from PES 2008|
+|Pro Evolution Soccer 2010   |SLES-55587   |Import data from PES 2009|
+|Pro Evolution Soccer 2011   |SLES-55636   |Import data from PES 2010|
+|Pro Evolution Soccer 2012   |SLES-55656   |Import data from PES 2011|
+|Pro Evolution Soccer 2013   |SLES-55666   |Import data from PES 2012|
+|Pro Evolution Soccer 2014   |SLES-55673   |Import data from PES 2013|
+|Pro Evolution Soccer Management|SCES-53899, SLES-53899|Import and edit data from PES 4 & 5|
+
 ## Multi-Disc Games
 The following is a list of multi-disc games that do not appear in any of the above groups. All title IDs for all discs are listed in the Title IDs field, and together form a single memory card group.
 
@@ -301,5 +319,6 @@ The following is a list of multi-disc games that do not appear in any of the abo
 |Shadow Hearts - Covenant                    |SLES-82030, SLES-82031, SLUS-21041, SLUS-21044|
 |Onimusha - Dawn of Dreams                   |SLES-82038, SLES-82039, SLUS-21180, SLUS-21362, SCKA-20086, SCKA-20087, SLPM-66275, SLPM-66276, SLPM-74251, SLPM-74232|
 |Shin Sangoku Musou 5 Special                |SLAJ-25104, SLAJ-25105, SLPM-55082, SLPM-74286|
+|Space Channel 5 - Special Edition           |SLUS-20806, SLUS-20807|
 |Star Ocean 3 - Till the End of Time         |SCPS-55019, SLES-82028, SLES-82029, SLUS-20488, SLUS-20891, SLPM-66478, SLPM-66479, SCAJ-20070, SLPM-65438, SLPM-65439, SLPM-65209|
 |Stepping Selection                          |SLPS-20018, SLPS-20019|

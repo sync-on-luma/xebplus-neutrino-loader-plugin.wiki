@@ -170,7 +170,8 @@ See these videos for more details: https://www.youtube.com/watch?v=xK-peWcfcvo a
 |Midnight Club 3: DUB Edition Remix|SCES-53717, SLES-53717, SLUS-21355|Import save data from Midnight Club 3: DUB Edition.|
 
 #### Group 24
-A number of EA Sports titles released between 2003-2004 contain a feature called EA Sports Bio. This allows players to reuse the same profile and earn experience points across all supported games.
+A number of EA Sports titles released between 2003-2004 contain a feature called EA Sports Bio. This allows players to reuse the same profile and earn experience points across all supported games.<br>
+This is a large memory card group. The total space required for all save files is 17MB, so a special condition must be created to to use a 32MB VMC image with this group. All games need to be tested to ensure they work with such a large card.
 | Game Title                  |Title IDs   |Cross-Game Features                                     |
 |:--------------------------:|:-----------:|:-------------------------------------------------------:|
 |Madden NFL 2004             |SCES-51797, SLES-51797, SLUS-20752|EA Sports Bio.<br>Import draft class from NCAA Football 2004.|
@@ -280,6 +281,7 @@ A number of EA Sports titles released between 2003-2004 contain a feature called
 |Warriors Orochi 2           |SLUS-21662, SLUS-21803|Start the game with unlocked character abilities if Warriors Orochi save data is present.|
 
 #### Group 40
+This is the single largest memory card group, both in terms of number of games and amount of data used. Each game uses an average of 1.3MB of memory card space, so a special condition must be created to to use a 32MB VMC image with this group. All games need to be tested to ensure they work with such a large card.
 | Game Title                  |Title IDs   |Cross-Game Features                                     |
 |:--------------------------:|:-----------:|:-------------------------------------------------------:|
 |Pro Evolution Soccer        |SCES-50412, SCES-50462, SLES-50412, SLES-50462||
@@ -296,6 +298,33 @@ A number of EA Sports titles released between 2003-2004 contain a feature called
 |Pro Evolution Soccer 2013   |SLES-55666   |Import data from PES 2012|
 |Pro Evolution Soccer 2014   |SLES-55673   |Import data from PES 2013|
 |Pro Evolution Soccer Management|SCES-53899, SLES-53899|Import and edit data from PES 4 & 5|
+
+#### Group 41
+| Game Title                  |Title IDs   |Cross-Game Features                                     |
+|:--------------------------:|:-----------:|:-------------------------------------------------------:|
+|Twisted Metal Black         |SCES-50360, SCUS-97101, SLES-50360||
+|War of the Monsters         |SCES-51224, SCUS-97197, SLES-51224, SLPM-65412|Unlock Sweet Tooth skin if Twisted Metal Black save file is present.|
+
+#### Group 42
+| Game Title                  |Title IDs   |Cross-Game Features                                     |
+|:--------------------------:|:-----------:|:-------------------------------------------------------:|
+|Burnout 3: Takedown         |SCES-52584, SCES-52585, SLAJ-25053, SLES-52584, SLES-52585, SLPM-65719, SLUS-21050, SLPM-65958, SLPM-66962, SLKA-25206||
+|Burnout Revenge             |SCES-53506, SCES-53507, SLES-5350, SLES-53507, SLPM-66108, SLUS-21242, SLKA-25304, SLAJ-25066, SLPM-66652, SLPM-55004|Unlock the Dominator Assassin if Burnout 3 save data is present.|
+
+#### Group 43
+| Game Title                  |Title IDs   |Cross-Game Features                                     |
+|:--------------------------:|:-----------:|:-------------------------------------------------------:|
+|Monster Hunter              |SCES-52707, SLES-52707, SLPM-65495, SLUS-20896, TLES-52707||
+|Monster Hunter G            |SLPM-74248, SLKA-25219, SLPM-65869|Unlock 4th gallery if a Monster Hunter save file that has been online is present.|
+
+#### Group 44
+Nickelodeon Cross-Save was a feature present in four Nicktoons games from 2005. The bonuses unlocked in each game are determined by the total number of other Nickelodeon Cross-Save files present.
+| Game Title                  |Title IDs   |Cross-Game Features                                     |
+|:--------------------------:|:-----------:|:-------------------------------------------------------:|
+|Barnyard                    |SCES-54376, SCKA-20096, SLES-54376, SLUS-21277|Nickelodeon Cross-Save.|
+|Tak - The Great JuJu Challenge|SCES-53418, SCES-53695, SLES-53418, SLES-53695, SLUS-21218|Nickelodeon Cross-Save.|
+|Spongebob Squarepants - Lights, Camera, PANTS!|SCES-53494, SCES-53496, SLES-53494, SLES-53496, SLUS-21252|Nickelodeon Cross-Save.|
+|Nicktoons Unite!            |SLUS-21284, SLES-53634|Nickelodeon Cross-Save.|
 
 ## Multi-Disc Games
 The following is a list of multi-disc games that do not appear in any of the above groups. All title IDs for all discs are listed in the Title IDs field, and together form a single memory card group.

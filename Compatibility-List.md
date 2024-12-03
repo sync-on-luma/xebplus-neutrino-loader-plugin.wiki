@@ -52,6 +52,7 @@ Multiple devices and title IDs can be listed in their respective columns for eac
 |Street Fighter Anniversary Collection|SLUS_209.49|✅    |UDPBD  | ❌         |❌             |❌             | ❌       | |
 |Street Fighter Alpha Anthology|SLUS_213.17|✅    |UDPBD  | ❌         |❌             |❌             | ❌       | |
 |Tekken 5                    |SLUS_210.59|✅    |UDPBD  | ❌         |❌             |❌             | ❌       | |
+|Tokyo Xtreme Racer Zero     |SLUS_201.89|✅    |UDPBD  | ✅         |✅             |✅             | ❌       | |
 |Ultimate Spider-Man         |SLUS_212.85|✅    |UDPBD  | ❌         |❌             |❌             | ❌       | |
 |Whiplash                    |SLUS_206.84|✅    |HDD MX4SIO| ❌        |❌             |❌             | ❌       | |
 |WRC: World Rally Championship|SCES_501.39|✅   |UDPBD  | ❌           |❌             |❌             | ❌       | |

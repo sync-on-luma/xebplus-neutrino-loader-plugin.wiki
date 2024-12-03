@@ -13,6 +13,7 @@ Multiple devices and title IDs can be listed in their respective columns for eac
 |ATV Offroad Fury 2          |SCUS_972.11|✅    |HDD UDPBD| ❌        |❌            |❌             | ❌       | |
 |ATV Offroad Fury 3          |SCUS_975.14|✅    |HDD    | ❌         |❌             |❌             | ❌       | |
 |Auto Modellista             |SLUS_206.42|✅    |UDPBD  | ❌         |❌             |❌             | ❌       | |
+|Black                       |SLES_538.86|✅    |UDPBD  | ❌         |❌             |❌             | ❌       | |
 |Bloody Roar 3               |SLUS_202.12|✅    |HDD    | ❌         |❌             |❌             | ❌       | |
 |Capcom vs SNK 2             |SLUS_202.46|✅    |UDPBD  | ❌         |❌             |❌             | ❌       | |
 |Crazy Taxi                  |SLUS_202.02|✅    |UDPBD  | ❌         |❌             |❌             | ❌       | |

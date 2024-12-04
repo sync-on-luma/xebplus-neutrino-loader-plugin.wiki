@@ -30,15 +30,17 @@ Multiple devices and title IDs can be listed in their respective columns for eac
 |Guilty Gear XX Accent Core  |SLUS_216.52|✅    |UDPBD  | ❌         |❌             |❌             | ❌       | |
 |Harvey Birdman: Attorney at Law|SLUS_216.80|✅    |HDD  | ❌         |❌             |❌             | ❌       | |
 |Hyper Street Fighter II: The Anniversary Edition|SLES_524.44|✅    |UDPBD  | ❌         |❌             |❌             | ❌       | |
+|Ico                         |SCES_507.60|✅    |MX4SIO    |❌            |   ❌          |❌            |  ❌      |
 |Jak & Daxter                |SCUS_971.24|✅    |HDD MX4SIO UDPBD|✅         |   ❌          |✅             |  ❌      | |
-|Jak II                      |SCUS_972.65|✅    |UDPBD  | ❌         |❌             |✅             | ❌       |Won't boot unless Unhook Syscalls is enabled.|
-|Jak 3                       |SCUS_973.30|✅    |UDPBD  | ❌         |❌             |✅             | ❌       |Won't boot unless Unhook Syscalls is enabled.|
+|Jak II                      |SCUS_972.65|✅    |UDPBD  | ❌         |❌             |✅             | ❌       ||
+|Jak 3                       |SCUS_973.30|✅    |UDPBD  | ❌         |❌             |✅             | ❌       ||
 |Jak-X: Combat Racing        |SCUS_974.29|✅    |HDD    |❌            |   ❌          |❌            |  ❌      |
 |Jet X2O                     |SCUS_971.73|✅    |HDD    | ❌           |❌             |❌             | ❌       | |
 |King Arthur                 |SLUS_210.46|✅    |USB    | ❌           |❌             |❌             | ❌       | |
-|Kingdom Hearts / Kingdom Hearts Final Mix|SLUS_203.70 SLPS_251.98|✅    |UDPBD  | ❌         |❌             |❌             | ❌       | |
+|Kingdom Hearts              |SLUS_203.70|✅    |UDPBD  | ❌         |❌             |❌             | ❌       | |
+|Kingdom Hearts Final Mix    |SLPS_251.98|✅    |UDPBD  | ❌         |❌             |❌             | ❌       | |
 |Kingdom Hearts II Final Mix |SLPM_666.75|✅    |UDPBD  | ❌         |❌             |❌             | ❌       | |
-|Kingdom Hearts: Re:Chain of Memories|SLUS_217.99|✅    |UDPBD  | ❌         |❌             |✅             | ❌       |Won't boot unless Unhook Syscalls is enabled.|
+|Kingdom Hearts: Re:Chain of Memories|SLUS_217.99|✅    |UDPBD  | ❌         |❌             |✅             | ❌       ||
 |Killzone                    |SCUS_974.02|✅    |MX4SIO | ❌           |❌             |❌             | ❌       | |
 |Klonoa 2                    |SLUS_201.52 SCES_503.54|✅    |HDD UDPBD    | ✅           |❌             |❌             | ❌       |Accurate reads fixes audio issue.|
 |Marvel vs Capcom 2          |SLUS_204.86|✅    |HDD UDPBD| ❌         |❌             |❌             | ❌       | |

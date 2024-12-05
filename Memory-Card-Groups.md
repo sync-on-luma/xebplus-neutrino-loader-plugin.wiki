@@ -66,13 +66,16 @@ Please note that individual title IDs may only appear in one group each. For mul
 |.hack//Part 2 - Mutation    |SLKA-25138, SCES-52467, SLES-52467, SLUS-20562, SLPS-73231, SCPS-55042, SLPS-25143|Import save data from .hack//Part 1|
 |.hack//Part 3 - Outbreak    |SLKA-25145, SCES-52469, SLES-52469, SLUS-20563, SCAJ-20004, SLPS-25158, SLPS-73232|Import save data from .hack//Part 2|
 |.hack//Part 4 - Quarantine  |SCES-52468, SLES-52468, SLUS-20564, SLKA-25174, SLPS-73233, SCAJ-20024, SLPS-25202|Import save data from .hack//Part 3|
+|.hack//G.U. Vol.1 - Rebirth |SLUS-21258, SLUS-29199, SLPS-25651, SLPS-25756, SLPS-73259, SLPS-25755|Receive bonus e-mails if a previous .hack or .hack//frägment save file is present.<br>Begin the game at level 35 if a .hack//G.U. Vol.2 or Vol.3 save file is present.|
+|.hack//G.U. Vol.2 - Reminisce|SLPS-25655, SLPS-73266, SLUS-21488|Import save data from .hack//G.U. Vol.1<br>Begin the game at level 70 if a .hack//G.U. Vol.3 save file is present.|
+|.hack//G.U. Vol.3 - Redemption|SLPS-25656, SLPS-73267, SLUS-21489|Import save data from .hack//G.U. Vol.2|
+|.hack//frägment             |SLPS-25527   ||
 
 #### Group 09
 | Game Title                  |Title IDs   |Cross-Game Features                                     |
 |:--------------------------:|:-----------:|:-------------------------------------------------------:|  
-|.hack//G.U. Vol.1 - Rebirth |SLUS-21258, SLUS-29199, SLPS-25651, SLPS-25756, SLPS-73259, SLPS-25755|Begin the game at level 35 if a .hack//G.U. Vol.2 or Vol.3 save file is present.|
-|.hack//G.U. Vol.2 - Reminisce|SLPS-25655, SLPS-73266, SLUS-21488|Import save data from .hack//G.U. Vol.1<br>Begin the game at level 70 if a .hack//G.U. Vol.3 save file is present.|
-|.hack//G.U. Vol.3 - Redemption|SLPS-25656, SLPS-73267, SLUS-21489|Import save data from .hack//G.U. Vol.2|
+|Castlevania: Curse of Darkness|SLUS-21168, SCES-53755, SLES-53755, SLKA-25328|The Moai Statue will be at the start of the game if Lament of Innocence save data is present.|          
+|Castlevania: Lament of Innocence|SCES-52118, SLES-52118, SLPM-65444, SLUS-20733, SLKA-25082, SLPM-66325, SLPM-65406||
 
 #### Group 10
 | Game Title                  |Title IDs   |Cross-Game Features                                     |

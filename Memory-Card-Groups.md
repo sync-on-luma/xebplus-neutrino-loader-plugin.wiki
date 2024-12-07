@@ -162,9 +162,9 @@ Only the Japanese regional versions of Dance Dance Revolution have cross game sa
 See these videos for more details: https://www.youtube.com/watch?v=xK-peWcfcvo and https://www.youtube.com/watch?v=wNOQ7ErevX0
 | Game Title                  |Title IDs   |Cross-Game Features                                     |
 |:--------------------------:|:-----------:|:-------------------------------------------------------:|
-|ATV Offroad Fury            |SCUS-97104, SCES-50293||
-|ATV Offroad Fury 2          |SCUS-97211, SLES-51814|Unlocks the G-Ride ATV, gear, helmet, goggles, gloves, and boots if ATV Offroad Fury save data is found.|
-|ATV Offroad Fury 3          |SCUS-97405, SLES-53754|Unlocks the G-Ride ATV if ATV Offroad Fury 2 save data is found.|
+|ATV Offroad Fury            |SCUS-97104, SCES-50293, SLES-50293||
+|ATV Offroad Fury 2          |SCUS-97211, SLES-51814, SCUS-97510, SCUS-97369|Unlocks the G-Ride ATV, gear, helmet, goggles, gloves, and boots if ATV Offroad Fury save data is found.|
+|ATV Offroad Fury 3          |SCUS-97405, SLES-53754, SCES-53754, SCUS-97514, SLUS-97405|Unlocks the G-Ride ATV if ATV Offroad Fury 2 save data is found.|
 
 #### Group 23
 | Game Title                  |Title IDs   |Cross-Game Features                                     |

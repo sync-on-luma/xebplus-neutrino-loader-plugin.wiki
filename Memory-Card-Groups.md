@@ -69,7 +69,7 @@ Please note that individual title IDs may only appear in one group each. For mul
 |.hack//G.U. Vol.1 - Rebirth |SLUS-21258, SLUS-29199, SLPS-25651, SLPS-25756, SLPS-73259, SLPS-25755|Receive bonus e-mails if a previous .hack or .hack//frägment save file is present.<br>Begin the game at level 35 if a .hack//G.U. Vol.2 or Vol.3 save file is present.|
 |.hack//G.U. Vol.2 - Reminisce|SLPS-25655, SLPS-73266, SLUS-21488|Import save data from .hack//G.U. Vol.1<br>Begin the game at level 70 if a .hack//G.U. Vol.3 save file is present.|
 |.hack//G.U. Vol.3 - Redemption|SLPS-25656, SLPS-73267, SLUS-21489|Import save data from .hack//G.U. Vol.2|
-|.hack//frägment             |SLPS-25527   ||
+|.hack//frägment             |SLPS-25527, SLPM-68521||
 
 #### Group 09
 | Game Title                  |Title IDs   |Cross-Game Features                                     |
@@ -99,19 +99,20 @@ Please note that individual title IDs may only appear in one group each. For mul
 | Game Title                  |Title IDs   |Cross-Game Features                                     |
 |:--------------------------:|:-----------:|:-------------------------------------------------------:|
 |Suikoden Tactics            |SCES-53769, SLES-53769, SLUS-21245|Altered dialog and two extra characters unlocked if Suikoden IV save data is present.|
-|Suikoden IV                 |SCES-52913, SLES-52913, SLUS-20979||
+|Suikoden IV                 |SCES-52913, SLES-52913, SLUS-20979, SLPM-74213, SLPM-65600, SLPM-65599||
 
 #### Group 14
 | Game Title                  |Title IDs   |Cross-Game Features                                     |
 |:--------------------------:|:-----------:|:-------------------------------------------------------:|
-|Dragon Ball Z Budokai Tenkaiachi|SCES-53200, SLES-53200, SLUS-21227||
-|Dragon Ball Z Budokai Tenkaiachi 2|SLUS-21441, SCES-54164, SLES-54164|Receive 100,000 Zenny if a DBZ Budokai Taenkaiachi save file is present.|
+|Dragon Ball Z Budokai Tenkaiachi|SCES-53200, SLES-53200, SLUS-21227, SLPS-25560||
+|Dragon Ball Z Budokai Tenkaiachi 2|SLUS-21441, SCES-54164, SLES-54164, SLPS-25690|Receive 100,000 Zenny if a DBZ Budokai Taenkaiachi save file is present.|
 
 #### Group 15
 | Game Title                  |Title IDs   |Cross-Game Features                                     |
 |:--------------------------:|:-----------:|:-------------------------------------------------------:|
-|Dragon Ball Z Budokai 2|SCES-51839, SLES-51839, SLPS-25330, SLUS-20779, SLPM-68513||
-|Dragon Ball Z Budokai 3|SCES-52730, SLES-52730, SLUS-20998, SCES-53346, SLES-53346, SLUS-21123|Unlock the Silver Membership Card if a DBZ Budokai 2 save file is present.|
+|Dragon Ball Z Budokai       |SCES-51233, SLES-51233, SLPS-25174, SLUS-20591||
+|Dragon Ball Z Budokai 2     |SCES-51839, SLES-51839, SLPS-25330, SLUS-20779, SLPM-68513|Unlock the Silver Membership Card if a DBZ Budokai save file is present.|
+|Dragon Ball Z Budokai 3     |SCES-52730, SLES-52730, SLUS-20998, SCES-53346, SLES-53346, SLUS-21123|Unlock the Silver Membership Card if a DBZ Budokai 2 save file is present.|
 
 #### Group 16
 | Game Title                  |Title IDs   |Cross-Game Features                                     |
@@ -157,6 +158,8 @@ Only the Japanese regional versions of Dance Dance Revolution have cross game sa
 |DanceDanceRevolution SuperNOVA|SLPM-66609|Modifies DDR STRIKE save data to unlock almost all content.|
 |DanceDanceRevolution SuperNOVA 2|SLPM-66930|Modifies SuperNOVA save data to unlock almost all content.|
 |DanceDanceRevolution X|SLPM-55090|Modifies SuperNOVA 2 save data to unlock almost all content.|
+|Guitar Freaks V & DrumMania V|SLPM-66313|Unlock a bonus song if DDR STRIKE or Pop'N Music 12 save data is present.|
+|Pop'N Music 12 - Iroha       |SLPM-66314||
 
 #### Group 22
 See these videos for more details: https://www.youtube.com/watch?v=xK-peWcfcvo and https://www.youtube.com/watch?v=wNOQ7ErevX0
@@ -174,7 +177,7 @@ See these videos for more details: https://www.youtube.com/watch?v=xK-peWcfcvo a
 
 #### Group 24
 A number of EA Sports titles released between 2003-2004 contain a feature called EA Sports Bio. This allows players to reuse the same profile and earn experience points across all supported games.<br>
-This is a large memory card group. The total space required for all save files is 17MB, so a special condition must be created to to use a 32MB VMC image with this group. All games need to be tested to ensure they work with such a large card.
+This is a large memory card group. The total space required for all save files is 19MB, so a special condition must be created to to use a 32MB VMC image with this group. All games need to be tested to ensure they work with such a large card.
 | Game Title                  |Title IDs   |Cross-Game Features                                     |
 |:--------------------------:|:-----------:|:-------------------------------------------------------:|
 |Madden NFL 2004             |SCES-51797, SLES-51797, SLUS-20752|EA Sports Bio.<br>Import draft class from NCAA Football 2004.|
@@ -185,9 +188,10 @@ This is a large memory card group. The total space required for all save files i
 |Tiger Woods PGA Tour 2004   |SCES-51887, SLES-51887, SLUS-20757|EA Sports Bio.|
 |NASCAR Thunder 2004         |SLUS_20754, SLUS_20824|EA Sports Bio.|
 |MVP Baseball   2004         |SLUS-20868   |EA Sports Bio.|
-|FIFA Soccer 2004            |SLUS-20750, SCES-51953, SCES-51963, SCES-51964, SLES-51953, SLES-51963, SLES-51964,|EA Sports Bio.|
+|FIFA Soccer 2004            |SLUS-20750, SCES-51953, SCES-51963, SCES-51964, SLES-51953, SLES-51963, SLES-51964,|EA Sports Bio.<br>Play as additional teams from Total Club Manager 2004.|
 |Fight Night 2004            |SCES-52374, SLES-52374, SLPM-65587, SLUS-20906|EA Sports Bio.|
 |NHL 2004                    |SCES-51798, SLES-51798, SLUS-20756|EA Sports Bio.|
+|Total Club Manager 2004     |SLES-52022|Export teams to FIFA 2004|
 
 #### Group 25
 | Game Title                  |Title IDs   |Cross-Game Features                                     |
@@ -263,12 +267,16 @@ This is a large memory card group. The total space required for all save files i
 |Dyanasty Warriors 5         |SCES-53339, SLES-53339, SLUS-21153||
 |Dynasty Warriors 5: Xtreme Legends|SCES-53860, SCES-53861, SCES-53862, SLES-53860, SLES-53861, SLES-53862, SLUS-21299|Import save data from Dynasty Warriors 5.|
 |Dynasty Warriors 5: Empires |SSCES-54095, SCES-54096, SCES-54097, SLES-54095, SLES-54096, SLES-54097, SLUS-21398|Import save data from Dynasty Warriors 5 and Xtreme Legends.|
+|Romance of the Three Kingdoms IX|SLUS-20879, SLPM-65423, SLPM-66172, SLKA-25266, SLPM-66813, SLPM-66523, SLPM-66971||
+|Romance of the Three Kingdoms X|SLUS-21202, SLPM-65891, SLPM-66560|Unlock 6 new portraits if ROTK IX save data is present.<br>Unlock scenario 9 if Dynasty Warriors 5 save data is present.|
+|Romance of the Three Kingdoms XI|SLUS-21584, SLPM-66549, SLPM-66701|Unlock 2 extra scenarios if ROTK X save data is present.|
 
 #### Group 37
 | Game Title                  |Title IDs   |Cross-Game Features                                     |
 |:--------------------------:|:-----------:|:-------------------------------------------------------:|
 |Samurai Warriors            |SCES-52551, SCES-52553, SCES-52555, SLUS-20878||
 |Samurai Warriors: Xtreme Legends|SLPM-62535, SLUS-21080, SLES-53002, SLES-53003, SLES-53004|Import save data from Samurai Warriors.|
+|Kessen III                  |SCES-53119, SCES-53120, SCES-53121, SLAJ-25057, SLES-53119, SLES-53120, SLES-53121, SLPM-65781, SLPM-74223, SLPM-62573, SLPM-74231, KOEI-00021, SLPM-65780|Load characters from Samurai Warriors and Xtreme Legends.|
 
 #### Group 38
 | Game Title                  |Title IDs   |Cross-Game Features                                     |
@@ -329,9 +337,133 @@ Nickelodeon Cross-Save was a feature present in four Nicktoons games from 2005. 
 |Spongebob Squarepants - Lights, Camera, PANTS!|SCES-53494, SCES-53496, SLES-53494, SLES-53496, SLUS-21252|Nickelodeon Cross-Save.|
 |Nicktoons Unite!            |SLUS-21284, SLES-53634|Nickelodeon Cross-Save.|
 
+#### Group 45
+| Game Title                  |Title IDs   |Cross-Game Features                                     |
+|:--------------------------:|:-----------:|:-------------------------------------------------------:|
+|Naruto: Ultimate Ninja      |SCES-54163, SLPS-25293, SLES-54163, SLUS-21358, SLPS-73212||
+|Naruto: Ultimate Ninja 2    |SLPS-25398, SLPS-73221, SLES-54878, SLUS-21575|Start the game with 340 ninja cards and 50,000 ryō if Ultimate Ninja save data is present.|
+|Naruto: Ultimate Ninja 3    |SLES-55237, SLUS-21727, SLPS-73251, SLPS-25589|Start the game with 607 ninja cards and 50,000 ryō if Ultimate Ninja 2 save data is present.|
+|Naruto Shippūden: Ultimate Ninja 4|SLPS-25768, SLUS-21862|Start the game with 100,000 ryō if Ultimate Ninja 3 save data is present.|
+|Naruto Shippūden: Ultimate Ninja 5|SLES-55605, SLPS-25837|Receive letters from Aio if Ultimate Ninja 4 save data is present.|
+
+#### Group 46
+| Game Title                  |Title IDs   |Cross-Game Features                                     |
+|:--------------------------:|:-----------:|:-------------------------------------------------------:|
+|Need For Speed Underground 2|SCES-52725, SLES-52725, SLUS-21065, SLUS-29118, SLPM-66960, SLPM-65766, SLPM-66051||
+|Need For Speed Most Wanted  |SCES-53557, SCES-53558, SCES-53559, SLES-53557, SLES-53558, SLES-53559, SLPM-66232, SLUS-21267, SLPM-66562|Start the game with an extra $10,000 if NFSU2 save data is present.|
+|Need For Speed Most Wanted - Black Edition|SCES-53857, SLAJ-25075, SLES-53857, SLUS-21351|Start the game with an extra $10,000 if NFSU2 save data is present.|
+|Need For Speed Carbon       |SLPM-66869, SCES-54321, SCES-54322, SCES-54323, SCES-54324, SLAJ-25091, SLES-54321, SLES-54322, SLES-54323, SLES-54324, SLPM-66617, SLUS-21493, SCES-54402, SCES-54492, SCES-54493, SLES-54402, SLES-54492, SLES-54493, SLUS-21494|Start the game with an extra $10,000 if NFS Most Wanted (not Black Edition) save data is present.|
+|Need For Speed ProStreet    |SLPM-66932, SLUS-21658, SLES-55002, SLPM-55151|Start the game with an extra $10,000 if NFS Carbon save data is present.|
+
+#### Group 47
+| Game Title                  |Title IDs   |Cross-Game Features                                     |
+|:--------------------------:|:-----------:|:-------------------------------------------------------:|
+|Avatar - The Last Airbender  |SLUS-21395, SLES-54188||
+|Avatar - The Burning Earth  |SLES-54840, SLUS-21588|Unlock a bonus mission if Avatar - The Last Airbender save data is present.|
+
+#### Group 48
+| Game Title                  |Title IDs   |Cross-Game Features                                     |
+|:--------------------------:|:-----------:|:-------------------------------------------------------:|
+|Katamari Damacy              |PAPX-90234, SCAJ-20079, SCKA-20025, SLPS-25360, SLUS-21008, SLPS-73210, SLPS-73240||
+|We Love Katamari             |SLPS-25467, SCAJ-20135, SCKA-20051, SLPS-73241, SCES-53828, SLES-53828, SLUS-21230|View Katamari Damacy constellations if a save file is present.|
+
+#### Group 49
+| Game Title                  |Title IDs   |Cross-Game Features                                     |
+|:--------------------------:|:-----------:|:-------------------------------------------------------:|
+|Total Club Manager 2005      |SLES-52674  |Export teams to FIFA 2005|
+|FIFA Football 2005           |SCES-52563, SLES-52563, SLES-52559, SCES-52559, SLES-52562, SCES-52562, SLES-52561, SCES-52561, SLES-52560, SCES-52560||
+
+#### Group 50
+| Game Title                  |Title IDs   |Cross-Game Features                                     |
+|:--------------------------:|:-----------:|:-------------------------------------------------------:|
+|Onimusha 3: Demon Siege     |SLPM-65413, SCES-51914, SLES-51914, SLUS-20694|Unlock costumes if Onimusha Blade Warrior save data is present.|
+|Onimusha Blade Warrior      |SCES-51913, SLES-51913, SLPM-65411, SLUS-20710|Unlock Gargant if Onimusha 3 save data is present.|
+
+#### Group 51
+| Game Title                  |Title IDs   |Cross-Game Features                                     |
+|:--------------------------:|:-----------:|:-------------------------------------------------------:|
+|Guilty Gear XX - Accent Core Plus|SLPM-66965||
+|Guilty Gear XX - Accent Core Plus - Append Edition|SLPM-66964|Game will not start without a save file from a Japanese copy of Guilty Gear XX - Accent Core Plus being present.|
+
+#### Group 52
+| Game Title                  |Title IDs   |Cross-Game Features                                     |
+|:--------------------------:|:-----------:|:-------------------------------------------------------:|
+|Metal Gear Solid 3 - Subsistance            |SLES-82042, SLES-82044, SLES-82046, SLES-82048, SLES-82050, SLES-82052, SLES-82043, SLES-82045, SLES-82047, SLES-82049, SLES-82051, SLES-82053, SLKA-25353, SLKA-25354, SLUS-21243, SLPM-66223, SLPM-66224,SLPM-66220, SLPM-66221, SLPM-66222, SLUS-21359, SLUS-21360, SLPM-66117, SLPM-66118, SLPM-66119|
+|Metal Gear and Metal Gear 2 Solid Snake|SLPM-55237,SLPM-66795, SLPM-66799, SLPM-74258|Unlock boss survival mode if a completed MGS3 - Substance save file is present.|
+
+#### Group 53
+This group may be incomplete and / or need to be split into multiple groups. English-language information about this series is sparse and often poorly translated.
+| Game Title                  |Title IDs   |Cross-Game Features                                     | 
+|:--------------------------:|:-----------:|:-------------------------------------------------------:|
+|Mahou Sensei Negima! 1-Jikanme Okochama Sensei wa Mahoutsukai!|SLPM-65870, SLPM-66258, SLPM-65871||
+|Mahou Sensei Negima! 2-Jikanme Tatakau Otometachi! Mahora Daiundokai SP|SLPM-66062, SLPM-66063|Alternate costume if trust level is at 9999 and a Negima Part 1 save file is present.|
+|Mahou Sensei Negima! Kagai Jugyou Otome no Dokidoki Beachside|SLPM-66329||
+|Negima!? 3-Jikanme Koi to Mahou to Sekaiju Densetsu|SLPM-66592, SLPM-66593|Unlock swimsuits if Negima Doki Doki beachside save file is present.|
+Negima!? Dream Tactic Yumemiru Otome Princess|SLPM-66704, SLPM-66705|Unlockable items tied to the presence of another save file. Most likely from another game in this group, but unable to verify.|
+
+#### Group 54
+| Game Title                  |Title IDs   |Cross-Game Features                                     |
+|:--------------------------:|:-----------:|:-------------------------------------------------------:|
+|Yakuza                      |SLUS-21348, SLKA-25342, SLPM-66168, SLPM-74253, SLPM-74234||
+|Yakuza 2                    |SLES-55242, SLPM-66602, SLKA-25280, SLKA-25281, SLPM-74301|Unlock a number of extra items if Yakuza save data is present when starting a new game.|
+
+#### Group 55
+There is comparatively little information about the Sakura Taisen series available in English, so this group may be inaccurate or incomplete. 
+| Game Title                  |Title IDs   |Cross-Game Features                                     |
+|:--------------------------:|:-----------:|:-------------------------------------------------------:|
+|Sakura Taisen V Episode 0: Kouya no Samurai Musume|SCAJ-25045, SLAJ-25045, SLPM-65531, SLKA-25207, SLPM-66208|Unlock Erica's Kobu F if ST Mysterious Paris save data is present.|
+|Sakura Taisen Monogatari: Mysterious Paris|SLAJ-25034, SLPM-65515||
+|Sakura Wars: So Long, My Love|SLUS-21927, SLAJ-35001|Alternate dialog if ST V Episode 0 save data is present<br>Teikoku Kagekidan Hanagumi bromides available if ST - Atsuki Chishio Ni save data is present.|
+|Sakura Taisen: Atsuki Chishio Ni|SLKA-35003, SLPM-67003, SLAJ-35003||
+
+#### Group 56
+| Game Title                  |Title IDs   |Cross-Game Features                                     |
+|:--------------------------:|:-----------:|:-------------------------------------------------------:|
+|Shadow Hearts               |SLPS-73418, SCES-50677, SCES-50822, SLES-50677, SLES-50822, SLPS-25041, SLUS-20347||
+|Shadow Hearts - Covenant    |SLES-82030, SLES-82031, SLUS-21041, SLUS-21044, SLPS-25317, SLPS-73214, SLPM-60214, SLPM-60226, SLPM-73214|Start the game with 3 bonus cards if Shadow Hearts save data is present.|
+
+#### Group 57
+| Game Title                  |Title IDs   |Cross-Game Features                                     |
+|:--------------------------:|:-----------:|:-------------------------------------------------------:|
+|Midnight Club: Street Racing|SCES-50054, SLES-50054, SCES-50071, SLES-50071, SLPS-20068, SLUS-20063, SLPM-62189|Unlock the Baja Buggy if Smuggler's Run save data is present.|
+|Smuggler's Run              |SCES-50055, SCES-50061, SLES-50055, SLES-50061, SLUS-20065||
+
+#### Group 58
+| Game Title                  |Title IDs   |Cross-Game Features                                     |
+|:--------------------------:|:-----------:|:-------------------------------------------------------:|
+|TOCA Race Driver 2          |SLUS-21039, SLPM-66498, SCES-52637, SLES-52637, SCES-52638, SLES-52638, SCES-52639, SLES-52639||
+|TOCA Race Driver 3          |SCES-53087, SLES-53087, SLUS-21182, SLPM-66881, SLPM-55046, SLUS-29178, SCES-53088, SLES-53088, SCES-53089, SLES-53089|Unlock 4WD challenge if TOCA 2 save data is present.|
+
+#### Group 59
+The cross-game features in this group are region-locked.
+| Game Title                  |Title IDs   |Cross-Game Features                                     |
+|:--------------------------:|:-----------:|:-------------------------------------------------------:|
+|Disgaea: Hour of Darkness   |SCES-52458, SLES-52458||
+|Disgaea 2                   |SCES-54454, SLES-54454|Unlock Lady Samurai if Disgaea save data is present.|
+
+#### Group 60
+The cross-game features in this group are region-locked.
+| Game Title                  |Title IDs   |Cross-Game Features                                     |
+|:--------------------------:|:-----------:|:-------------------------------------------------------:|
+|Disgaea: Hour of Darkness   |SLUS-20666||
+|Disgaea 2                   |SLUS-21397|Unlock Lady Samurai if Disgaea save data is present.|
+
+#### Group 61
+The cross-game features in this group are region-locked.
+| Game Title                  |Title IDs   |Cross-Game Features                                     |
+|:--------------------------:|:-----------:|:-------------------------------------------------------:|
+|Makai Senki Disaea          |SLPS-20251, SLPS-20250, SCAJ-10001, SLPS-73103||
+|Makai Senki Disgaea 2       |SLPS-73103, SLPS-25608, SLPS-25607, SLPS-73254|Unlock Lady Samurai if Makai Senki Disaea save data is present.|
+
+#### Group 62
+| Game Title                  |Title IDs   |Cross-Game Features                                     |
+|:--------------------------:|:-----------:|:-------------------------------------------------------:|
+|Armored Core 2              |SCES-50079, SLES-50079, SLPS-25007, SLUS-20014
+|Armored Core 2 - Another Age|SCCS-40011, SCES-50905, SCPS-55024, SLES-50905, SLPS-25040, SLUS-20249, SLPS-73411|Continue an Armored Core 2 save (does not work in PAL versions).|
+|Armored Core 3              |SCES-51399, SCPS-55014, SLES-51399, SLPS-25112, SLUS-20435, SCAJ-20011, SLPS-25169, SLPS-73420, SLPS-73417|Unlock fist-person mode if AC2 or Another Age save data is present.|
+
 ## Multi-Disc Games
 The following is a list of multi-disc games that do not appear in any of the above groups. All title IDs for all discs are listed in the Title IDs field, and together form a single memory card group.
-
 
 | Game Title                                 |Title IDs    |
 |:------------------------------------------:|:-----------:|
@@ -346,9 +478,7 @@ The following is a list of multi-disc games that do not appear in any of the abo
 |The Fear                                    |SLPM-65040, SLPM-65041, SLPM-65042, SLPM-65043|
 |Grandia III                                 |SCAJ-20141, SLPM-65976, SLPM-85976, SLUS-21334, SLUS-21335|
 |Love Story                                  |SLPM-65002, SLPM-65003|
-|Metal Gear Solid 3 - Subsistance            |SLES-82042, SLES-82044, SLES-82046, SLES-82048, SLES-82050, SLES-82052, SLES-82043, SLES-82045, SLES-82047, SLES-82049, SLES-82051, SLES-82053, SLKA-25353, SLKA-25354, SLUS-21243, SLPM-66223, SLPM-66224,SLPM-66220, SLPM-66221, SLPM-66222, SLUS-21359, SLUS-21360, SLPM-66117, SLPM-66118, SLPM-66119|
 |Ryu ga Gotoku 2                             |SLPM-66602, SLKA-25280, SLKA-25281, SLPM-74301|
-|Shadow Hearts - Covenant                    |SLES-82030, SLES-82031, SLUS-21041, SLUS-21044|
 |Onimusha - Dawn of Dreams                   |SLES-82038, SLES-82039, SLUS-21180, SLUS-21362, SCKA-20086, SCKA-20087, SLPM-66275, SLPM-66276, SLPM-74251, SLPM-74232|
 |Shin Sangoku Musou 5 Special                |SLAJ-25104, SLAJ-25105, SLPM-55082, SLPM-74286|
 |Space Channel 5 - Special Edition           |SLUS-20806, SLUS-20807|

@@ -26,6 +26,7 @@ Multiple devices and title IDs can be listed in their respective columns for eac
 |Gran Turismo 3: A-Spec      |PBPX_955.03|✅    |UDPBD  | ❌         |❌             |❌             | ❌       |Emulate DVD-DL must be enabled.|
 |Gran Turismo 4              |SCUS_973.28|✅    |UDPBD  | ❌         |❌             |❌             | ❌       | |
 |Gran Turismo Concept: 2002 Tokyo-Geneva|SCES_508.58|❌    |UDPBD  | ❌         |❌             |❌             | ❌       |May need DVD-DL enabled. Needs further testing.|
+|Half-Life                   |SLUS_200.66|✅    |HDD    | ✅         |❌             |❌             | ❌       | |
 |Half-Life                   |SLUS_200.66|✅    |UDPBD  | ❌         |❌             |❌             | ❌       | |
 |Guilty Gear XX Accent Core  |SLUS_216.52|✅    |UDPBD  | ❌         |❌             |❌             | ❌       | |
 |Harvey Birdman: Attorney at Law|SLUS_216.80|✅    |HDD  | ❌         |❌             |❌             | ❌       | |
@@ -66,6 +67,7 @@ Multiple devices and title IDs can be listed in their respective columns for eac
 |Street Fighter Anniversary Collection|SLUS_209.49|✅    |UDPBD  | ❌         |❌             |❌             | ❌       | |
 |Street Fighter Alpha Anthology|SLUS_213.17|✅    |UDPBD  | ❌         |❌             |❌             | ❌       | |
 |Tekken 5                    |SLUS_210.59|✅    |UDPBD  | ❌         |❌             |❌             | ❌       | |
+|Test Drive                  |SCUS_202.13|✅    |UDPBD  | ❌         |❌             |❌             | ❌       | |
 |Tokyo Xtreme Racer Zero     |SLUS_201.89|✅    |UDPBD  | ✅         |✅             |✅             | ❌       | |
 |Toursit Trophy              |SCUS_975.02|✅    |UDPBD  | ❌         |❌             |❌             | ❌       | |
 |Ultimate Spider-Man         |SLUS_212.85|✅    |UDPBD  | ❌         |❌             |❌             | ❌       | |

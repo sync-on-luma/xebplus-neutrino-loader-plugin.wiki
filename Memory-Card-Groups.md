@@ -463,6 +463,31 @@ The cross-game features in this group are region-locked.
 |Armored Core 2 - Another Age|SCCS-40011, SCES-50905, SCPS-55024, SLES-50905, SLPS-25040, SLUS-20249, SLPS-73411|Continue an Armored Core 2 save (does not work in PAL versions).|
 |Armored Core 3              |SCES-51399, SCPS-55014, SLES-51399, SLPS-25112, SLUS-20435, SCAJ-20011, SLPS-25169, SLPS-73420, SLPS-73417|Unlock fist-person mode if AC2 or Another Age save data is present.|
 
+#### Group 63 - XEBP_100.63
+| Game Title                  |Title IDs   |Cross-Game Features                                     |
+|:--------------------------:|:-----------:|:-------------------------------------------------------:|
+|Sonic Heroes                |SLUS-20718, SLES-51950, SLPM-65431, SLKA-25122||
+|Sonic Mega Collection Plus  |SLUS-20917, SLES-52998, SLPM-65758, SLKA-25233|Have a save of Sonic Heroes on your memory card (Any save. You dont have to beat the game). After that, play SMC+ and go to the games section. This unlocks Comic Zone and The Ooze.|
+|Sonic Gems Collection       |SLES-53350, SLPM-66074|Have a Sonic Heroes or SMC+ save file to unlock Vectorman.|
+
+#### Group 64 - XEBP_100.64
+| Game Title                  |Title IDs   |Cross-Game Features                                     |
+|:--------------------------:|:-----------:|:-------------------------------------------------------:|
+|Ace Combat 5: The Unsung War|SLUS-20851, SLPS-25418, SCKA-20042||
+|Ace Combat Zero: The Belkan War|SLUS-21346, SLPS-25629, SCKA-20070|Beat the game in all 3 ace styles with AC5 save data OR obtain 3 Supreme Medals to unlock ADF-01 Falken.|
+
+#### Group 65 - XEBP_100.65
+| Game Title                  |Title IDs   |Cross-Game Features                                     |
+|:--------------------------:|:-----------:|:-------------------------------------------------------:|
+|The Mark of Kri             |SCUS-97140||
+|Rise of the Kasai           |SCUS-97416|Have a save file from the Mark of Kri to unlock various costumes from the start.|
+
+#### Group 66 - XEBP_100.66
+| Game Title                  |Title IDs   |Cross-Game Features                                     |
+|:--------------------------:|:-----------:|:-------------------------------------------------------:|
+|Shinobi                     |SLUS-20459, SCES-51428, SLPM-65200, SLKA-25021||
+|Nightshade                  |SLUS-20810, SLES-52238, SLPM-65447, SLKA-25135|Have a save file of a completed game from Shinobi. Then, successfully complete the game on the normal difficulty setting to unlock Hotsuma.|
+
 ## Multi-Disc Games
 The following is a list of multi-disc games that do not appear in any of the above groups. All title IDs for all discs are listed in the Title IDs field, and together form a single memory card group.
 

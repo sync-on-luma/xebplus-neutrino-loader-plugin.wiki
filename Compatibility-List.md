@@ -52,13 +52,16 @@ Multiple devices and title IDs can be listed in their respective columns for eac
 |Need for Speed: Most Wanted: Black Edition|SLUS_213.51|✅ |UDPBD  | ❌         |❌             |❌             | ❌       | |
 |Outrun 2006                 |SLUS_212.74|✅    |UDPBD  | ❌         |❌             |❌             | ❌       | |
 |Pac-Man World 2             |SLUS_202.24|✅    |MX4SIO | ❌           |❌             |❌             | ❌       | |
+|The Plan                    |SLUS-21466 |✅    |HDD    | ❌         |❌             |❌             | ❌       | |
 |Primal                      |SCUS_971.42|✅    |UDPBD  | ❌         |❌             |❌             | ❌       | |
 |Pro Evolution Soccer 2014   |SLES_556.76|✅    |UDPBD  | ❌         |❌             |❌             | ❌       | |
+|Pro Evolution Soccer Managment|SLES_538.99|✅  |HDD    | ❌         |❌             |❌             | ❌       | |
 |Ratchet & Clank             |SCUS_971.99|✅    |HDD UDPBD|✅            |   ❌          |✅             |  ❌      | |
 |Ratchet & Clank - Going Commando|SCUS_972.68|✅    |UDPBD  | ❌         |❌             |❌             | ❌       | |
 |Ratchet & Clank – Up Your Arsenal|SCUS_973.53|✅    |UDPBD  | ❌         |❌             |❌             | ❌       | |
 |Ratchet: Deadlocked         |SCUS_974.65|✅    |HDD UDPBD| ❌         |❌             |❌             | ❌       | |
 |Shadow of the Colossus      |SCUS_974.72|✅    |UDPBD  | ❌         |❌             |❌             | ❌       | |
+|Shox                        |SLUS-20533 |✅    |HDD UDPBD  | ❌         |❌             |❌             | ❌       | |
 |SOCOM 3: U.S. Navy SEALs    |SCES_533.00|✅    |UDPBD  | ❌         |❌             |❌             | ❌       | |
 |SOCOM: U.S. Navy SEALs: Combined Assault|SCES_544.77|✅    |UDPBD  | ❌         |❌             |❌             | ❌       | |
 |Sonic Gems Collection       |SLES_533.50|✅    |UDPBD  | ❌         |❌             |❌             | ❌       | |

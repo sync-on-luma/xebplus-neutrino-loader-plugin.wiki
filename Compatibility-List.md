@@ -9,6 +9,7 @@ Multiple devices and title IDs can be listed in their respective columns for eac
 | :-------------------------:|:---------:|:----:|:----:|:------------:|:-------------:|:-------------:|:-------:|:-----------------------------:|
 |Aggressive Inline           |SLUS_203.27|✅    |HDD    | ✅           |❌             |❌             | ❌       | |
 |Aggressive Inline           |SLUS_203.27|✅    |MX4SIO USB| ❌           |❌             |❌             | ❌       | |
+|Ape Escape 2                |SLUS_206.85|✅    |UDPBD  | ❌         |❌             |❌             | ❌       | |
 |Arcana Hearts               |SLUS_217.20|✅    |UDPBD  | ❌         |❌             |❌             | ❌       | |
 |ATV Offroad Fury 2          |SCUS_972.11|✅    |HDD UDPBD| ❌        |❌            |❌             | ❌       | |
 |ATV Offroad Fury 3          |SCUS_975.14|✅    |HDD    | ❌         |❌             |❌             | ❌       | |
@@ -17,21 +18,24 @@ Multiple devices and title IDs can be listed in their respective columns for eac
 |Bloody Roar 3               |SLUS_202.12|✅    |HDD    | ❌         |❌             |❌             | ❌       | |
 |Capcom vs SNK 2             |SLUS_202.46|✅    |UDPBD  | ❌         |❌             |❌             | ❌       | |
 |Crazy Taxi                  |SLUS_202.02|✅    |UDPBD  | ❌         |❌             |❌             | ❌       | |
-|Devil May Cry               |SLUS_202.16|✅    |UDPBD  | ✅         |❌             |❌             | ❌       |Accurate Reads prevents crashes.|
+|Devil May Cry               |SLUS_202.16 SLES_503.58|✅    |UDPBD  | ✅         |❌             |❌             | ❌       |Accurate Reads prevents crashes.|
+|Devil May Cry 2             |SLES_820.11 SLES_820.12|✅    |UDPBD  | ❌         |❌             |❌             | ❌       | |
+|Devil May Cry 3: Dante's Awakening (Special Edition)|SLES_541.86|✅    |UDPBD  | ❌         |❌             |❌             | ❌       | |
 |Dragon Ball Z Budokai Tenkaiachi 3|SLES_549.43| ✅      |UDPBD  | ❌          |❌             |❌             | ❌       | |
 |Downhill Domination         |SCUS_971.77|✅    |UDPBD  | ❌         |❌             |❌             | ❌       | |
 |The Getaway                 |SCUS_971.33|✅    |HDD    | ❌         |❌             |❌             | ❌       | |
-|God of War                  |SCUS_973.99|✅    |UDPBD  | ❌         |❌             |❌             | ❌       | |
+|God of War                  |SCUS_973.99 SCES_531.33|✅    |UDPBD  | ❌         |❌             |❌             | ❌       | |
 |Grand Theft Auto III        |SLUS_200.62 SLES_507.93|✅    |HDD UDPBD|  ❌         |❌             |❌             | ❌       | |
+|Grand Theft Auto: San Andreas|SLUS_209.46|✅    |UDPBD  | ❌         |❌             |❌             | ❌       | |
 |Gran Turismo 3: A-Spec      |PBPX_955.03|✅    |UDPBD  | ❌         |❌             |❌             | ❌       |Emulate DVD-DL must be enabled.|
 |Gran Turismo 4              |SCUS_973.28|✅    |UDPBD  | ❌         |❌             |❌             | ❌       | |
 |Gran Turismo Concept: 2002 Tokyo-Geneva|SCES_508.58|❌    |UDPBD  | ❌         |❌             |❌             | ❌       |May need DVD-DL enabled. Needs further testing.|
+|Guilty Gear XX Accent Core  |SLUS_216.52|✅    |UDPBD  | ❌         |❌             |❌             | ❌       | |
 |Half-Life                   |SLUS_200.66|✅    |HDD    | ✅         |❌             |❌             | ❌       | |
 |Half-Life                   |SLUS_200.66|✅    |UDPBD  | ❌         |❌             |❌             | ❌       | |
-|Guilty Gear XX Accent Core  |SLUS_216.52|✅    |UDPBD  | ❌         |❌             |❌             | ❌       | |
 |Harvey Birdman: Attorney at Law|SLUS_216.80|✅    |HDD  | ❌         |❌             |❌             | ❌       | |
 |Hyper Street Fighter II: The Anniversary Edition|SLES_524.44|✅    |UDPBD  | ❌         |❌             |❌             | ❌       | |
-|Ico                         |SCES_507.60|✅    |MX4SIO    |❌            |   ❌          |❌            |  ❌      |
+|Ico                         |SCES_507.60|✅    |MX4SIO UDPBD|❌            |   ❌          |❌            |  ❌      |
 |Jak & Daxter                |SCUS_971.24|✅    |HDD MX4SIO UDPBD|✅         |   ❌          |✅             |  ❌      | |
 |Jak II                      |SCUS_972.65|✅    |UDPBD  | ❌         |❌             |✅             | ❌       ||
 |Jak 3                       |SCUS_973.30|✅    |UDPBD  | ❌         |❌             |✅             | ❌       ||
@@ -42,11 +46,13 @@ Multiple devices and title IDs can be listed in their respective columns for eac
 |Kingdom Hearts Final Mix    |SLPS_251.98|✅    |UDPBD  | ❌         |❌             |❌             | ❌       | |
 |Kingdom Hearts II Final Mix |SLPM_666.75|✅    |UDPBD  | ❌         |❌             |❌             | ❌       | |
 |Kingdom Hearts: Re:Chain of Memories|SLUS_217.99|✅    |UDPBD  | ❌         |❌             |✅             | ❌       ||
-|Killzone                    |SCUS_974.02|✅    |MX4SIO | ❌           |❌             |❌             | ❌       | |
+|Killzone                    |SCUS_974.02 SCES_520.04|✅    |MX4SIO UDPBD| ❌           |❌             |❌             | ❌       | |
 |Klonoa 2                    |SLUS_201.52 SCES_503.54|✅    |HDD UDPBD    | ✅           |❌             |❌             | ❌       |Accurate reads fixes audio issue.|
 |Marvel vs Capcom 2          |SLUS_204.86|✅    |HDD UDPBD| ❌         |❌             |❌             | ❌       | |
 |MegaMan Anniversary Collection|SLUS_208.33|✅  |UDPBD  | ❌         |❌             |❌             | ❌       | |
 |MegaMan X Collection        |SLUS_213.70|✅    |UDPBD  | ❌         |❌             |❌             | ❌       | |
+|Metal Gear Solid 2: Substance|SLES_820.09|✅    |UDPBD  | ❌         |❌             |❌             | ❌       | |
+|Metal Gear Solid 3: Subsistence|SLES_820.48 SLES_820.49|✅    |UDPBD  | ❌         |❌             |❌             | ❌       | |
 |Namco Museum                |SLUS_202.73|✅    |UDPBD  | ❌         |❌             |❌             | ❌       | |
 |Namco Museum 50th Anniversary|SLUS_202.73GH|✅ |UDPBD  | ❌         |❌             |❌             | ❌       | |
 |Need for Speed: Most Wanted: Black Edition|SLUS_213.51|✅ |UDPBD  | ❌         |❌             |❌             | ❌       | |
@@ -60,8 +66,13 @@ Multiple devices and title IDs can be listed in their respective columns for eac
 |Ratchet & Clank - Going Commando|SCUS_972.68|✅    |UDPBD  | ❌         |❌             |❌             | ❌       | |
 |Ratchet & Clank – Up Your Arsenal|SCUS_973.53|✅    |UDPBD  | ❌         |❌             |❌             | ❌       | |
 |Ratchet: Deadlocked         |SCUS_974.65|✅    |HDD UDPBD| ❌         |❌             |❌             | ❌       | |
-|Shadow of the Colossus      |SCUS_974.72|✅    |UDPBD  | ❌         |❌             |❌             | ❌       | |
+|Shadow of the Colossus      |SCUS_974.72 SCES_533.26|✅    |UDPBD  | ❌         |❌             |❌             | ❌       | |
 |Shox                        |SLUS-20533 |✅    |HDD UDPBD  | ❌         |❌             |❌             | ❌       | |
+|Sly Cooper / Sly Raccoon    |SCUS_971.98 SCES_509.17|✅    |UDPBD  | ❌         |❌             |❌             | ❌       | |
+|Sly 2 - Band of Thieves     |SCES_525.29|✅    |UDPBD  | ❌         |❌             |❌             | ❌       | |
+|Sly 3 - Honor Among Thieves |SCES_534.09|✅    |UDPBD  | ❌         |❌             |❌             | ❌       | |
+|SOCOM: U.S. Navy SEALs      |SCES_509.28|✅    |UDPBD  | ❌         |❌             |❌             | ❌       | |
+|SOCOM II: U.S. Navy SEALs   |SCES_519.04|✅    |UDPBD  | ❌         |❌             |❌             | ❌       | |
 |SOCOM 3: U.S. Navy SEALs    |SCES_533.00|✅    |UDPBD  | ❌         |❌             |❌             | ❌       | |
 |SOCOM: U.S. Navy SEALs: Combined Assault|SCES_544.77|✅    |UDPBD  | ❌         |❌             |❌             | ❌       | |
 |Sonic Gems Collection       |SLES_533.50|✅    |UDPBD  | ❌         |❌             |❌             | ❌       | |
@@ -76,3 +87,6 @@ Multiple devices and title IDs can be listed in their respective columns for eac
 |Ultimate Spider-Man         |SLUS_212.85|✅    |UDPBD  | ❌         |❌             |❌             | ❌       | |
 |Whiplash                    |SLUS_206.84|✅    |HDD MX4SIO| ❌        |❌             |❌             | ❌       | |
 |WRC: World Rally Championship|SCES_501.39|✅   |UDPBD  | ❌           |❌             |❌             | ❌       | |
+|XIII                        |SLES_512.44|✅    |UDPBD  | ❌         |❌             |❌             | ❌       | |
+|Yakuza                      |SLUS_213.48 SLES_541.71|✅    |UDPBD  | ❌         |❌             |❌             | ❌       | |
+|Yakuza 2                    |SLUS_217.69 SLES_552.42|✅    |UDPBD  | ❌         |✅             |❌             | ❌       |Synchronous Reads prevent crashes on FMVs (DVD-DL *MUST* be enabled)|

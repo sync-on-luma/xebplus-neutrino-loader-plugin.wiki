@@ -82,6 +82,7 @@ Multiple devices and title IDs can be listed in their respective columns for eac
 |Street Fighter Alpha Anthology|SLUS_213.17|✅    |UDPBD  | ❌         |❌             |❌             | ❌       | |
 |Tekken 5                    |SLUS_210.59|✅    |UDPBD  | ❌         |❌             |❌             | ❌       | |
 |Test Drive                  |SCUS_202.13|✅    |UDPBD  | ❌         |❌             |❌             | ❌       | |
+|Tiger Woods PGA Tour 2004   |SLUS_207.57|✅    |MX4SIO | ❌         |❌             |❌             | ❌       | |
 |Tokyo Xtreme Racer Zero     |SLUS_201.89|✅    |UDPBD  | ✅         |✅             |✅             | ❌       | |
 |Toursit Trophy              |SCUS_975.02|✅    |UDPBD  | ❌         |❌             |❌             | ❌       | |
 |Ultimate Spider-Man         |SLUS_212.85|✅    |UDPBD  | ❌         |❌             |❌             | ❌       | |

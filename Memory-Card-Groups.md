@@ -479,7 +479,7 @@ The cross-game features in this group are region-locked.
 #### Group 65 - XEBP_100.65
 | Game Title                  |Title IDs   |Cross-Game Features                                     |
 |:--------------------------:|:-----------:|:-------------------------------------------------------:|
-|The Mark of Kri             |SCUS-97140||
+|The Mark of Kri             |SCUS-97140, SCUS-97201||
 |Rise of the Kasai           |SCUS-97416|Have a save file from the Mark of Kri to unlock various costumes from the start.|
 
 #### Group 66 - XEBP_100.66

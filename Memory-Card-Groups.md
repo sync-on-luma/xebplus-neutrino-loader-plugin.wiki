@@ -488,6 +488,14 @@ The cross-game features in this group are region-locked.
 |Shinobi                     |SLUS-20459, SCES-51428, SLPM-65200, SLKA-25021||
 |Nightshade                  |SLUS-20810, SLES-52238, SLPM-65447, SLKA-25135|Have a save file of a completed game from Shinobi. Then, successfully complete the game on the normal difficulty setting to unlock Hotsuma.|
 
+#### Group 67 - XEBP_100.67
+| Game Title                  |Title IDs   |Cross-Game Features                                     |
+|:--------------------------:|:-----------:|:-------------------------------------------------------:|
+|Arc The Lad - End of Darkenss|SLUS-21165, SCAJ-20108, SCPS-15058 |Unlock Lillia if you have a completed Twilight of the Spirits save file.|
+|Arc the Lad - Twilight of the Spirits|SCUS-97231, SCAJ-20019, SCAJ-20038, SCES-51910, SLES-51910, SCCS-40007, PAPX-90230, PCPX-96330||
+
+
+
 ## Multi-Disc Games
 The following is a list of multi-disc games that do not appear in any of the above groups. All title IDs for all discs are listed in the Title IDs field, and together form a single memory card group.
 

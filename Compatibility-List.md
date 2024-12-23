@@ -23,13 +23,15 @@ Multiple devices and title IDs can be listed in their respective columns for eac
 |Devil May Cry 3: Dante's Awakening (Special Edition)|SLES_541.86|✅    |UDPBD  | ❌         |❌             |❌             | ❌       | |
 |Dragon Ball Z Budokai Tenkaiachi 3|SLES_549.43| ✅      |UDPBD  | ❌          |❌             |❌             | ❌       | |
 |Downhill Domination         |SCUS_971.77|✅    |UDPBD  | ❌         |❌             |❌             | ❌       | |
+|Family Guy Video Game!     |SLUS_215.60|✅    |UDPBD  | ❌         |❌             |❌             | ❌       | |
+|The Fast and the Furious    |SLUS_214.49|✅    |UDPBD  | ❌         |❌             |❌             | ❌       | |
 |The Getaway                 |SCUS_971.33|✅    |HDD    | ❌         |❌             |❌             | ❌       | |
 |God of War                  |SCUS_973.99 SCES_531.33|✅    |UDPBD  | ❌         |❌             |❌             | ❌       | |
 |Grand Theft Auto III        |SLUS_200.62 SLES_507.93|✅    |HDD UDPBD|  ❌         |❌             |❌             | ❌       | |
 |Grand Theft Auto: San Andreas|SLUS_209.46|✅    |UDPBD  | ❌         |❌             |❌             | ❌       | |
 |Gran Turismo 3: A-Spec      |PBPX_955.03|✅    |UDPBD  | ❌         |❌             |❌             | ❌       |Emulate DVD-DL must be enabled.|
 |Gran Turismo 4              |SCUS_973.28|✅    |UDPBD  | ❌         |❌             |❌             | ❌       | |
-|Gran Turismo Concept: 2002 Tokyo-Geneva|SCES_508.58|❌    |UDPBD  | ❌         |❌             |❌             |✅|Boot Logo must be enabled.Tested on PAL PS2.|
+|Gran Turismo Concept: 2002 Tokyo-Geneva|SCES_508.58|✅    |UDPBD  | ❌         |❌             |❌             |✅|Boot Logo must be enabled.Tested on PAL PS2.|
 |Guilty Gear XX Accent Core  |SLUS_216.52|✅    |UDPBD  | ❌         |❌             |❌             | ❌       | |
 |Half-Life                   |SLUS_200.66|✅    |HDD    | ✅         |❌             |❌             | ❌       | |
 |Half-Life                   |SLUS_200.66|✅    |UDPBD  | ❌         |❌             |❌             | ✅       | |
@@ -84,7 +86,7 @@ Multiple devices and title IDs can be listed in their respective columns for eac
 |Test Drive                  |SCUS_202.13|✅    |UDPBD  | ❌         |❌             |❌             | ❌       | |
 |Tiger Woods PGA Tour 2004   |SLUS_207.57|✅    |MX4SIO | ❌         |❌             |❌             | ❌       | |
 |Tokyo Xtreme Racer Zero     |SLUS_201.89|✅    |UDPBD  | ✅         |✅             |✅             | ❌       | |
-|Toursit Trophy              |SCUS_975.02|✅    |UDPBD  | ❌         |❌             |❌             | ❌       | |
+|Tourist Trophy              |SCUS_975.02|✅    |UDPBD  | ❌         |❌             |❌             | ❌       | |
 |Ultimate Spider-Man         |SLUS_212.85|✅    |UDPBD  | ❌         |❌             |❌             | ❌       | |
 |Whiplash                    |SLUS_206.84|✅    |HDD MX4SIO| ❌        |❌             |❌             | ❌       | |
 |WRC: World Rally Championship|SCES_501.39|✅   |UDPBD  | ❌           |❌             |❌             | ❌       | |

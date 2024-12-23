@@ -29,7 +29,7 @@ Multiple devices and title IDs can be listed in their respective columns for eac
 |Grand Theft Auto: San Andreas|SLUS_209.46|✅    |UDPBD  | ❌         |❌             |❌             | ❌       | |
 |Gran Turismo 3: A-Spec      |PBPX_955.03|✅    |UDPBD  | ❌         |❌             |❌             | ❌       |Emulate DVD-DL must be enabled.|
 |Gran Turismo 4              |SCUS_973.28|✅    |UDPBD  | ❌         |❌             |❌             | ❌       | |
-|Gran Turismo Concept: 2002 Tokyo-Geneva|SCES_508.58|❌    |UDPBD  | ❌         |❌             |❌             | ❌       |May need DVD-DL enabled. Needs further testing.|
+|Gran Turismo Concept: 2002 Tokyo-Geneva|SCES_508.58|❌    |UDPBD  | ❌         |❌             |❌             | ✅       |Boot Logo must be enabled.Tested on PAL device.|
 |Guilty Gear XX Accent Core  |SLUS_216.52|✅    |UDPBD  | ❌         |❌             |❌             | ❌       | |
 |Half-Life                   |SLUS_200.66|✅    |HDD    | ✅         |❌             |❌             | ❌       | |
 |Half-Life                   |SLUS_200.66|✅    |UDPBD  | ❌         |❌             |❌             | ✅       | |

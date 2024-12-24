@@ -40,6 +40,8 @@ Please note that individual title IDs may only appear in one group each. For mul
 |Gran Turismo 4              |PBPX-95601, SCAJ-30006, SCAJ-30007, SCES-51719, SCKA-30001, SCPS-17001, SCUS-97328, SLES-51719|Carry over data from GT3 and GT4 - Prologue.|
 |Gran Turismo 4 - Prologue   |PBPX-95523, PBPX-95524, SCAJ-20066, SCES-52438, SCPS-15055, SLES-52438, SCPS-19304||
 |Gran Turismo 3 - A-Spec     |PBPX-95502, SCPS-15009, SCPS-55007, SCUS-97102, SCUS-97512, SCPS-72001, PBPX-95503||
+|Gran Turismo - Concept 2001 Tokyo |SCPS-15010, SCPS-55005, SCPS-19208|Same deal as 2002 Tokyo-Geneva. Whether this is true for Tokyo-Seul is not clear. Whether these bonuses work on NTSC-U saves is also not know, and is being tested.|
+|Gran Turismo - Concept 2002 Tokyo-Geneva |SCES-50858, SCPS-55902, SCPS-55903|Completion of GT Concept rewards pre-existing GT3 saves by unlocking all license tests, and granting a 10,000,000 cash reward on the save. Currently testing.|
 
 #### Group 05 - XEBP_100.05
 | Game Title                  |Title IDs   |Cross-Game Features                                     |

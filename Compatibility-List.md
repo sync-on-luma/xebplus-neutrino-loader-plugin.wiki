@@ -30,9 +30,9 @@ Multiple devices and title IDs can be listed in their respective columns for eac
 |Grand Theft Auto III        |SLUS_200.62 SLES_507.93|✅    |HDD UDPBD|  ❌         |❌             |❌             | ❌       | |
 |Grand Theft Auto: San Andreas|SLUS_209.46|✅    |UDPBD  | ❌         |❌             |❌             | ❌       | |
 |Gran Turismo 3: A-Spec      |PBPX_955.03|✅    |UDPBD  | ❌         |❌             |❌             | ❌       |Emulate DVD-DL must be enabled.|
-|Gran Turismo 3: A-Spec      |SCES-50294|✅    |UDPBD  | ❌         |❌             |❌             | ❌       |Worked fine no settings enabled.|
+|Gran Turismo 3: A-Spec      |SCES-50294|✅    |UDPBD  | ❌         |❌             |❌             | ❌       ||
 |Gran Turismo 4              |SCUS_973.28|✅    |UDPBD  | ❌         |❌             |❌             | ❌       | |
-|Gran Turismo Concept: 2002 Tokyo-Geneva|SCES_508.58|✅    |UDPBD  | ❌         |❌             |❌             |✅|Boot Logo must be enabled.Tested on PAL PS2.|
+|Gran Turismo Concept: 2002 Tokyo-Geneva|SCES_508.58|✅    |UDPBD  | ❌         |❌             |❌             |✅|Tested on PAL PS2.|
 |Guilty Gear XX Accent Core  |SLUS_216.52|✅    |UDPBD  | ❌         |❌             |❌             | ❌       | |
 |Half-Life                   |SLUS_200.66|✅    |HDD    | ✅         |❌             |❌             | ❌       | |
 |Half-Life                   |SLUS_200.66|✅    |UDPBD  | ❌         |❌             |❌             | ✅       | |
@@ -51,6 +51,7 @@ Multiple devices and title IDs can be listed in their respective columns for eac
 |Kingdom Hearts: Re:Chain of Memories|SLUS_217.99|✅    |UDPBD  | ❌         |❌             |✅             | ✅       ||
 |Killzone                    |SCUS_974.02 SCES_520.04|✅    |MX4SIO UDPBD| ❌           |❌             |❌             | ❌       | |
 |Klonoa 2                    |SLUS_201.52 SCES_503.54|✅    |HDD UDPBD    | ✅           |❌             |❌             | ❌       |Accurate reads fixes audio issue.|
+|LEGO Star Wars              |SLUS_210.83|✅    |MX4SIO | ❌           |❌             |❌             | ❌       | |
 |Marvel vs Capcom 2          |SLUS_204.86|✅    |HDD UDPBD| ❌         |❌             |❌             | ❌       | |
 |MegaMan Anniversary Collection|SLUS_208.33|✅  |UDPBD  | ❌         |❌             |❌             | ❌       | |
 |MegaMan X Collection        |SLUS_213.70|✅    |UDPBD  | ❌         |❌             |❌             | ❌       | |
@@ -70,7 +71,9 @@ Multiple devices and title IDs can be listed in their respective columns for eac
 |Ratchet & Clank – Up Your Arsenal|SCUS_973.53|✅    |UDPBD  | ❌         |❌             |❌             | ✅       | |
 |Ratchet: Deadlocked         |SCUS_974.65|✅    |HDD UDPBD| ❌         |❌             |❌             | ✅       | |
 |Shadow of the Colossus      |SCUS_974.72 SCES_533.26|✅    |UDPBD  | ❌         |❌             |❌             | ❌       | |
-|Shox                        |SLUS-20533 |✅    |HDD UDPBD  | ❌         |❌             |❌             | ❌       | |
+|Shox                        |SLUS_205.33 |✅    |HDD UDPBD  | ❌         |❌             |❌             | ❌       | |
+|Singstar 90's               |SCUS_976.26 |✅    |HDD    | ❌         |❌             |❌             | ❌       | |
+|Singstar Boy Bands vs Girl Bands|SCES_551.78|✅    |HDD    | ❌         |❌             |❌             | ❌       | |
 |Sly Cooper / Sly Raccoon    |SCUS_971.98 SCES_509.17|✅    |UDPBD  | ❌         |❌             |❌             | ❌       | |
 |Sly 2 - Band of Thieves     |SCES_525.29|✅    |UDPBD  | ❌         |❌             |❌             | ❌       | |
 |Sly 3 - Honor Among Thieves |SCES_534.09|✅    |UDPBD  | ❌         |❌             |❌             | ❌       | |
@@ -88,7 +91,9 @@ Multiple devices and title IDs can be listed in their respective columns for eac
 |Tiger Woods PGA Tour 2004   |SLUS_207.57|✅    |MX4SIO | ❌         |❌             |❌             | ❌       | |
 |Tokyo Xtreme Racer Zero     |SLUS_201.89|✅    |UDPBD  | ✅         |✅             |✅             | ❌       | |
 |Tourist Trophy              |SCUS_975.02|✅    |UDPBD  | ❌         |❌             |❌             | ❌       | |
+|Twisted Metal Black         |SCUS_971.01|✅    |HDD    | ✅           |❌             |❌             | ❌       | |
 |Ultimate Spider-Man         |SLUS_212.85|✅    |UDPBD  | ❌         |❌             |❌             | ❌       | |
+|War of the Monsters         |SCUS_971.97|✅    |HDD    | ❌        |❌             |❌             | ❌       | |
 |Whiplash                    |SLUS_206.84|✅    |HDD MX4SIO| ❌        |❌             |❌             | ❌       | |
 |WRC: World Rally Championship|SCES_501.39|✅   |UDPBD  | ❌           |❌             |❌             | ❌       | |
 |XIII                        |SLES_512.44|✅    |UDPBD  | ❌         |❌             |❌             | ❌       | |

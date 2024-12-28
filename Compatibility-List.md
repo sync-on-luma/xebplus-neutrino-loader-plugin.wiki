@@ -14,6 +14,8 @@ Multiple devices and title IDs can be listed in their respective columns for eac
 |ATV Offroad Fury 2          |SCUS_972.11|✅    |HDD UDPBD| ❌        |❌            |❌             | ❌       | |
 |ATV Offroad Fury 3          |SCUS_975.14|✅    |HDD    | ❌         |❌             |❌             | ❌       | |
 |Auto Modellista             |SLUS_206.42|✅    |UDPBD  | ❌         |❌             |❌             | ❌       | |
+|Avatar: The Last Airbender |SLUS_213.95|✅    |MX4SIO | ❌           |❌             |❌             | ❌       | |
+|Avatar: The Last Airbender - The Burning Earth|SLUS_215.88|✅    |MX4SIO | ✅           |✅             |❌             | ❌       | |
 |Black                       |SLES_538.86|✅    |UDPBD  | ❌         |❌             |❌             | ❌       | |
 |Bloody Roar 3               |SLUS_202.12|✅    |HDD    | ❌         |❌             |❌             | ❌       | |
 |Capcom vs SNK 2             |SLUS_202.46|✅    |UDPBD  | ❌         |❌             |❌             | ❌       | |
@@ -60,6 +62,8 @@ Multiple devices and title IDs can be listed in their respective columns for eac
 |Namco Museum                |SLUS_202.73|✅    |UDPBD  | ❌         |❌             |❌             | ❌       | |
 |Namco Museum 50th Anniversary|SLUS_202.73GH|✅ |UDPBD  | ❌         |❌             |❌             | ❌       | |
 |Need for Speed: Most Wanted: Black Edition|SLUS_213.51|✅ |UDPBD  | ❌         |❌             |❌             | ✅       | |
+|Need for Speed: Carbon      |SLUS_214.93|✅    |MX4SIO | ❌           |❌             |❌             | ❌       | |
+|Need for Speed: ProStreet   |SLUS_216.58|✅    |MX4SIO | ❌           |❌             |❌             | ❌       | |
 |Outrun 2006                 |SLUS_212.74|✅    |UDPBD  | ❌         |❌             |❌             | ❌       | |
 |Pac-Man World 2             |SLUS_202.24|✅    |MX4SIO | ❌           |❌             |❌             | ❌       | |
 |The Plan                    |SLUS-21466 |✅    |HDD    | ❌         |❌             |❌             | ❌       | |

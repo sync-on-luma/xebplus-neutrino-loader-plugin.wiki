@@ -28,7 +28,6 @@ Multiple devices and title IDs can be listed in their respective columns for eac
 |Devil May Cry 3: Dante's Awakening (Special Edition)|SLES_541.86|✅    |UDPBD  | ❌         |❌             |❌             | ❌       | |
 |Dragon Ball Z Infinite World      |SLUS_218.42|✅    |MX4SIO  | ❌         |❌             |❌             | ✅       | |
 |Dragon Ball Z Budokai Tenkaichi 3 |SLUS_216.78|✅    |MX4SIO  | ❌         |❌             |❌             | ✅       | |
-|Kidou Senshi Gundam Ver 1.5       |SLPS_250.61|✅    |MX4SIO  | ❌         |❌             |❌             | ✅       | |
 |Dragon Ball Z Budokai Tenkaiachi 3|SLES_549.43| ✅      |UDPBD  | ❌          |❌             |❌             | ❌       | |
 |Downhill Domination         |SCUS_971.77|✅    |UDPBD  | ❌         |❌             |❌             | ❌       | |
 |Family Guy Video Game!     |SLUS_215.60|✅    |UDPBD  | ❌         |❌             |❌             | ❌       | |
@@ -52,6 +51,7 @@ Multiple devices and title IDs can be listed in their respective columns for eac
 |Jak 3                       |SCUS_973.30|✅    |UDPBD  | ❌         |❌             |✅             | ✅       ||
 |Jak-X: Combat Racing        |SCUS_974.29|✅    |HDD    |❌            |   ❌          |❌            |  ❌      |
 |Jet X2O                     |SCUS_971.73|✅    |HDD    | ❌           |❌             |❌             | ❌       | |
+|Kidou Senshi Gundam Ver 1.5       |SLPS_250.61|✅    |MX4SIO  | ❌         |❌             |❌             | ✅       | |
 |King Arthur                 |SLUS_210.46|✅    |USB    | ❌           |❌             |❌             | ❌       | |
 |The King of Fighters 2000   |SLUS_208.34|✅    |MX4SIO  | ❌         |❌             |❌             | ✅       | |
 |Kingdom Hearts              |SLUS_203.70|✅    |UDPBD  | ❌         |❌             |❌             | ❌       | |

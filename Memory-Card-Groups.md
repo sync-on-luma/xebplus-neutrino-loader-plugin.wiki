@@ -223,6 +223,7 @@ This is a large memory card group. The total space required for all save files i
 |:--------------------------:|:-----------:|:-------------------------------------------------------:|
 |Madden NFL 07               |SCES-54248, SLES-54248, SLPM-66600, SLUS-21476, SLUS-21477|Import custom players from NCAA Football 07.|
 |NCAA Football 07            |SLUS-21459   ||
+|NFL Head Coach              |SLUS-21407   |Edit teams from Madden 07.|
 
 #### Group 29 - XEBP_100.29
 | Game Title                  |Title IDs   |Cross-Game Features                                     |
@@ -499,6 +500,11 @@ The cross-game features in this group are region-locked.
 |Arc The Lad - End of Darkenss|SLUS-21165, SCAJ-20108, SCPS-15058 |Unlock Lillia if you have a completed Twilight of the Spirits save file.|
 |Arc the Lad - Twilight of the Spirits|SCUS-97231, SCAJ-20019, SCAJ-20038, SCES-51910, SLES-51910, SCCS-40007, PAPX-90230, PCPX-96330||
 
+#### Group 68 - XEBP_100.68
+| Game Title                  |Title IDs   |Cross-Game Features                                     |
+|:--------------------------:|:-----------:|:-------------------------------------------------------:|
+|Virtua Pro Football         |SCES-54153, SLES-54153, SLPM-66442|Import teams from Let's Make A Soccer Team!|
+|Let's Make A Soccer Team!   |SCES-54151, SLES-5415|Import custom players from Virtua Pro Football.|
 
 
 ## Multi-Disc Games

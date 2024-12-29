@@ -10,12 +10,15 @@ Multiple devices and title IDs can be listed in their respective columns for eac
 |Aggressive Inline           |SLUS_203.27|✅    |HDD    | ✅           |❌             |❌             | ❌       | |
 |Aggressive Inline           |SLUS_203.27|✅    |MX4SIO USB| ❌           |❌             |❌             | ❌       | |
 |Ape Escape 2                |SLUS_206.85|✅    |UDPBD  | ❌         |❌             |❌             | ❌       | |
+|Ape Escape 3                |SCUS_975.01|✅    |MX4SIO  | ❌         |❌             |❌             | ✅       | |
 |Arcana Hearts               |SLUS_217.20|✅    |UDPBD  | ❌         |❌             |❌             | ❌       | |
 |ATV Offroad Fury 2          |SCUS_972.11|✅    |HDD UDPBD| ❌        |❌            |❌             | ❌       | |
 |ATV Offroad Fury 3          |SCUS_975.14|✅    |HDD    | ❌         |❌             |❌             | ❌       | |
 |Auto Modellista             |SLUS_206.42|✅    |UDPBD  | ❌         |❌             |❌             | ❌       | |
 |Avatar: The Last Airbender |SLUS_213.95|✅    |MX4SIO | ❌           |❌             |❌             | ❌       | |
 |Avatar: The Last Airbender - The Burning Earth|SLUS_215.88|✅    |MX4SIO | ✅           |✅             |❌             | ❌       | |
+|Biohazard - Outbreak        |SLPM_654.28|✅    |MX4SIO  | ❌         |❌             |❌             | ✅       | |
+|Biohazard - Outbreak - File 2        |SLPM_656.92|✅  |MX4SIO  | ❌         |❌             |❌             | ✅       | |
 |Black                       |SLES_538.86|✅    |UDPBD  | ❌         |❌             |❌             | ❌       | |
 |Bloody Roar 3               |SLUS_202.12|✅    |HDD    | ❌         |❌             |❌             | ❌       | |
 |Capcom vs SNK 2             |SLUS_202.46|✅    |UDPBD  | ❌         |❌             |❌             | ❌       | |
@@ -23,6 +26,9 @@ Multiple devices and title IDs can be listed in their respective columns for eac
 |Devil May Cry               |SLUS_202.16 SLES_503.58|✅    |UDPBD  | ✅         |❌             |❌             | ❌       |Accurate Reads prevents crashes.|
 |Devil May Cry 2             |SLES_820.11 SLES_820.12|✅    |UDPBD  | ❌         |❌             |❌             | ❌       | |
 |Devil May Cry 3: Dante's Awakening (Special Edition)|SLES_541.86|✅    |UDPBD  | ❌         |❌             |❌             | ❌       | |
+|Dragon Ball Z Infinite World      |SLUS_218.42|✅    |MX4SIO  | ❌         |❌             |❌             | ✅       | |
+|Dragon Ball Z Budokai Tenkaichi 3 |SLUS_216.78|✅    |MX4SIO  | ❌         |❌             |❌             | ✅       | |
+|Kidou Senshi Gundam Ver 1.5       |SLPS_250.61|✅    |MX4SIO  | ❌         |❌             |❌             | ✅       | |
 |Dragon Ball Z Budokai Tenkaiachi 3|SLES_549.43| ✅      |UDPBD  | ❌          |❌             |❌             | ❌       | |
 |Downhill Domination         |SCUS_971.77|✅    |UDPBD  | ❌         |❌             |❌             | ❌       | |
 |Family Guy Video Game!     |SLUS_215.60|✅    |UDPBD  | ❌         |❌             |❌             | ❌       | |
@@ -47,6 +53,7 @@ Multiple devices and title IDs can be listed in their respective columns for eac
 |Jak-X: Combat Racing        |SCUS_974.29|✅    |HDD    |❌            |   ❌          |❌            |  ❌      |
 |Jet X2O                     |SCUS_971.73|✅    |HDD    | ❌           |❌             |❌             | ❌       | |
 |King Arthur                 |SLUS_210.46|✅    |USB    | ❌           |❌             |❌             | ❌       | |
+|The King of Fighters 2000   |SLUS_208.34|✅    |MX4SIO  | ❌         |❌             |❌             | ✅       | |
 |Kingdom Hearts              |SLUS_203.70|✅    |UDPBD  | ❌         |❌             |❌             | ❌       | |
 |Kingdom Hearts Final Mix    |SLPS_251.98|✅    |UDPBD  | ❌         |❌             |❌             | ✅       | |
 |Kingdom Hearts II Final Mix |SLPM_666.75|✅    |UDPBD  | ❌         |❌             |❌             | ✅       | |

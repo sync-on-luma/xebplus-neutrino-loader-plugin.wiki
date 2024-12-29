@@ -504,7 +504,7 @@ The cross-game features in this group are region-locked.
 | Game Title                  |Title IDs   |Cross-Game Features                                     |
 |:--------------------------:|:-----------:|:-------------------------------------------------------:|
 |Virtua Pro Football         |SCES-54153, SLES-54153, SLPM-66442|Import teams from Let's Make A Soccer Team!|
-|Let's Make A Soccer Team!   |SCES-54151, SLES-5415|Import custom players from Virtua Pro Football.|
+|Let's Make A Soccer Team!   |SCES-54151, SLES-54151|Import custom players from Virtua Pro Football.|
 
 
 ## Multi-Disc Games

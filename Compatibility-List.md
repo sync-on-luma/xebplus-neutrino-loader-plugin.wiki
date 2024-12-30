@@ -68,12 +68,14 @@ Multiple devices and title IDs can be listed in their respective columns for eac
 |Metal Gear Solid 3: Subsistence|SLES_820.48 SLES_820.49|✅    |UDPBD  | ❌         |❌             |❌             | ❌       | |
 |Namco Museum                |SLUS_202.73|✅    |UDPBD  | ❌         |❌             |❌             | ❌       | |
 |Namco Museum 50th Anniversary|SLUS_202.73GH|✅ |UDPBD  | ❌         |❌             |❌             | ❌       | |
+|NASCAR Thunder 2004          |SLUS_208.24|✅    |MX4SIO  | ❌         |❌             |❌             |✅        | |
 |Need for Speed: Most Wanted: Black Edition|SLUS_213.51|✅ |UDPBD  | ❌         |❌             |❌             | ✅       | |
 |Need for Speed: Carbon      |SLUS_214.93|✅    |MX4SIO | ❌           |❌             |❌             | ❌       | |
 |Need for Speed: ProStreet   |SLUS_216.58|✅    |MX4SIO | ❌           |❌             |❌             | ❌       | |
 |Outrun 2006                 |SLUS_212.74|✅    |UDPBD  | ❌         |❌             |❌             | ❌       | |
 |Pac-Man World 2             |SLUS_202.24|✅    |MX4SIO | ❌           |❌             |❌             | ❌       | |
 |The Plan                    |SLUS-21466 |✅    |HDD    | ❌         |❌             |❌             | ❌       | |
+|Pipo Sarou 2001          |SCPS_110.34|✅    |MX4SIO  | ❌         |❌             |❌             |✅        | |
 |Primal                      |SCUS_971.42|✅    |UDPBD  | ❌         |❌             |❌             | ✅       | |
 |Pro Evolution Soccer 2014   |SLES_556.76|✅    |UDPBD  | ❌         |❌             |❌             | ❌       | |
 |Pro Evolution Soccer Managment|SLES_538.99|✅  |HDD    | ❌         |❌             |❌             | ❌       | |
@@ -81,6 +83,11 @@ Multiple devices and title IDs can be listed in their respective columns for eac
 |Ratchet & Clank - Going Commando|SCUS_972.68|✅    |UDPBD  | ❌         |❌             |❌             | ✅       | |
 |Ratchet & Clank – Up Your Arsenal|SCUS_973.53|✅    |UDPBD  | ❌         |❌             |❌             | ✅       | |
 |Ratchet: Deadlocked         |SCUS_974.65|✅    |HDD UDPBD| ❌         |❌             |❌             | ✅       | |
+|Sega Ages 2500 Series Vol 8: Virtua Racing          |SLPM_624.43|✅    |MX4SIO  |✅         |❌             |❌             |✅        |Only works if accurate reads is turned on.|
+|Sega Ages 2500 Series Vol 13: Outrun          |SLPM_624.47|✅    |MX4SIO  | ❌         |❌             |❌             |✅        | |
+|Sega Ages 2500 Series Vol 16: Virtua Fighter 2          |SLPM_625.47|✅    |MX4SIO  | ❌         |❌             |❌             |✅        | |
+|Sega Ages 2500 Series Vol 31: Cyber Troopers Virtual On          |SLPM_627.67|✅    |MX4SIO  | ❌         |❌             |❌             |✅        | |
+|Sega Classics Collection    |SLUS_210.09|✅    |MX4SIO  |❌         |❌             |❌             |✅        | |
 |Shadow of the Colossus      |SCUS_974.72 SCES_533.26|✅    |UDPBD  | ❌         |❌             |❌             | ❌       | |
 |Shox                        |SLUS_205.33 |✅    |HDD UDPBD  | ❌         |❌             |❌             | ❌       | |
 |Singstar 90's               |SCUS_976.26 |✅    |HDD    | ❌         |❌             |❌             | ❌       | |

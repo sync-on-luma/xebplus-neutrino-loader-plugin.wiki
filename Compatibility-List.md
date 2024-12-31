@@ -83,6 +83,7 @@ Multiple devices and title IDs can be listed in their respective columns for eac
 |Ratchet & Clank - Going Commando|SCUS_972.68|✅    |UDPBD  | ❌         |❌             |❌             | ✅       | |
 |Ratchet & Clank – Up Your Arsenal|SCUS_973.53|✅    |UDPBD  | ❌         |❌             |❌             | ✅       | |
 |Ratchet: Deadlocked         |SCUS_974.65|✅    |HDD UDPBD| ❌         |❌             |❌             | ✅       | |
+|Saru! Get You! Million Monkeys         |SCPS_151.15|✅    |MX4SIO| ❌         |❌             |❌             | ✅       | |
 |Sega Ages 2500 Series Vol 8: Virtua Racing          |SLPM_624.43|✅    |MX4SIO  |✅         |❌             |❌             |✅        |Only works if accurate reads is turned on.|
 |Sega Ages 2500 Series Vol 13: Outrun          |SLPM_624.47|✅    |MX4SIO  | ❌         |❌             |❌             |✅        | |
 |Sega Ages 2500 Series Vol 16: Virtua Fighter 2          |SLPM_625.47|✅    |MX4SIO  | ❌         |❌             |❌             |✅        | |

@@ -19,7 +19,7 @@ Multiple devices and title IDs can be listed in their respective columns for eac
 |Avatar: The Last Airbender - The Burning Earth|SLUS_215.88|✅    |MX4SIO | ✅           |✅             |❌             | ❌       | |
 |Biohazard - Outbreak        |SLPM_654.28|✅    |MX4SIO  | ❌         |❌             |❌             | ✅       | |
 |Biohazard - Outbreak - File 2        |SLPM_656.92|✅  |MX4SIO  | ❌         |❌             |❌             | ✅       | |
-|Black                       |SLES_538.86|✅    |UDPBD  | ❌         |❌             |❌             | ❌       | |
+|Black                       |SLES_538.86|✅    |USB UDPBD  | ❌         |❌             |❌             | ❌       | |
 |Bloody Roar 3               |SLUS_202.12|✅    |HDD    | ❌         |❌             |❌             | ❌       | |
 |Capcom vs SNK 2             |SLUS_202.46|✅    |UDPBD  | ❌         |❌             |❌             | ❌       | |
 |Crazy Taxi                  |SLUS_202.02|✅    |UDPBD  | ❌         |❌             |❌             | ❌       | |

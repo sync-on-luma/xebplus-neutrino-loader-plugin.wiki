@@ -370,7 +370,7 @@ Nickelodeon Cross-Save was a feature present in four Nicktoons games from 2005. 
 | Game Title                  |Title IDs   |Cross-Game Features                                     |
 |:--------------------------:|:-----------:|:-------------------------------------------------------:|
 |Katamari Damacy              |PAPX-90234, SCAJ-20079, SCKA-20025, SLPS-25360, SLUS-21008, SLPS-73210, SLPS-73240||
-|We Love Katamari             |SLPS-25467, SCAJ-20135, SCKA-20051, SLPS-73241, SCES-53828, SLUS-21230|View Katamari Damacy constellations if a save file is present.|
+|We Love Katamari             |SLPS-25467, SCAJ-20135, SCKA-20051, SLPS-73241, SLUS-21230|View Katamari Damacy constellations if a save file is present.|
 
 #### Group 48 - XEBP_100.48
 | Game Title                  |Title IDs   |Cross-Game Features                                     |

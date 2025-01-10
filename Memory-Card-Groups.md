@@ -504,6 +504,34 @@ The cross-game features in this group are region-locked.
 |Virtua Pro Football         |SCES-54153, SLES-54153, SLPM-66442|Import teams from Let's Make A Soccer Team!|
 |Let's Make A Soccer Team!   |SCES-54151, SLES-54151|Import custom players from Virtua Pro Football.|
 
+#### Group 68 - XEBP_100.68
+The cross-game features in this group are region locked.
+| Game Title                  |Title IDs   |Cross-Game Features                                     |
+|:--------------------------:|:-----------:|:-------------------------------------------------------:|
+|Dragon Sisters              |SLES-54460   ||
+|Zombie Hunters 2            |SLES-54569   |Unlock Hana and Kiku if a Dragon Sisters save file is present.|
+
+#### Group 69 - XEBP_100.69
+The cross-game features in this group are region locked.
+| Game Title                  |Title IDs   |Cross-Game Features                                     |
+|:--------------------------:|:-----------:|:-------------------------------------------------------:|
+|Simple 2000 Series Vol. 87: The Senko|SLPS-20441||
+|Simple 2000 Series Vol.101: The Oanechan Pon|SLPS-20466|Unlock Hana and Kiku if a Simple Series 87 save file is present.|
+
+#### Group 70 - XEBP_100.70
+The cross-game features in this group are region locked.
+| Game Title                  |Title IDs   |Cross-Game Features                                     |
+|:--------------------------:|:-----------:|:-------------------------------------------------------:|
+|Zombie Zone                 |SCES-53398, SLES-53398||
+|Zombie Hunters              |SCES-54461, SLES-54461|Unlock Saki, and Aya's outfits if a Zombie Zone save file is present.|
+
+#### Group 71 - XEBP_100.71
+The cross-game features in this group are region locked.
+| Game Title                  |Title IDs   |Cross-Game Features                                     |
+|:--------------------------:|:-----------:|:-------------------------------------------------------:|
+|Simple 2000 Series Vol.61: The OaneChapara|SLPM-62525, SLKA-15045||
+|Simple 2000 Series Vol.80: The O-Ane-Chan Puruu|SLPM-62638|Unlock Saki, and Aya's outfits if a Simple Seris 61 save file is present.|
+
 
 ## Multi-Disc Games
 The following is a list of multi-disc games that do not appear in any of the above groups. All title IDs for all discs are listed in the Title IDs field, and together form a single memory card group.

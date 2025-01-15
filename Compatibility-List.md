@@ -44,6 +44,7 @@ Multiple devices and title IDs can be listed in their respective columns for eac
 |Half-Life                   |SLUS_200.66|✅    |HDD    | ✅         |❌             |❌             | ❌       | |
 |Half-Life                   |SLUS_200.66|✅    |UDPBD USB| ❌         |❌             |❌             | ✅       | |
 |Harvey Birdman: Attorney at Law|SLUS_216.80|✅    |HDD  | ❌         |❌             |❌             | ❌       | |
+|Hot Shots Tennis|SCUS_976.10|❌    |MX4SIO  | ❌         |❌             |❌             | ✅       |If enabled, boot logo will show, but game will fail to load.|
 |Hyper Street Fighter II: The Anniversary Edition|SLES_524.44|✅    |UDPBD  | ❌         |❌             |❌             | ❌       | |
 |Ico                         |SCES_507.60|✅    |MX4SIO UDPBD USB|❌            |   ❌          |❌            |  ❌      |
 |Jak & Daxter                |SCUS_971.24|✅    |HDD MX4SIO UDPBD USB|✅         |   ❌          |✅             |  ✅      | |

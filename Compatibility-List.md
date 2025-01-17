@@ -35,7 +35,7 @@ Multiple devices and title IDs can be listed in their respective columns for eac
 |The Getaway                 |SCUS_971.33|✅    |HDD    | ✅         |❌             |❌             | ❌       | ❔||
 |God of War                  |SCUS_973.99 SCES_531.33|✅    |UDPBD USB| ✅        |❌             |❌             | ❌| ❔      | |
 |Grand Theft Auto III        |SLUS_200.62 SLES_507.93|✅    |HDD UDPBD|  ✅         |❌             |❌             | ❌| ❔      | |
-|Grand Theft Auto: San Andreas|SLUS_209.46|✅    |UDPBD USB| ✅         |             |❌             | ❌       |❔ ||
+|Grand Theft Auto: San Andreas|SLUS_209.46|✅    |UDPBD USB| ✅         |  ❌           |❌             | ❌       |❔ ||
 |Gran Turismo 3: A-Spec      |PBPX_955.03|✅    |UDPBD  | ✅         |❌             |❌             | ❌       |❔|Emulate DVD-DL must be enabled.|
 |Gran Turismo 3: A-Spec      |SCES-50294|✅    |UDPBD  | ✅         |❌             |❌             | ❌       |❔||
 |Gran Turismo 4              |SCUS_973.28|✅    |UDPBD  | ✅         |❌             |❌             | ❌       | ❔||
@@ -60,7 +60,7 @@ Multiple devices and title IDs can be listed in their respective columns for eac
 |Kingdom Hearts II Final Mix |SLPM_666.75|✅    |UDPBD  | ✅         |❌             |❌             | ✅       | ❔||
 |Kingdom Hearts: Re:Chain of Memories|SLUS_217.99|✅    |UDPBD  | ✅         |❌             |✅             | ✅   |❔    ||
 |Killzone                    |SCUS_974.02 SCES_520.04|✅    |MX4SIO UDPBD USB| ✅           |❌             |❌             | ❌       | ❔||
-|Klonoa 2                    |SLUS_201.52 SCES_503.54|✅    |HDD UDPBD USB|            |❌             |❌             | ❌       |❔|Accurate reads fixes audio issue.|
+|Klonoa 2                    |SLUS_201.52 SCES_503.54|✅    |HDD UDPBD USB| ❌           |❌             |❌             | ❌       |❔|Accurate reads fixes audio issue.|
 |LEGO Star Wars              |SLUS_210.83|✅    |MX4SIO | ✅           |❌             |❌             | ❌       | ❔||
 |Marvel vs Capcom 2          |SLUS_204.86|✅    |HDD UDPBD| ✅         |❌             |❌             | ❌       | ❔||
 |MegaMan Anniversary Collection|SLUS_208.33|✅  |UDPBD  | ✅         |❌             |❌             | ❌       | ❔||
@@ -80,7 +80,7 @@ Multiple devices and title IDs can be listed in their respective columns for eac
 |Primal                      |SCUS_971.42|✅    |UDPBD USB| ✅         |❌             |❌             | ✅       |❔| |
 |Pro Evolution Soccer 2014   |SLES_556.76|✅    |UDPBD  | ✅         |❌             |❌             | ❌       | ❔||
 |Pro Evolution Soccer Managment|SLES_538.99|✅  |HDD    | ✅         |❌             |❌             | ❌       | ❔||
-|Ratchet & Clank             |SCUS_971.99|✅    |HDD UDPBD USB|            |   ❌          |✅             |  ✅    | ❔ | |
+|Ratchet & Clank             |SCUS_971.99|✅    |HDD UDPBD USB|  ❌          |   ❌          |✅             |  ✅    | ❔ | |
 |Ratchet & Clank - Going Commando|SCUS_972.68|✅    |UDPBD USB| ✅         |❌             |❌             | ✅      | ❔| |
 |Ratchet & Clank – Up Your Arsenal|SCUS_973.53|✅    |UDPBD USB| ✅         |❌             |❌             | ✅      | ❔| |
 |Ratchet: Deadlocked         |SCUS_974.65|✅    |HDD UDPBD USB| ✅         |❌             |❌             | ✅       |❔| |

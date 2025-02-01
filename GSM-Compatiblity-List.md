@@ -6,3 +6,4 @@ Multiple devices and title IDs can be listed in their respective columns for eac
 | Title                 |Title ID   |Progessive|Progressive Line Doubled|Progressive Feild-Flipped|Progressive Field Flipped Line Doubled|Notes     |
 | :--------------------:|:---------:|:---------:|:---------------------:|:-----------------------:|:------------------------------------:|:--------:|
 |Jet X20                |SCUS_971.73|⚠️|❔|❔|❔|Reverts to interlaced on some menus|
+|Rule of Rose           |SLUS_214.48|✅|❔|❔|❔|Quick test|

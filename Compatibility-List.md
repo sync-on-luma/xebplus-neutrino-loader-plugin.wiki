@@ -46,7 +46,7 @@ Multiple devices and title IDs can be listed in their respective columns for eac
 |Harvey Birdman: Attorney at Law|SLUS_216.80|✅    |HDD  | ✅         |❌             |❌             | ❌       | ❔||
 |Hot Shots Tennis|SCUS_976.10|❌    |MX4SIO  | ❌         |✅             |❌             | ✅      |❔ |If enabled, boot logo will show, but game will fail to load.|
 |Hyper Street Fighter II: The Anniversary Edition|SLES_524.44|✅    |UDPBD  | ❌         |❌             |❌             | ❌       | ❔||
-|Ico                         |SCES_507.60|✅    |MX4SIO UDPBD USB|❌            |   ❌          |❌            |  ❌      |❔||
+|Ico                         |SCUS_971.13 SCES_507.60|✅    |MX4SIO UDPBD USB|❌            |   ❌          |❌            |  ❌      |❔||
 |Jak & Daxter                |SCUS_971.24|✅    |HDD MX4SIO UDPBD USB|✅         |   ❌          |✅             |  ✅      |❔| |
 |Jak II                      |SCUS_972.65|✅    |UDPBD USB| ✅         |❌             |✅             | ✅       |❔||
 |Jak 3                       |SCUS_973.30|✅    |UDPBD USB| ✅         |❌             |✅             | ✅       |❔||
@@ -60,7 +60,7 @@ Multiple devices and title IDs can be listed in their respective columns for eac
 |Kingdom Hearts II Final Mix |SLPM_666.75|✅    |UDPBD  | ✅         |❌             |❌             | ✅       | ❔||
 |Kingdom Hearts: Re:Chain of Memories|SLUS_217.99|✅    |UDPBD  | ✅         |❌             |✅             | ✅   |❔    ||
 |Killzone                    |SCUS_974.02 SCES_520.04|✅    |MX4SIO UDPBD USB| ✅           |❌             |❌             | ❌       | ❔||
-|Klonoa 2                    |SLUS_201.52 SCES_503.54|✅    |HDD UDPBD USB| ❌           |❌             |❌             | ❌       |❔|Fast reads cause audio issues.|
+|Klonoa 2                    |SLUS_201.51 SCES_503.54|✅    |HDD UDPBD USB| ❌           |❌             |❌             | ❌       |❔|Fast reads cause audio issues.|
 |LEGO Star Wars              |SLUS_210.83|✅    |MX4SIO | ✅           |❌             |❌             | ❌       | ❔||
 |Marvel vs Capcom 2          |SLUS_204.86|✅    |HDD UDPBD| ✅         |❌             |❌             | ❌       | ❔||
 |MegaMan Anniversary Collection|SLUS_208.33|✅  |UDPBD  | ✅         |❌             |❌             | ❌       | ❔||

@@ -52,7 +52,7 @@ Multiple devices and title IDs can be listed in their respective columns for eac
 |Jak II                      |SCUS_972.65|✅    |UDPBD USB| ✅         |❌             |✅             | ✅       |❔||
 |Jak 3                       |SCUS_973.30|✅    |UDPBD USB| ✅         |❌             |✅             | ✅       |❔||
 |Jak-X: Combat Racing        |SCUS_974.29|✅    |HDD    |✅            |   ❌          |❌            |  ❌      |❔||
-|Jet X2O                     |SCUS_971.73|✅    |HDD    | ✅           |❌             |❌             | ❌       |❌| |
+|Jet X2O                     |SCUS_971.73|✅    |HDD MX4SIO| ✅           |❌             |❌             | ❌       |❌| |
 |Kidou Senshi Gundam Ver 1.5       |SLPS_250.61|✅    |MX4SIO  | ✅         |❌             |❌             | ✅    |❔   | |
 |King Arthur                 |SLUS_210.46|✅    |USB    | ✅           |❌             |❌             | ❌       |❔ ||
 |The King of Fighters 2000   |SLUS_208.34|✅    |MX4SIO  | ✅         |❌             |❌             | ✅       |❔ ||

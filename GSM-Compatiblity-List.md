@@ -34,3 +34,4 @@ Multiple devices and title IDs can be listed in their respective columns for eac
 |SOCOM: U.S. Navy SEALs: Combined Assault|SCUS_975.45|❌|❔|❌|❔||
 |Yakuza                      |SLUS_213.48|❌|❔|❌|❔||
 |Yakuza 2                    |SLUS_217.69|❌|❔|❌|❔||
+|Xenosaga Episode 1|SLUS_204.69|❌|❌|✅|✅|component+gbs-c|

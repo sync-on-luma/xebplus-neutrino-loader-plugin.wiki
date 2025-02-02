@@ -23,9 +23,9 @@ Multiple devices and title IDs can be listed in their respective columns for eac
 |Bloody Roar 3               |SLUS_202.12|✅    |HDD    | ✅         |❌             |❌             | ❌       | ❔||
 |Capcom vs SNK 2             |SLUS_202.46|✅    |UDPBD  | ✅         |❌             |❌             | ❌       | ❔||
 |Crazy Taxi                  |SLUS_202.02|✅    |UDPBD  | ✅         |❌             |❌             | ❌       | ❔||
-|Devil May Cry               |SLUS_202.16 SLES_503.58|✅    |UDPBD  |❌          |❌             |❌             | ❌| ❔      |Accurate Reads prevents crashes.|
-|Devil May Cry 2             |SLES_820.11 SLES_820.12|✅    |UDPBD  | ✅        |❌             |❌             | ❌  |  ❔   | |
-|Devil May Cry 3: Dante's Awakening (Special Edition)|SLES_541.86|✅    |UDPBD  | ✅         |❌             |❌             | ❌    |❔   | |
+|Devil May Cry               |SLUS_202.16 SLES_503.58|✅    |UDPBD  |❌          |❌             |❌             | ❌| ❔      | |
+|Devil May Cry 2             |SLUS_204.84 SLUS_206.27 SLES_820.11 SLES_820.12|✅    |UDPBD  | ✅        |❌             |❌             | ❌  |  ❔   | |
+|Devil May Cry 3 (SPECIAL EDITION)|SLUS_213.61 SLES_541.86|✅    |UDPBD  | ✅         |❌             |❌             | ❌    |❔   | |
 |Dragon Ball Z Infinite World      |SLUS_218.42|✅    |MX4SIO  | ✅         |❌             |❌             | ✅       |❔| |
 |Dragon Ball Z Budokai Tenkaichi 3 |SLUS_216.78|✅    |MX4SIO  | ✅         |❌             |❌             | ✅       | ❔||
 |Dragon Ball Z Budokai Tenkaichi 3 |SLES_549.43|✅    |UDPBD USB| ✅          |❌             |❌             | ✅       |❔| |
@@ -65,8 +65,8 @@ Multiple devices and title IDs can be listed in their respective columns for eac
 |Marvel vs Capcom 2          |SLUS_204.86|✅    |HDD UDPBD| ✅         |❌             |❌             | ❌       | ❔||
 |MegaMan Anniversary Collection|SLUS_208.33|✅  |UDPBD  | ✅         |❌             |❌             | ❌       | ❔||
 |MegaMan X Collection        |SLUS_213.70|✅    |UDPBD  | ✅         |❌             |❌             | ❌       | ❔||
-|Metal Gear Solid 2: Substance|SLES_820.09|✅    |UDPBD  | ✅         |❌             |❌             | ❌       | ❔||
-|Metal Gear Solid 3: Subsistence|SLES_820.48 SLES_820.49|✅    |UDPBD  |✅          |❌             |❌             | ❌| ❔      | |
+|Metal Gear Solid 2: Substance|SLUS_205.54 SLES_820.09|✅    |UDPBD  | ✅         |❌             |❌             | ❌       | ❔|NTSC ONLY: Emulate DVD-DL must be enabled.|
+|Metal Gear Solid 3: Subsistence|SLUS_213.59 SLUS_212.43 SLES_820.48 SLES_820.49|✅    |UDPBD  |✅          |❌             |❌             | ❌| ❔      | |
 |Namco Museum                |SLUS_202.73|✅    |UDPBD  | ✅         |❌             |❌             | ❌       | ❔||
 |Namco Museum 50th Anniversary|SLUS_202.73GH|✅ |UDPBD  | ✅         |❌             |❌             | ❌       | ❔||
 |NASCAR Thunder 2004          |SLUS_208.24|✅    |MX4SIO  | ✅         |❌             |❌             |✅        |❔ ||

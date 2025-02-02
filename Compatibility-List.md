@@ -44,6 +44,7 @@ Multiple devices and title IDs can be listed in their respective columns for eac
 |Half-Life                   |SLUS_200.66|✅    |HDD    | ❌          |❌             |❌             | ❌       | ❔||
 |Half-Life                   |SLUS_200.66|✅    |UDPBD USB| ✅         |❌             |❌             | ✅       |❔ ||
 |Harvey Birdman: Attorney at Law|SLUS_216.80|✅    |HDD  | ✅         |❌             |❌             | ❌       | ❔||
+|Hitman: Blood Money         |SLUS_211.08|✅    |MX4SIO  | ❌         |❌             |❌             | ❌       | ❌||
 |Hot Shots Tennis|SCUS_976.10|❌    |MX4SIO  | ❌         |✅             |❌             | ✅      |❔ |If enabled, boot logo will show, but game will fail to load.|
 |Hyper Street Fighter II: The Anniversary Edition|SLES_524.44|✅    |UDPBD  | ❌         |❌             |❌             | ❌       | ❔||
 |Ico                         |SCUS_971.13 SCES_507.60|✅    |MX4SIO UDPBD USB|❌            |   ❌          |❌            |  ❌      |❔||
@@ -51,7 +52,7 @@ Multiple devices and title IDs can be listed in their respective columns for eac
 |Jak II                      |SCUS_972.65|✅    |UDPBD USB| ✅         |❌             |✅             | ✅       |❔||
 |Jak 3                       |SCUS_973.30|✅    |UDPBD USB| ✅         |❌             |✅             | ✅       |❔||
 |Jak-X: Combat Racing        |SCUS_974.29|✅    |HDD    |✅            |   ❌          |❌            |  ❌      |❔||
-|Jet X2O                     |SCUS_971.73|✅    |HDD    | ✅           |❌             |❌             | ❌       |❔| |
+|Jet X2O                     |SCUS_971.73|✅    |HDD    | ✅           |❌             |❌             | ❌       |❌| |
 |Kidou Senshi Gundam Ver 1.5       |SLPS_250.61|✅    |MX4SIO  | ✅         |❌             |❌             | ✅    |❔   | |
 |King Arthur                 |SLUS_210.46|✅    |USB    | ✅           |❌             |❌             | ❌       |❔ ||
 |The King of Fighters 2000   |SLUS_208.34|✅    |MX4SIO  | ✅         |❌             |❌             | ✅       |❔ ||
@@ -73,6 +74,7 @@ Multiple devices and title IDs can be listed in their respective columns for eac
 |Need for Speed: Most Wanted: Black Edition|SLUS_213.51|✅ |UDPBD USB| ✅         |❌             |❌             | ✅       |❔ ||
 |Need for Speed: Carbon      |SLUS_214.93|✅    |MX4SIO | ✅           |❌             |❌             | ❌       | ❔||
 |Need for Speed: ProStreet   |SLUS_216.58|✅    |MX4SIO | ✅           |❌             |❌             | ❌       | ❔||
+|The Operateive: No One Lives Forever|SLUS_200.28|✅    |MX4SIO  | ❌         |❌             |❌             | ❌       | ❌||
 |Outrun 2006                 |SLUS_212.74|✅    |UDPBD  | ✅         |❌             |❌             | ❌       | ❔||
 |Pac-Man World 2             |SLUS_202.24|✅    |MX4SIO | ✅           |❌             |❌             | ❌       | ❔||
 |The Plan                    |SLUS-21466 |✅    |HDD    | ✅         |❌             |❌             | ❌       | ❔||

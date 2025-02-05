@@ -23,14 +23,14 @@ Multiple devices and title IDs can be listed in their respective columns for eac
 |Bloody Roar 3               |SLUS_202.12|✅    |HDD    | ✅         |❌             |❌             | ❌       | ❔||
 |Capcom vs SNK 2             |SLUS_202.46|✅    |UDPBD  | ✅         |❌             |❌             | ❌       | ❔||
 |Crazy Taxi                  |SLUS_202.02|✅    |UDPBD  | ✅         |❌             |❌             | ❌       | ❔||
-|Cy Girls                    |SLES_820.18 SLES_820.19|❌    |UDPBD  |❌          |❌             |❌             | ❌       | ❔|Game boots but after that it doesn't even reach the title screen (NTSC SCPH-90010)|
+|Cy Girls                    |SLES_820.18 SLES_820.19|❌    |UDPBD  |❌          |❌             |❌             | ❌       | ❔|Game boots but it doesn't reach the title screen (NTSC SCPH-90010)|
 |Devil May Cry               |SLUS_202.16 SLES_503.58|✅    |UDPBD  |❌          |❌             |❌             | ✅| ❔      | |
 |Devil May Cry 2             |SLUS_204.84 SLUS_206.27 SLES_820.11 SLES_820.12|✅    |UDPBD  | ✅        |❌             |❌             | ✅  |  ❔   | |
 |Devil May Cry 3 (SPECIAL EDITION)|SLUS_213.61 SLES_541.86|✅    |UDPBD  | ✅         |❌             |❌             | ✅    |❔   | |
 |Dragon Ball Z Infinite World      |SLUS_218.42|✅    |MX4SIO  | ✅         |❌             |❌             | ✅       |❔| |
 |Dragon Ball Z Budokai Tenkaichi 3 |SLUS_216.78|✅    |MX4SIO  | ✅         |❌             |❌             | ✅       | ❔||
 |Dragon Ball Z Budokai Tenkaichi 3 |SLES_549.43|✅    |UDPBD USB| ✅          |❌             |❌             | ✅       |❔| |
-|Downhill Domination         |SCUS_971.77|✅    |UDPBD USB| ✅         |❌             |❌             | ✅       |❔ ||
+|Downhill Domination         |SCUS_971.77|✅    |UDPBD USB| ✅         |❌             |❌             | ✅       |❔ |Disable Fast reads to prevent crashes.|
 |Family Guy Video Game!     |SLUS_215.60|✅    |UDPBD  | ✅         |❌             |❌             | ❌       | ❔||
 |The Fast and the Furious    |SLUS_214.49|✅    |UDPBD  | ✅         |❌             |❌             | ❌       | ❔||
 |The Getaway                 |SCUS_971.33|✅    |HDD    | ✅         |❌             |❌             | ❌       | ❔||

@@ -23,13 +23,14 @@ Multiple devices and title IDs can be listed in their respective columns for eac
 |Bloody Roar 3               |SLUS_202.12|✅    |HDD    | ✅         |❌             |❌             | ❌       | ❔||
 |Capcom vs SNK 2             |SLUS_202.46|✅    |UDPBD  | ✅         |❌             |❌             | ❌       | ❔||
 |Crazy Taxi                  |SLUS_202.02|✅    |UDPBD  | ✅         |❌             |❌             | ❌       | ❔||
-|Devil May Cry               |SLUS_202.16 SLES_503.58|✅    |UDPBD  |❌          |❌             |❌             | ❌| ❔      | |
-|Devil May Cry 2             |SLUS_204.84 SLUS_206.27 SLES_820.11 SLES_820.12|✅    |UDPBD  | ✅        |❌             |❌             | ❌  |  ❔   | |
-|Devil May Cry 3 (SPECIAL EDITION)|SLUS_213.61 SLES_541.86|✅    |UDPBD  | ✅         |❌             |❌             | ❌    |❔   | |
+|Cy Girls                    |SLES_820.18 SLES_820.19|❌    |UDPBD  |❌          |❌             |❌             | ❌       | ❔|Game boots but after that it doesn't even reach the title screen (NTSC SCPH-90010)|
+|Devil May Cry               |SLUS_202.16 SLES_503.58|✅    |UDPBD  |❌          |❌             |❌             | ✅| ❔      | |
+|Devil May Cry 2             |SLUS_204.84 SLUS_206.27 SLES_820.11 SLES_820.12|✅    |UDPBD  | ✅        |❌             |❌             | ✅  |  ❔   | |
+|Devil May Cry 3 (SPECIAL EDITION)|SLUS_213.61 SLES_541.86|✅    |UDPBD  | ✅         |❌             |❌             | ✅    |❔   | |
 |Dragon Ball Z Infinite World      |SLUS_218.42|✅    |MX4SIO  | ✅         |❌             |❌             | ✅       |❔| |
 |Dragon Ball Z Budokai Tenkaichi 3 |SLUS_216.78|✅    |MX4SIO  | ✅         |❌             |❌             | ✅       | ❔||
 |Dragon Ball Z Budokai Tenkaichi 3 |SLES_549.43|✅    |UDPBD USB| ✅          |❌             |❌             | ✅       |❔| |
-|Downhill Domination         |SCUS_971.77|✅    |UDPBD USB| ✅         |❌             |❌             | ❌       |❔ ||
+|Downhill Domination         |SCUS_971.77|✅    |UDPBD USB| ✅         |❌             |❌             | ✅       |❔ ||
 |Family Guy Video Game!     |SLUS_215.60|✅    |UDPBD  | ✅         |❌             |❌             | ❌       | ❔||
 |The Fast and the Furious    |SLUS_214.49|✅    |UDPBD  | ✅         |❌             |❌             | ❌       | ❔||
 |The Getaway                 |SCUS_971.33|✅    |HDD    | ✅         |❌             |❌             | ❌       | ❔||
@@ -47,7 +48,7 @@ Multiple devices and title IDs can be listed in their respective columns for eac
 |Hitman: Blood Money         |SLUS_211.08|✅    |MX4SIO MMCE| ❌         |❌             |❌             | ❌       | ❌||
 |Hot Shots Tennis|SCUS_976.10|❌    |MX4SIO  | ❌         |✅             |❌             | ✅      |❔ |If enabled, boot logo will show, but game will fail to load.|
 |Hyper Street Fighter II: The Anniversary Edition|SLES_524.44|✅    |UDPBD  | ❌         |❌             |❌             | ❌       | ❔||
-|Ico                         |SCUS_971.13 SCES_507.60|✅    |MX4SIO UDPBD USB|❌            |   ❌          |❌            |  ❌      |❔||
+|Ico                         |SCUS_971.13 SCES_507.60|✅    |MX4SIO UDPBD USB|❌            |   ❌          |❌            |  ✅      |❔||
 |Jak & Daxter                |SCUS_971.24|✅    |HDD MX4SIO UDPBD USB|✅         |   ❌          |✅             |  ✅      |❔| |
 |Jak II                      |SCUS_972.65|✅    |UDPBD USB| ✅         |❌             |✅             | ✅       |❔||
 |Jak 3                       |SCUS_973.30|✅    |UDPBD USB| ✅         |❌             |✅             | ✅       |❔||
@@ -67,8 +68,8 @@ Multiple devices and title IDs can be listed in their respective columns for eac
 |Marvel vs Capcom 2          |SLUS_204.86|✅    |HDD UDPBD| ✅         |❌             |❌             | ❌       | ❔||
 |MegaMan Anniversary Collection|SLUS_208.33|✅  |UDPBD  | ✅         |❌             |❌             | ❌       | ❔||
 |MegaMan X Collection        |SLUS_213.70|✅    |UDPBD  | ✅         |❌             |❌             | ❌       | ❔||
-|Metal Gear Solid 2: Substance|SLUS_205.54 SLES_820.09|✅    |UDPBD  | ✅         |❌             |❌             | ❌       | ❔|NTSC ONLY: Emulate DVD-DL must be enabled.|
-|Metal Gear Solid 3: Subsistence|SLUS_213.59 SLUS_212.43 SLES_820.48 SLES_820.49|✅    |UDPBD  |✅          |❌             |❌             | ❌| ❔      | |
+|Metal Gear Solid 2: Substance|SLUS_205.54 SLES_820.09|✅    |UDPBD  | ✅         |❌             |❌             | ✅       | ❔|NTSC ONLY: Emulate DVD-DL must be enabled.|
+|Metal Gear Solid 3: Subsistence|SLUS_213.59 SLUS_212.43 SLES_820.48 SLES_820.49|✅    |UDPBD  |✅          |❌             |❌             | ✅| ❔      | |
 |Namco Museum                |SLUS_202.73|✅    |UDPBD  | ✅         |❌             |❌             | ❌       | ❔||
 |Namco Museum 50th Anniversary|SLUS_202.73GH|✅ |UDPBD  | ✅         |❌             |❌             | ❌       | ❔||
 |NASCAR Thunder 2004          |SLUS_208.24|✅    |MX4SIO  | ✅         |❌             |❌             |✅        |❔ ||
@@ -101,12 +102,13 @@ Multiple devices and title IDs can be listed in their respective columns for eac
 |Sly Cooper / Sly Raccoon    |SCUS_971.98 SCES_509.17|✅    |UDPBD  | ✅         |❌             |❌             | ❌ |❔      | |
 |Sly 2 - Band of Thieves     |SCES_525.29|✅    |UDPBD  | ✅         |❌             |❌             | ❌       | ❔||
 |Sly 3 - Honor Among Thieves |SCES_534.09|✅    |UDPBD  | ✅         |❌             |❌             | ❌       | ❔||
-|SOCOM: U.S. Navy SEALs      |SCUS_972.30 SCES_509.28|✅    |UDPBD USB| ✅         |❌             |❌             | ❌  |❔     | |
-|SOCOM II: U.S. Navy SEALs   |SCUS_972.75 SCES_519.04|✅    |UDPBD USB| ✅         |❌             |❌             | ❌   | ❔   | |
-|SOCOM 3: U.S. Navy SEALs    |SCUS_974.74 SCES_533.00|✅    |UDPBD USB| ✅         |❌             |❌             | ❌    |  ❔ | |
-|SOCOM: U.S. Navy SEALs: Combined Assault|SCUS_975.45 SCES_544.77|✅    |UDPBD USB| ✅         |❌             |❌             | ❌ |❔      | |
+|SOCOM: U.S. Navy SEALs      |SCUS_972.30 SCES_509.28|✅    |UDPBD USB| ✅         |❌             |❌             | ✅  |❔     | |
+|SOCOM II: U.S. Navy SEALs   |SCUS_972.75 SCES_519.04|✅    |UDPBD USB| ✅         |❌             |❌             | ✅   | ❔   | |
+|SOCOM 3: U.S. Navy SEALs    |SCUS_974.74 SCES_533.00|✅    |UDPBD USB| ✅         |❌             |❌             | ✅    |  ❔ | |
+|SOCOM: U.S. Navy SEALs: Combined Assault|SCUS_975.45 SCES_544.77|✅    |UDPBD USB| ✅         |❌             |❌             | ✅ |❔      | |
 |Sonic Gems Collection       |SLES_533.50|✅    |UDPBD  | ✅         |❌             |❌             | ❌       | ❔||
-|Sonic Mega Collection Plus  |SLUS_209.17|✅    |UDPBD  | ✅         |❌             |❌             | ❌       | ❔||
+|Sonic Mega Collection Plus  |SLUS_209.17|✅    |UDPBD  | ✅         |❌             |❌             | ✅       | ❔||
+|Sonic Heores                |SLUS_207.18|✅    |UDPBD  | ✅         |❌             |❌             | ✅       | ❔||
 |Sonic Unleashed             |SLUS_218.46|✅    |UDPBD USB| ✅         |❌             |❌             | ✅       | ❔||
 |Street Fighter Anniversary Collection|SLUS_209.49|✅    |UDPBD  | ✅        |❌             |❌             | ❌    |❔   | |
 |Street Fighter Alpha Anthology|SLUS_213.17|✅    |UDPBD  | ✅         |❌             |❌             | ❌       | ❔||

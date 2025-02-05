@@ -5,6 +5,7 @@ Multiple devices and title IDs can be listed in their respective columns for eac
 
 | Title                 |Title ID   |Progessive|Progressive Line Doubled|Progressive Field-Flipped|Progressive Field Flipped Line Doubled|Notes     |
 | :--------------------:|:---------:|:---------:|:---------------------:|:-----------------------:|:------------------------------------:|:--------:|
+|Cy Girls               |SLES_820.18 SLES_820.19|❌|❔|❌|❔||
 |Devil May Cry          |SLUS_202.16 SLES_503.58|✅|❔|✅|❔|PS2 Boot Logo is not visible if GSM is enabled|
 |Devil May Cry 2        |SLUS_204.84 SLUS_206.27 SLES_820.11 SLES_820.12|❌|❔|❌|❔||
 |Devil May Cry 3 (SPECIAL EDITION)|SLUS_213.61 SLES_541.86|✅|❔|❌|❔|PS2 Boot Logo is not visible if GSM is enabled|
@@ -28,6 +29,7 @@ Multiple devices and title IDs can be listed in their respective columns for eac
 |Sly Cooper / Sly Raccoon|SCES_509.17|✅|❔|✅|❔||
 |Sly 2 - Band of Thieves |SCES_525.29|✅|❔|✅|❔||
 |Sly 3 - Honor Among Thieves|SCES_534.09|✅|❔|✅|❔||
+|Sonic Heores           |SLUS_207.18|❌|❔|❌|❔||
 |SOCOM: U.S. Navy SEALs |SCUS_972.30|❌|❔|❌|❔||
 |SOCOM II: U.S. Navy SEALs|SCUS_972.75|❌|❔|❌|❔||
 |SOCOM 3: U.S. Navy SEALs|SCUS_974.74 SCES_533.00|❌|❔|❌|❔||

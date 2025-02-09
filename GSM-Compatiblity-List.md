@@ -11,6 +11,7 @@ Multiple devices and title IDs can be listed in their respective columns for eac
 |Devil May Cry 3 (SPECIAL EDITION)|SLUS_213.61 SLES_541.86|✅|❔|❌|❔|PS2 Boot Logo is not visible if GSM is enabled|
 |Downhill Domination    |SCUS_971.77|❌|❔|❌|❔||
 |Half-Life              |SLUS_200.66|❌|❔|❌|❔||
+|Headhunter             |SLUS_204.16|❌|❌|✅|✅||
 |ICO                    |SCUS_971.13 SCES_507.60|✅|❔|✅|❔||
 |Jet X20                |SCUS_971.73|⚠️|❔|❔|❔|Reverts to interlaced on some menus|
 |Jak & Daxter           |SCUS_971.24|✅|❔|✅|❔||

@@ -15,7 +15,8 @@ Multiple devices and title IDs can be listed in their respective columns for eac
 |ATV Offroad Fury 2          |SCUS_972.11|✅    |HDD UDPBD| ✅        |❌            |❌             | ❌       | ❔||
 |ATV Offroad Fury 3          |SCUS_975.14|✅    |HDD    | ✅         |❌             |❌             | ❌       | ❔||
 |Auto Modellista             |SLUS_206.42|✅    |UDPBD  | ✅         |❌             |❌             | ❌       | ❔||
-|Avatar: The Last Airbender |SLUS_213.95|✅    |MX4SIO | ✅           |❌             |❌             | ❌       | ❔||
+|Avatar: The Last Airbender |SLUS_213.95|✅    |MX4SIO| ✅           |❌             |❌             | ❌       | ❌||
+|Avatar: The Last Airbender |SLUS_213.95|✅    |USB| ❌           |✅             |❌             | ❌       | ❌||
 |Avatar: The Last Airbender - The Burning Earth|SLUS_215.88|✅    |MX4SIO |❌            |✅             |❌             | ❌       | ❔||
 |Biohazard - Outbreak        |SLPM_654.28|✅    |MX4SIO  | ✅         |❌             |❌             | ✅       | ❔||
 |Biohazard - Outbreak - File 2        |SLPM_656.92|✅  |MX4SIO  | ✅         |❌             |❌             | ✅    |  ❔ | |
@@ -80,6 +81,7 @@ Multiple devices and title IDs can be listed in their respective columns for eac
 |The Operateive: No One Lives Forever|SLUS_200.28|✅    |MX4SIO MMCE| ❌         |❌             |❌             | ❌       | ❌||
 |Outrun 2006                 |SLUS_212.74|✅    |UDPBD  | ✅         |❌             |❌             | ❌       | ❔||
 |Pac-Man World 2             |SLUS_202.24|✅    |MX4SIO | ✅           |❌             |❌             | ❌       | ❔||
+|Pirates of the Caribbean: At World's End|SLUS_215.45|✅    |USB|❌         |❌             |❌             | ❌       |❌| |
 |The Plan                    |SLUS-21466 |✅    |HDD    | ✅         |❌             |❌             | ❌       | ❔||
 |Pipo Sarou 2001          |SCPS_110.34|✅    |MX4SIO  | ✅         |❌             |❌             |✅        | ❔||
 |Primal                      |SCUS_971.42|✅    |UDPBD USB| ✅         |❌             |❌             | ✅       |❔| |

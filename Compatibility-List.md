@@ -36,7 +36,7 @@ Multiple devices and title IDs can be listed in their respective columns for eac
 |The Fast and the Furious    |SLUS_214.49|✅    |UDPBD  | ✅         |❌             |❌             | ❌       | ❔||
 |The Getaway                 |SCUS_971.33|✅    |HDD    | ✅         |❌             |❌             | ❌       | ❔||
 |God of War                  |SCUS_973.99 SCES_531.33|✅    |UDPBD USB| ✅        |❌             |❌             | ❌| ❔      | |
-|Grand Theft Auto III        |SLUS_200.62 SLES_507.93|✅    |HDD UDPBD|  ✅         |❌             |❌             | ❌| ❔      | |
+|Grand Theft Auto III        |SLUS_200.62 SLES_507.93 SLES_503.30|✅    |HDD UDPBD MMCE|  ✅         |❌             |❌             | ❌| ❔      | |
 |Grand Theft Auto: San Andreas|SLUS_209.46|✅    |UDPBD USB| ✅         |  ❌           |❌             | ❌       |❔ ||
 |Gran Turismo 3: A-Spec      |PBPX_955.03|✅    |UDPBD  | ✅         |❌             |❌             | ❌       |❔|Emulate DVD-DL must be enabled.|
 |Gran Turismo 3: A-Spec      |SCES-50294|✅    |UDPBD  | ✅         |❌             |❌             | ❌       |❔||
@@ -75,6 +75,7 @@ Multiple devices and title IDs can be listed in their respective columns for eac
 |Namco Museum                |SLUS_202.73|✅    |UDPBD  | ✅         |❌             |❌             | ❌       | ❔||
 |Namco Museum 50th Anniversary|SLUS_202.73GH|✅ |UDPBD  | ✅         |❌             |❌             | ❌       | ❔||
 |NASCAR Thunder 2004          |SLUS_208.24|✅    |MX4SIO  | ✅         |❌             |❌             |✅        |❔ ||
+|NBA Street Vol. 2|SLUS_206.51|✅   |UDPBD MMCE| ❌           |❌             |❌             | ❌       | ❔|Tested using default settings on 2.6.6|
 |Need for Speed: Most Wanted: Black Edition|SLUS_213.51|✅ |UDPBD USB| ✅         |❌             |❌             | ✅       |❔ ||
 |Need for Speed: Carbon      |SLUS_214.93|✅    |MX4SIO | ✅           |❌             |❌             | ❌       | ❔||
 |Need for Speed: ProStreet   |SLUS_216.58|✅    |MX4SIO | ✅           |❌             |❌             | ❌       | ❔||
@@ -119,12 +120,15 @@ Multiple devices and title IDs can be listed in their respective columns for eac
 |Test Drive                  |SCUS_202.13|✅    |UDPBD  | ✅         |❌             |❌             | ❌       | ❔||
 |Tiger Woods PGA Tour 2004   |SLUS_207.57|✅    |MX4SIO | ✅         |❌             |❌             | ❌       | ❔||
 |Tokyo Xtreme Racer Zero     |SLUS_201.89|✅    |UDPBD  | ❌         |✅             |✅             | ❌       | ❔||
+|Tony Hawk's Pro Skater 3|SLES_504.35|✅   |UDPBD MMCE| ❌           |❌             |❌             | ❌       | ❔|Tested using default settings on 2.6.6|
+|Tony Hawk's Pro Skater 4|SLES_511.30|✅   |UDPBD MMCE| ❌           |❌             |❌             | ❌       | ❔|Tested using default settings on 2.6.6|
 |Tourist Trophy              |SCUS_975.02|✅    |UDPBD  | ✅         |❌             |❌             | ❌       | ❔||
 |Twisted Metal Black         |SCUS_971.01|✅    |HDD    | ❌           |❌             |❌             | ❌       |❔ ||
 |Ultimate Spider-Man         |SLUS_212.85|✅    |UDPBD  | ✅         |❌             |❌             | ❌       | ❔||
 |War of the Monsters         |SCUS_971.97|✅    |HDD    | ✅        |❌             |❌             | ❌       | ❔||
 |Whiplash                    |SLUS_206.84|✅    |HDD MX4SIO| ✅        |❌             |❌             | ❌       |❔| |
 |WRC: World Rally Championship|SCES_501.39|✅   |UDPBD  | ✅           |❌             |❌             | ❌       | ❔||
+|WWE SmackDown! Here Comes the Pain|SLES_520.36|✅   |UDPBD MMCE| ❌           |❌             |❌             | ❌       | ❔|Tested using default settings on 2.6.6|
 |XIII                        |SLES_512.44|✅    |UDPBD USB| ✅         |❌             |❌             | ❌       | ❔||
 |Yakuza                      |SLUS_213.48 SLES_541.71|✅    |UDPBD  | ✅         |❌             |❌             | ❌ |❔      | |
 |Yakuza 2                    |SLUS_217.69 SLES_552.42|✅    |UDPBD  | ✅         |❌             |❌             | ❌  |❔     |Emulate DVD-DL must be enabled.|

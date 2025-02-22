@@ -119,6 +119,7 @@ Multiple devices and title IDs can be listed in their respective columns for eac
 |Tekken 5                    |SLUS_210.59|✅    |UDPBD  | ✅         |❌             |❌             | ❌       | ❔||
 |Test Drive                  |SCUS_202.13|✅    |UDPBD  | ✅         |❌             |❌             | ❌       | ❔||
 |Tiger Woods PGA Tour 2004   |SLUS_207.57|✅    |MX4SIO | ✅         |❌             |❌             | ❌       | ❔||
+|TNA Impact!|SLES_551.50|✅   |UDPBD| ❌           |❌             |❌             | ❌       | ❔|Tested using default settings on 2.6.6|
 |Tokyo Xtreme Racer Zero     |SLUS_201.89|✅    |UDPBD  | ❌         |✅             |✅             | ❌       | ❔||
 |Tony Hawk's Pro Skater 3|SLES_504.35|✅   |UDPBD MMCE| ❌           |❌             |❌             | ❌       | ❔|Tested using default settings on 2.6.6|
 |Tony Hawk's Pro Skater 4|SLES_511.30|✅   |UDPBD MMCE| ❌           |❌             |❌             | ❌       | ❔|Tested using default settings on 2.6.6|

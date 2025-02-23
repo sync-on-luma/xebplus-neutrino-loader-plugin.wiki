@@ -95,10 +95,7 @@ Multiple devices and title IDs can be listed in their respective columns for eac
 |Ratchet & Clank             |SCUS_971.99|✅    |HDD UDPBD USB|  ❌          |   ❌          |✅             |  ✅    | ❔ | |
 |Ratchet & Clank - Going Commando|SCUS_972.68|✅    |UDPBD USB| ✅         |❌             |❌             | ✅      | ❔| |
 |Ratchet & Clank – Up Your Arsenal|SCUS_973.53|✅    |UDPBD USB| ✅         |❌             |❌             | ✅      | ❔| |
-|Ratchet: Deadlocked         |SCUS_974.65|✅    |HDD UDPBD USB| ✅         |❌             |❌             | ✅        |
-|Ratchet & Clank - Going Commando|SCUS_972.68|✅    |UDPBD USB| ✅         |❌             |❌             | ✅      | ❔| |
-|Ratchet & Clank – Up Your Arsenal|SCUS_973.53|✅    |UDPBD USB| ✅         |❌             |❌             | ✅      | ❔| |
-|Ratchet: Deadlocked         |SCUS_974.65|✅    |HDD UDPBD USB| ✅         |❌             |❌             | ✅       |❔| |
+|Ratchet: Deadlocked         |SCUS_974.65|✅    |HDD UDPBD USB| ✅         |❌             |❌             | ✅        | ❔| |
 |Rule of Rose         |SLUS_214.48|✅    |MX4SIO| ❌         |❌             |❌             | ❌       |❔| |
 |Saru! Get You! Million Monkeys         |SCPS_151.15|✅    |MX4SIO| ✅         |❌             |❌             | ✅     |❔  
 |Sega Ages 2500 Series Vol 04: Space Harrier   |SLPM_623.84|✅    |USB|❌          |❌             |❌          | ❌     |❌||

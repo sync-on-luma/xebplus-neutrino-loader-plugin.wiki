@@ -35,6 +35,7 @@ Multiple devices and title IDs can be listed in their respective columns for eac
 |Echo the Dolphin            |SLUS_203.94|✅  |USB|❌          |❌             |❌          | ❌     |❌||
 |Family Guy Video Game!      |SLUS_215.60|✅    |UDPBD  | ✅         |❌             |❌             | ❌       | ❔||
 |The Fast and the Furious    |SLUS_214.49|✅    |UDPBD  | ✅         |❌             |❌             | ❌       | ❔||
+|Garfield                    |SLES_528.43|✅    |MX4SIO| ❌        |❌             |❌             | ❌       |❔| |
 |The Getaway                 |SCUS_971.33|✅    |HDD    | ✅         |❌             |❌             | ❌       | ❔||
 |God of War                  |SCUS_973.99 SCES_531.33|✅    |UDPBD USB| ✅        |❌             |❌             | ❌| ❔      | |
 |Grand Theft Auto III        |SLUS_200.62 SLES_507.93 SLES_503.30|✅    |HDD UDPBD MMCE|  ✅         |❌             |❌             | ❌| ❔      | |
@@ -100,15 +101,12 @@ Multiple devices and title IDs can be listed in their respective columns for eac
 |Ratchet: Deadlocked         |SCUS_974.65|✅    |HDD UDPBD USB| ✅         |❌             |❌             | ✅       |❔| |
 |Rule of Rose         |SLUS_214.48|✅    |MX4SIO| ❌         |❌             |❌             | ❌       |❔| |
 |Saru! Get You! Million Monkeys         |SCPS_151.15|✅    |MX4SIO| ✅         |❌             |❌             | ✅     |❔  
-|Sega Ages 2500 Series Vol 04: Space Harrier |SLPM_623.84|✅  |USB|❌          |❌             |❌          | ❌     |❌|❔| |
-|Rule of Rose         |SLUS_214.48|✅    |MX4SIO| ❌         |❌             |❌             | ❌       |❔| |
-|Saru! Get You! Million Monkeys         |SCPS_151.15|✅    |MX4SIO| ✅         |❌             |❌             | ✅     |❔  
-|Sega Ages 2500 Series Vol 04: Space Harrier |SLPM_623.84|✅  |USB|❌          |❌             |❌          | ❌     |❌||
-|Sega Ages 2500 Series Vol 8: Virtua Racing |SLPM_624.43|✅    |MX4SIO  |❌         |❌             |❌             |✅  | ❔     |Only works if accurate reads is turned on.|
-|Sega Ages 2500 Series Vol 13: Outrun |SLPM_624.47|✅    |MX4SIO USB | ✅         |❌             |❌             |✅        |❔| |
+|Sega Ages 2500 Series Vol 04: Space Harrier   |SLPM_623.84|✅    |USB|❌          |❌             |❌          | ❌     |❌||
+|Sega Ages 2500 Series Vol 08: Virtua Racing   |SLPM_624.43|✅    |MX4SIO  |❌         |❌             |❌             |✅  | ❔     |Only works if accurate reads is turned on.|
+|Sega Ages 2500 Series Vol 13: Outrun          |SLPM_624.47|✅    |MX4SIO USB | ✅         |❌             |❌             |✅        |❔| |
 |Sega Ages 2500 Series Vol 16: Virtua Fighter 2|SLPM_625.47|✅    |MX4SIO  | ✅         |❌             |❌             |✅| ❔       | |
-|Sega Ages 2500 Series Vol 20: Space Harrier 2 |SLPM_626.91|✅  |USB|❌          |❌             |❌          | ❌     |❌||
-|Sega Ages 2500 Series Vol 27: Panzer Dragoon |SLPM_627.18 |✅  |USB|❌          |❌             |❌          | ❌     |❌||
+|Sega Ages 2500 Series Vol 20: Space Harrier 2 |SLPM_626.91|✅    |USB|❌          |❌             |❌          | ❌     |❌||
+|Sega Ages 2500 Series Vol 27: Panzer Dragoon  |SLPM_627.18|✅    |USB|❌          |❌             |❌          | ❌     |❌||
 |Sega Ages 2500 Series Vol 31: Cyber Troopers Virtual On |SLPM_627.67|✅    |MX4SIO  | ✅         |❌             |❌             |✅        |❔ ||
 |Sega Classics Collection    |SLUS_210.09|✅    |MX4SIO  |✅         |❌             |❌             |✅        | ❔||
 |Sega Rally 2006             |SLPM_662.12|✅    |USB|❌          |❌             |❌          | ❌     |❌||
@@ -144,6 +142,7 @@ Multiple devices and title IDs can be listed in their respective columns for eac
 |Whiplash                    |SLUS_206.84|✅    |HDD MX4SIO| ✅        |❌             |❌             | ❌       |❔| |
 |WRC: World Rally Championship|SCES_501.39|✅   |UDPBD  | ✅           |❌             |❌             | ❌       | ❔||
 |WWE SmackDown! Here Comes the Pain|SLES_520.36|✅   |UDPBD MMCE| ❌           |❌             |❌             | ❌       | ❔|Tested using default settings on 2.6.6|
+|Xenosaga Episode I          |SLUS_204.69|✅    |MX4SIO| ❌        |❌             |❌             | ❌       |❔| |
 |XIII                        |SLES_512.44|✅    |UDPBD USB| ✅         |❌             |❌             | ❌       | ❔||
 |Yakuza                      |SLUS_213.48 SLES_541.71|✅    |UDPBD  | ✅         |❌             |❌             | ❌ |❔      | |
 |Yakuza 2                    |SLUS_217.69 SLES_552.42|✅    |UDPBD  | ✅         |❌             |❌             | ❌  |❔     |Emulate DVD-DL must be enabled.|

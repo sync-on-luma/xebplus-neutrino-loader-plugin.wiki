@@ -32,7 +32,8 @@ Multiple devices and title IDs can be listed in their respective columns for eac
 |Dragon Ball Z Budokai Tenkaichi 3 |SLUS_216.78|✅    |MX4SIO  | ✅         |❌             |❌             | ✅       | ❔||
 |Dragon Ball Z Budokai Tenkaichi 3 |SLES_549.43|✅    |UDPBD USB| ✅          |❌             |❌             | ✅       |❔| |
 |Downhill Domination         |SCUS_971.77|✅    |UDPBD USB| ❌         |❌             |❌             | ✅       |❔ |Disable Fast reads to prevent crashes.|
-|Family Guy Video Game!     |SLUS_215.60|✅    |UDPBD  | ✅         |❌             |❌             | ❌       | ❔||
+|Echo the Dolphin            |SLUS_203.94|✅  |USB|❌          |❌             |❌          | ❌     |❌||
+|Family Guy Video Game!      |SLUS_215.60|✅    |UDPBD  | ✅         |❌             |❌             | ❌       | ❔||
 |The Fast and the Furious    |SLUS_214.49|✅    |UDPBD  | ✅         |❌             |❌             | ❌       | ❔||
 |The Getaway                 |SCUS_971.33|✅    |HDD    | ✅         |❌             |❌             | ❌       | ❔||
 |God of War                  |SCUS_973.99 SCES_531.33|✅    |UDPBD USB| ✅        |❌             |❌             | ❌| ❔      | |
@@ -51,6 +52,7 @@ Multiple devices and title IDs can be listed in their respective columns for eac
 |Hot Shots Tennis|SCUS_976.10|❌    |MX4SIO  | ❌         |✅             |❌             | ✅      |❔ |If enabled, boot logo will show, but game will fail to load.|
 |Hyper Street Fighter II: The Anniversary Edition|SLES_524.44|✅    |UDPBD  | ❌         |❌             |❌             | ❌       | ❔||
 |Ico                         |SCUS_971.13 SCES_507.60|✅    |MX4SIO UDPBD USB|❌            |   ❌          |❌            |  ✅      |❔||
+|Initial D - Special Stage (EN Tr) |SLPM_652.68|✅  |USB|❌          |❌             |❌          | ❌     |❌||
 |Jak & Daxter                |SCUS_971.24|✅    |HDD MX4SIO UDPBD USB|✅         |   ❌          |✅             |  ✅      |❔| |
 |Jak II                      |SCUS_972.65|✅    |UDPBD USB| ✅         |❌             |✅             | ✅       |❔||
 |Jak 3                       |SCUS_973.30|✅    |UDPBD USB| ✅         |❌             |✅             | ✅       |❔||
@@ -79,6 +81,7 @@ Multiple devices and title IDs can be listed in their respective columns for eac
 |Need for Speed: Most Wanted: Black Edition|SLUS_213.51|✅ |UDPBD USB| ✅         |❌             |❌             | ✅       |❔ ||
 |Need for Speed: Carbon      |SLUS_214.93|✅    |MX4SIO | ✅           |❌             |❌             | ❌       | ❔||
 |Need for Speed: ProStreet   |SLUS_216.58|✅    |MX4SIO | ✅           |❌             |❌             | ❌       | ❔||
+|NiGHTS into Dreams          |SLPM_669.26|✅    |USB|❌          |❌             |❌          | ❌     |❌||
 |The Operateive: No One Lives Forever|SLUS_200.28|✅    |MX4SIO MMCE| ❌         |❌             |❌             | ❌       | ❌||
 |Outrun 2006                 |SLUS_212.74|✅    |UDPBD  | ✅         |❌             |❌             | ❌       | ❔||
 |Pac-Man World 2             |SLUS_202.24|✅    |MX4SIO | ✅           |❌             |❌             | ❌       | ❔||
@@ -91,14 +94,24 @@ Multiple devices and title IDs can be listed in their respective columns for eac
 |Ratchet & Clank             |SCUS_971.99|✅    |HDD UDPBD USB|  ❌          |   ❌          |✅             |  ✅    | ❔ | |
 |Ratchet & Clank - Going Commando|SCUS_972.68|✅    |UDPBD USB| ✅         |❌             |❌             | ✅      | ❔| |
 |Ratchet & Clank – Up Your Arsenal|SCUS_973.53|✅    |UDPBD USB| ✅         |❌             |❌             | ✅      | ❔| |
+|Ratchet: Deadlocked         |SCUS_974.65|✅    |HDD UDPBD USB| ✅         |❌             |❌             | ✅        |
+|Ratchet & Clank - Going Commando|SCUS_972.68|✅    |UDPBD USB| ✅         |❌             |❌             | ✅      | ❔| |
+|Ratchet & Clank – Up Your Arsenal|SCUS_973.53|✅    |UDPBD USB| ✅         |❌             |❌             | ✅      | ❔| |
 |Ratchet: Deadlocked         |SCUS_974.65|✅    |HDD UDPBD USB| ✅         |❌             |❌             | ✅       |❔| |
 |Rule of Rose         |SLUS_214.48|✅    |MX4SIO| ❌         |❌             |❌             | ❌       |❔| |
-|Saru! Get You! Million Monkeys         |SCPS_151.15|✅    |MX4SIO| ✅         |❌             |❌             | ✅     |❔  | |
+|Saru! Get You! Million Monkeys         |SCPS_151.15|✅    |MX4SIO| ✅         |❌             |❌             | ✅     |❔  
+|Sega Ages 2500 Series Vol 04: Space Harrier |SLPM_623.84|✅  |USB|❌          |❌             |❌          | ❌     |❌|❔| |
+|Rule of Rose         |SLUS_214.48|✅    |MX4SIO| ❌         |❌             |❌             | ❌       |❔| |
+|Saru! Get You! Million Monkeys         |SCPS_151.15|✅    |MX4SIO| ✅         |❌             |❌             | ✅     |❔  
+|Sega Ages 2500 Series Vol 04: Space Harrier |SLPM_623.84|✅  |USB|❌          |❌             |❌          | ❌     |❌||
 |Sega Ages 2500 Series Vol 8: Virtua Racing |SLPM_624.43|✅    |MX4SIO  |❌         |❌             |❌             |✅  | ❔     |Only works if accurate reads is turned on.|
-|Sega Ages 2500 Series Vol 13: Outrun |SLPM_624.47|✅    |MX4SIO  | ✅         |❌             |❌             |✅        |❔| |
+|Sega Ages 2500 Series Vol 13: Outrun |SLPM_624.47|✅    |MX4SIO USB | ✅         |❌             |❌             |✅        |❔| |
 |Sega Ages 2500 Series Vol 16: Virtua Fighter 2|SLPM_625.47|✅    |MX4SIO  | ✅         |❌             |❌             |✅| ❔       | |
+|Sega Ages 2500 Series Vol 20: Space Harrier 2 |SLPM_626.91|✅  |USB|❌          |❌             |❌          | ❌     |❌||
+|Sega Ages 2500 Series Vol 27: Panzer Dragoon |SLPM_627.18 |✅  |USB|❌          |❌             |❌          | ❌     |❌||
 |Sega Ages 2500 Series Vol 31: Cyber Troopers Virtual On |SLPM_627.67|✅    |MX4SIO  | ✅         |❌             |❌             |✅        |❔ ||
 |Sega Classics Collection    |SLUS_210.09|✅    |MX4SIO  |✅         |❌             |❌             |✅        | ❔||
+|Sega Rally 2006             |SLPM_662.12|✅    |USB|❌          |❌             |❌          | ❌     |❌||
 |Shadow of the Colossus      |SCUS_974.72 SCES_533.26|✅    |UDPBD USB| ✅         |❌             |❌             | ❌ |❔      | |
 |Shox                        |SLUS_205.33 |✅    |HDD UDPBD  | ✅         |❌             |❌             | ❌       |❔ ||
 |Singstar 90's               |SCUS_976.26 |✅    |HDD    | ✅         |❌             |❌             | ❌       |❔ ||
@@ -119,6 +132,7 @@ Multiple devices and title IDs can be listed in their respective columns for eac
 |Tekken 5                    |SLUS_210.59|✅    |UDPBD  | ✅         |❌             |❌             | ❌       | ❔||
 |Test Drive                  |SCUS_202.13|✅    |UDPBD  | ✅         |❌             |❌             | ❌       | ❔||
 |Tiger Woods PGA Tour 2004   |SLUS_207.57|✅    |MX4SIO | ✅         |❌             |❌             | ❌       | ❔||
+|Thunder Force VI            |SLPM_550.96|✅  |USB|❌          |❌             |❌          | ❌     |❌||
 |TNA Impact!|SLES_551.50|✅   |UDPBD| ❌           |❌             |❌             | ❌       | ❔|Tested using default settings on 2.6.6|
 |Tokyo Xtreme Racer Zero     |SLUS_201.89|✅    |UDPBD  | ❌         |✅             |✅             | ❌       | ❔||
 |Tony Hawk's Pro Skater 3|SLES_504.35|✅   |UDPBD MMCE| ❌           |❌             |❌             | ❌       | ❔|Tested using default settings on 2.6.6|

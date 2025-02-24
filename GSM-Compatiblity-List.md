@@ -5,6 +5,7 @@ Multiple devices and title IDs can be listed in their respective columns for eac
 
 | Title                 |Title ID   |Progessive|Progressive Line Doubled|Progressive Field-Flipped|Progressive Field Flipped Line Doubled|Notes     |
 | :--------------------:|:---------:|:---------:|:---------------------:|:-----------------------:|:------------------------------------:|:--------:|
+|Breath of Fire Dragon Quarter|SLUS_204.99|❔|❔|✅|❌||
 |Castlevania Lament of Innocence |SLUS_207.33|❌|❌|❌|❌||
 |Cy Girls               |SLES_820.18 SLES_820.19|❌|❔|❌|❔||
 |Devil May Cry          |SLUS_202.16 SLES_503.58|✅|❔|✅|❔|PS2 Boot Logo is not visible if GSM is enabled|

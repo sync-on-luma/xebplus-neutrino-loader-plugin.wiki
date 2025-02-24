@@ -5,6 +5,7 @@ Multiple devices and title IDs can be listed in their respective columns for eac
 
 | Title                 |Title ID   |Progessive|Progressive Line Doubled|Progressive Field-Flipped|Progressive Field Flipped Line Doubled|Notes     |
 | :--------------------:|:---------:|:---------:|:---------------------:|:-----------------------:|:------------------------------------:|:--------:|
+|Castlevania Lament of Innocence |SLUS_.|❌|❌|❌|❌||
 |Cy Girls               |SLES_820.18 SLES_820.19|❌|❔|❌|❔||
 |Devil May Cry          |SLUS_202.16 SLES_503.58|✅|❔|✅|❔|PS2 Boot Logo is not visible if GSM is enabled|
 |Devil May Cry 2        |SLUS_204.84 SLUS_206.27 SLES_820.11 SLES_820.12|❌|❔|❌|❔||
@@ -18,7 +19,7 @@ Multiple devices and title IDs can be listed in their respective columns for eac
 |Jak II                 |SCUS_972.65|✅|❔|✅|❔||
 |Jak 3                  |SCUS_973.30|✅|❔|✅|❔||
 |Klonoa 2               |SLUS_201.51 SCES_503.54|✅|❔|✅|❔||
-|Metal Gear Solid 2: Substance|SLUS_205.54 SLES_820.09|❌|❔|❌|❔||
+|Metal Gear Solid 2: Substance|SLUS_205.54 SLES_820.09|✅|✅|✅|✅|Works on MX4SIO with SLUS20554 both main game and skateboard mode.|
 |Metal Gear Solid 3: Subsistence|SLUS_213.59 SCUS_212.43 SLES_820.48 SLES_820.49|❌|❔|❌|❔||
 |Need for Speed: Most Wanted (BLACK EDITION)|SLUS_213.51|✅|❔|✅|❔|PS2 Boot Logo is not visible if GSM is enabled|
 |Ratchet & Clank        |SCUS_971.99|❌|❔|❌|❔||

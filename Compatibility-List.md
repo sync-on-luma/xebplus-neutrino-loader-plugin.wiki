@@ -22,7 +22,9 @@ Multiple devices and title IDs can be listed in their respective columns for eac
 |Biohazard - Outbreak - File 2        |SLPM_656.92|✅  |MX4SIO  | ✅         |❌             |❌             | ✅    |  ❔ | |
 |Black                       |SLES_538.86|✅    |USB UDPBD  | ✅         |❌             |❌             | ❌       | ❔||
 |Bloody Roar 3               |SLUS_202.12|✅    |HDD    | ✅         |❌             |❌             | ❌       | ❔||
+|Breath of Fire Dragon Quarter|SLUS_204.99|✅   |MX4SIO | ✅         |❔             |❔             | ❔       | ❔||
 |Capcom vs SNK 2             |SLUS_202.46|✅    |UDPBD  | ✅         |❌             |❌             | ❌       | ❔||
+|Castlevania Lament of Innocence |SLUS_207.33|✅|MX4SIO | ❔         |❔             |❔             | ❔       | ❔||
 |Crazy Taxi                  |SLUS_202.02|✅    |UDPBD  | ✅         |❌             |❌             | ❌       | ❔||
 |Cy Girls                    |SLES_820.18 SLES_820.19|❌    |UDPBD  |❌          |❌             |❌             | ❌       | ❔|Game boots but it doesn't reach the title screen (NTSC SCPH-90010)|
 |Devil May Cry               |SLUS_202.16 SLES_503.58|✅    |UDPBD  |❌          |❌             |❌             | ✅| ❔      | |
@@ -127,6 +129,7 @@ Multiple devices and title IDs can be listed in their respective columns for eac
 |Tekken 5                    |SLUS_210.59|✅    |UDPBD  | ✅         |❌             |❌             | ❌       | ❔||
 |Test Drive                  |SCUS_202.13|✅    |UDPBD  | ✅         |❌             |❌             | ❌       | ❔||
 |Tiger Woods PGA Tour 2004   |SLUS_207.57|✅    |MX4SIO | ✅         |❌             |❌             | ❌       | ❔||
+|Tim Burton's The Nighmare Before Christmas - Oogie's Revenge|SLUS_208.60|✅|MX4SIO | ❔|❔ |❔      | ❔       | ❔||
 |Thunder Force VI            |SLPM_550.96|✅  |USB|❌          |❌             |❌          | ❌     |❌||
 |TNA Impact!|SLES_551.50|✅   |UDPBD| ❌           |❌             |❌             | ❌       | ❔|Tested using default settings on 2.6.6|
 |Tokyo Xtreme Racer Zero     |SLUS_201.89|✅    |UDPBD  | ❌         |✅             |✅             | ❌       | ❔||

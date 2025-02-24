@@ -5,7 +5,7 @@ Multiple devices and title IDs can be listed in their respective columns for eac
 
 | Title                 |Title ID   |Progessive|Progressive Line Doubled|Progressive Field-Flipped|Progressive Field Flipped Line Doubled|Notes     |
 | :--------------------:|:---------:|:---------:|:---------------------:|:-----------------------:|:------------------------------------:|:--------:|
-|Castlevania Lament of Innocence |SLUS_.|❌|❌|❌|❌||
+|Castlevania Lament of Innocence |SLUS_207.33|❌|❌|❌|❌||
 |Cy Girls               |SLES_820.18 SLES_820.19|❌|❔|❌|❔||
 |Devil May Cry          |SLUS_202.16 SLES_503.58|✅|❔|✅|❔|PS2 Boot Logo is not visible if GSM is enabled|
 |Devil May Cry 2        |SLUS_204.84 SLUS_206.27 SLES_820.11 SLES_820.12|❌|❔|❌|❔||

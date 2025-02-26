@@ -77,10 +77,13 @@ Multiple devices and title IDs can be listed in their respective columns for eac
 |MegaMan X Collection        |SLUS_213.70|✅    |UDPBD  | ✅         |❌             |❌             | ❌       | ❔||
 |Metal Gear Solid 2: Substance|SLUS_205.54 SLES_820.09|✅    |UDPBD  | ✅         |❌             |❌             | ✅       | ❔|NTSC ONLY: Emulate DVD-DL must be enabled.|
 |Metal Gear Solid 3: Subsistence|SLUS_213.59 SLUS_212.43 SLES_820.48 SLES_820.49|✅    |UDPBD  |✅          |❌             |❌             | ✅| ❔      | |
+|Mortal Kombat Armageddon|SLES_541.56|✅   |UDPBD| ❌           |❌             |❌             | ❌       | ❌|Tested using default settings on 2.7|
+|Mortal Kombat Deadly Alliance|SLES_507.17|✅   |UDPBD| ❌           |❌             |❌             | ❌       | ❌|Tested using default settings on 2.7|
+|Mortal Kombat Deception|SLES_527.05|✅   |UDPBD| ❌           |❌             |❌             | ❌       | ❌|Tested using default settings on 2.7|
 |Namco Museum                |SLUS_202.73|✅    |UDPBD  | ✅         |❌             |❌             | ❌       | ❔||
 |Namco Museum 50th Anniversary|SLUS_202.73GH|✅ |UDPBD  | ✅         |❌             |❌             | ❌       | ❔||
 |NASCAR Thunder 2004          |SLUS_208.24|✅    |MX4SIO  | ✅         |❌             |❌             |✅        |❔ ||
-|NBA Street Vol. 2|SLUS_206.51|✅   |UDPBD MMCE| ❌           |❌             |❌             | ❌       | ❔|Tested using default settings on 2.6.6|
+|NBA Street Vol. 2|SLUS_206.51|✅   |UDPBD MMCE| ❌           |❌             |❌             | ❌       | ❌|Tested using default settings on 2.6.6|
 |Need for Speed: Most Wanted: Black Edition|SLUS_213.51|✅ |UDPBD USB| ✅         |❌             |❌             | ✅       |❔ ||
 |Need for Speed: Carbon      |SLUS_214.93|✅    |MX4SIO | ✅           |❌             |❌             | ❌       | ❔||
 |Need for Speed: ProStreet   |SLUS_216.58|✅    |MX4SIO | ✅           |❌             |❌             | ❌       | ❔||
@@ -131,17 +134,17 @@ Multiple devices and title IDs can be listed in their respective columns for eac
 |Tiger Woods PGA Tour 2004   |SLUS_207.57|✅    |MX4SIO | ✅         |❌             |❌             | ❌       | ❔||
 |Tim Burton's The Nighmare Before Christmas - Oogie's Revenge|SLUS_208.60|✅|MX4SIO | ❔|❔ |❔      | ❔       | ❔||
 |Thunder Force VI            |SLPM_550.96|✅  |USB|❌          |❌             |❌          | ❌     |❌||
-|TNA Impact!|SLES_551.50|✅   |UDPBD| ❌           |❌             |❌             | ❌       | ❔|Tested using default settings on 2.6.6|
+|TNA Impact!|SLES_551.50|✅   |UDPBD| ❌           |❌             |❌             | ❌       | ❌|Tested using default settings on 2.6.6|
 |Tokyo Xtreme Racer Zero     |SLUS_201.89|✅    |UDPBD  | ❌         |✅             |✅             | ❌       | ❔||
-|Tony Hawk's Pro Skater 3|SLES_504.35|✅   |UDPBD MMCE| ❌           |❌             |❌             | ❌       | ❔|Tested using default settings on 2.6.6|
-|Tony Hawk's Pro Skater 4|SLES_511.30|✅   |UDPBD MMCE| ❌           |❌             |❌             | ❌       | ❔|Tested using default settings on 2.6.6|
+|Tony Hawk's Pro Skater 3|SLES_504.35|✅   |UDPBD MMCE| ❌           |❌             |❌             | ❌       | ❌|Tested using default settings on 2.6.6|
+|Tony Hawk's Pro Skater 4|SLES_511.30|✅   |UDPBD MMCE| ❌           |❌             |❌             | ❌       | ❌|Tested using default settings on 2.6.6|
 |Tourist Trophy              |SCUS_975.02|✅    |UDPBD  | ✅         |❌             |❌             | ❌       | ❔||
 |Twisted Metal Black         |SCUS_971.01|✅    |HDD    | ❌           |❌             |❌             | ❌       |❔ ||
 |Ultimate Spider-Man         |SLUS_212.85|✅    |UDPBD  | ✅         |❌             |❌             | ❌       | ❔||
 |War of the Monsters         |SCUS_971.97|✅    |HDD    | ✅        |❌             |❌             | ❌       | ❔||
 |Whiplash                    |SLUS_206.84|✅    |HDD MX4SIO| ✅        |❌             |❌             | ❌       |❔| |
 |WRC: World Rally Championship|SCES_501.39|✅   |UDPBD  | ✅           |❌             |❌             | ❌       | ❔||
-|WWE SmackDown! Here Comes the Pain|SLES_520.36|✅   |UDPBD MMCE| ❌           |❌             |❌             | ❌       | ❔|Tested using default settings on 2.6.6|
+|WWE SmackDown! Here Comes the Pain|SLES_520.36|✅   |UDPBD MMCE| ❌           |❌             |❌             | ❌       | ❌|Tested using default settings on 2.6.6|
 |Xenosaga Episode I          |SLUS_204.69|✅    |MX4SIO| ❌        |❌             |❌             | ❌       |❔| |
 |XIII                        |SLES_512.44|✅    |UDPBD USB| ✅         |❌             |❌             | ❌       | ❔||
 |Yakuza                      |SLUS_213.48 SLES_541.71|✅    |UDPBD  | ✅         |❌             |❌             | ❌ |❔      | |

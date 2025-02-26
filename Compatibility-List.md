@@ -37,6 +37,7 @@ Multiple devices and title IDs can be listed in their respective columns for eac
 |Echo the Dolphin            |SLUS_203.94|✅  |USB|❌          |❌             |❌          | ❌     |❌||
 |Family Guy Video Game!      |SLUS_215.60|✅    |UDPBD  | ✅         |❌             |❌             | ❌       | ❔||
 |The Fast and the Furious    |SLUS_214.49|✅    |UDPBD  | ✅         |❌             |❌             | ❌       | ❔||
+|FIFA Street|SLES_530.64|✅   |UDPBD| ❌           |❌             |❌             | ❌       | ❌|Tested using default settings on 2.7|
 |Garfield                    |SLES_528.43|✅    |MX4SIO| ❌        |❌             |❌             | ❌       |❔| |
 |The Getaway                 |SCUS_971.33|✅    |HDD    | ✅         |❌             |❌             | ❌       | ❔||
 |God of War                  |SCUS_973.99 SCES_531.33|✅    |UDPBD USB| ✅        |❌             |❌             | ❌| ❔      | |
@@ -138,6 +139,7 @@ Multiple devices and title IDs can be listed in their respective columns for eac
 |Tokyo Xtreme Racer Zero     |SLUS_201.89|✅    |UDPBD  | ❌         |✅             |✅             | ❌       | ❔||
 |Tony Hawk's Pro Skater 3|SLES_504.35|✅   |UDPBD MMCE| ❌           |❌             |❌             | ❌       | ❌|Tested using default settings on 2.6.6|
 |Tony Hawk's Pro Skater 4|SLES_511.30|✅   |UDPBD MMCE| ❌           |❌             |❌             | ❌       | ❌|Tested using default settings on 2.6.6|
+|Tony Hawk's Underground|SLES_518.48|✅   |UDPBD| ❌           |❌             |❌             | ❌       | ❌|Tested using default settings on 2.7|
 |Tourist Trophy              |SCUS_975.02|✅    |UDPBD  | ✅         |❌             |❌             | ❌       | ❔||
 |Twisted Metal Black         |SCUS_971.01|✅    |HDD    | ❌           |❌             |❌             | ❌       |❔ ||
 |Ultimate Spider-Man         |SLUS_212.85|✅    |UDPBD  | ✅         |❌             |❌             | ❌       | ❔||

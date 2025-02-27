@@ -53,7 +53,7 @@ Multiple devices and title IDs can be listed in their respective columns for eac
 |Half-Life                   |SLUS_200.66|✅    |UDPBD USB| ✅         |❌             |❌             | ✅       |❌ ||
 |Harvey Birdman: Attorney at Law|SLUS_216.80|✅    |HDD  | ✅         |❌             |❌             | ❌       | ❔||
 |Headhunter                  |SLUS_204.16|✅    |MX4SIO | ❌         |❌             |❌             | ❌       | ❔|Little FMVs stuttering|
-|Hitman: Blood Money         |SLUS_211.08|✅    |MX4SIO MMCE| ❌         |❌             |❌             | ❌       | ❌||
+|Hitman: Blood Money         |SLUS_211.08|✅    |MX4SIO MMCE USB| ❌         |❌             |❌             | ❌       | ❌||
 |Hot Shots Tennis|SCUS_976.10|❌    |MX4SIO  | ❌         |✅             |❌             | ✅      |❔ |If enabled, boot logo will show, but game will fail to load.|
 |Hyper Street Fighter II: The Anniversary Edition|SLES_524.44|✅    |UDPBD  | ❌         |❌             |❌             | ❌       | ❔||
 |Ico                         |SCUS_971.13 SCES_507.60|✅    |MX4SIO UDPBD USB|❌            |   ❌          |❌            |  ✅      |❌||
@@ -90,7 +90,7 @@ Multiple devices and title IDs can be listed in their respective columns for eac
 |Need for Speed: Carbon      |SLUS_214.93|✅    |MX4SIO | ✅           |❌             |❌             | ❌       | ❔||
 |Need for Speed: ProStreet   |SLUS_216.58|✅    |MX4SIO | ✅           |❌             |❌             | ❌       | ❔||
 |NiGHTS into Dreams          |SLPM_669.26|✅    |USB|❌          |❌             |❌          | ❌     |❌||
-|The Operateive: No One Lives Forever|SLUS_200.28|✅    |MX4SIO MMCE| ❌         |❌             |❌             | ❌       | ❌||
+|The Operateive: No One Lives Forever|SLUS_200.28|✅    |MX4SIO MMCE USB| ❌         |❌             |❌             | ❌       | ❌||
 |Outrun 2006                 |SLUS_212.74|✅    |UDPBD  | ✅         |❌             |❌             | ❌       | ❔||
 |Pac-Man World 2             |SLUS_202.24|✅    |MX4SIO | ✅           |❌             |❌             | ❌       | ❔||
 |Pirates of the Caribbean: At World's End|SLUS_215.45|✅    |USB|❌         |❌             |❌             | ❌       |❌| |
@@ -150,6 +150,7 @@ Multiple devices and title IDs can be listed in their respective columns for eac
 |WRC: World Rally Championship|SCES_501.39|✅   |UDPBD  | ✅           |❌             |❌             | ❌       | ❔||
 |WWE SmackDown! Here Comes the Pain|SLES_520.36|✅   |UDPBD MMCE| ❌           |❌             |❌             | ❌       | ❌|Tested using default settings on 2.6.6|
 |Xenosaga Episode I          |SLUS_204.69|✅    |MX4SIO| ❌        |❌             |❌             | ❌       |❔| |
+|Xenosaga Episode IIII       |SLUS_213.89 SLUS_214.17|✅    |MMCE USB   | ❌        |❌             |❌             | ❌       |❌ | |
 |XIII                        |SLES_512.44|✅    |UDPBD USB| ✅         |❌             |❌             | ❌       | ❔||
 |Yakuza                      |SLUS_213.48 SLES_541.71|✅    |UDPBD  | ✅         |❌             |❌             | ❌ |❌      | |
 |Yakuza 2                    |SLUS_217.69 SLES_552.42|✅    |UDPBD  | ✅         |❌             |❌             | ❌  |❌     |Emulate DVD-DL must be enabled.|

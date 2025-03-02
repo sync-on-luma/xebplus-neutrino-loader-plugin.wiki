@@ -12,6 +12,7 @@ Multiple devices and title IDs can be listed in their respective columns for eac
 |Ape Escape 2                |SLUS_206.85|✅    |UDPBD  | ✅         |❌             |❌             | ❌       |❔ ||
 |Ape Escape 3                |SCUS_975.01|✅    |MX4SIO  | ✅         |❌             |❌             | ✅       | ❔||
 |Arcana Hearts               |SLUS_217.20|✅    |UDPBD  | ✅         |❌             |❌             | ❌       |❔ ||
+|ATV Offroad Fury            |SCUS_971.04|✅    |HDD     | ❌        |❌            |❌             | ❌       | ❌||
 |ATV Offroad Fury 2          |SCUS_972.11|✅    |HDD UDPBD| ✅        |❌            |❌             | ❌       | ❔||
 |ATV Offroad Fury 3          |SCUS_975.14|✅    |HDD    | ✅         |❌             |❌             | ❌       | ❔||
 |Auto Modellista             |SLUS_206.42|✅    |UDPBD  | ✅         |❌             |❌             | ❌       | ❔||
@@ -104,7 +105,8 @@ Multiple devices and title IDs can be listed in their respective columns for eac
 |Ratchet & Clank – Up Your Arsenal|SCUS_973.53|✅    |UDPBD USB| ✅         |❌             |❌             | ✅      | ❌| |
 |Ratchet: Deadlocked         |SCUS_974.65|✅    |HDD UDPBD USB| ✅         |❌             |❌             | ✅        | ❌| |
 |Resident Evil 4             |SLUS_211.34|✅    |UDPBD  | ✅         |❌             |✅             | ✅       | ❌| |
-|Rule of Rose         |SLUS_214.48|✅    |MX4SIO| ❌         |❌             |❌             | ❌       |❔| |
+|Rule of Rose                |SLUS_214.48|✅    |MX4SIO| ❌         |❌             |❌             | ❌       |❔| |
+|Rygar: The Legendary Adventure|SLUS_204.71|✅    |HDD   | ❌         |❌             |❌             | ❌       |❌| |
 |Saru! Get You! Million Monkeys         |SCPS_151.15|✅    |MX4SIO| ✅         |❌             |❌             | ✅     |❔  
 |Sega Ages 2500 Series Vol 04: Space Harrier   |SLPM_623.84|✅    |USB|❌          |❌             |❌          | ❌     |❌||
 |Sega Ages 2500 Series Vol 08: Virtua Racing   |SLPM_624.43|✅    |MX4SIO  |❌         |❌             |❌             |✅  | ❔     |Only works if accurate reads is turned on.|

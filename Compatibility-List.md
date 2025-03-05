@@ -118,6 +118,7 @@ Multiple devices and title IDs can be listed in their respective columns for eac
 |Sega Classics Collection    |SLUS_210.09|✅    |MX4SIO  |✅         |❌             |❌             |✅        | ❔||
 |Sega Rally 2006             |SLPM_662.12|✅    |USB|❌          |❌             |❌          | ❌     |❌||
 |Shadow of the Colossus      |SCUS_974.72 SCES_533.26|✅    |UDPBD USB| ✅         |❌             |❌             | ❌ |❌      | |
+|Shadow Man 2 - The Scond Coming|SLUS_204.13|✅    |HDD| ❌         |❌             |❌             | ❌ |❌      | |
 |Shox                        |SLUS_205.33 |✅    |HDD UDPBD  | ✅         |❌             |❌             | ❌       |❔ ||
 |Singstar 90's               |SCUS_976.26 |✅    |HDD    | ✅         |❌             |❌             | ❌       |❔ ||
 |Singstar Boy Bands vs Girl Bands|SCES_551.78|✅    |HDD    | ✅         |❌             |❌             | ❌       |❔| |

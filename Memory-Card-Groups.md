@@ -18,7 +18,7 @@ Please note that individual title IDs may only appear in one group each. For mul
 |Jak-X: Combat Racing        |SCES-53286, SCUS-97429, SLES-53286|Reads save data of Ratchet Deadlocked and previous Jak games to unlock bonuses.|
 |Jak 3                      |SCED-52952, SCES-52460, SCKA-20040, SCUS-97330, SLES-52460, SCUS-97516||
 |Jak II (Renegade)          |SCPS-15021, SCPS-15057, SCES-51608, SLES-51608, SCKA-20010, SCUS-97265||
-|Jak & Daxter - The Precursor Legacy|SCES-50614, PAPX-90223, SCES-50361, SCUS-97124, SLES-50361|
+|Jak & Daxter - The Precursor Legacy|PAPX-90223, SCES-50361, SCUS-97124|
 |Ratchet Deadlocked         |SCKA-20060, SCUS-97465, SCES-53285, SLES-53285, SCPS-15100, SCAJ-20157, SCPS-19321, SCPS-19328||
 
 #### Group 02 - XEBP_100.02
@@ -92,7 +92,7 @@ Please note that individual title IDs may only appear in one group each. For mul
 #### Group 11 - XEBP_100.11
 | Game Title                  |Title IDs   |Cross-Game Features                                     |
 |:--------------------------:|:-----------:|:-------------------------------------------------------:|
-|Resident Evil Outbreak      |SCES-50987, SCES-51589, SLES-51589, SLUS-20765|Unlock items purchased in RE Outbreak - File #2.|
+|Resident Evil Outbreak      |SCES-51589, SLES-51589, SLUS-20765|Unlock items purchased in RE Outbreak - File #2.|
 |Resident Evil Outbreak - File #2|SCES-53319, SLES-53319, SLUS-20984|Import save data from Resident Evil Outbreak.||
 
 #### Group 12 - XEBP_100.12
@@ -309,7 +309,7 @@ This is the single largest memory card group, both in terms of number of games a
 |Pro Evolution Soccer 2      |SLES-51114, SCES-51114||
 |Pro Evolution Soccer 3      |SCES-51912, SCES-51915, SLES-51912, SLES-51915|Import data from PES 1 & 2|
 |Pro Evolution Soccer 4      |SCES-52760, SCES-52800, SLES-52760, SLES-52800|Import data from PES 3|
-|Pro Evolution Soccer 5      |SCES-53444, SCES-53544, SCES-53545, SLES-53444, SLES-53544, SLES-53545, TLES-53544|Import data from PES 4|
+|Pro Evolution Soccer 5      |SCES-53444, SCES-53544, SCES-53545, SLES-53444, SLES-53544, SLES-53545|Import data from PES 4|
 |Pro Evolution Soccer 6      |SCES-54203, SCES-54204, SCES-54360, SCES-54361, SCES-54362, SLES-54203, SLES-54204, SLES-54360, SLES-54361, SLES-54362|Import data from PES 5|
 |Pro Evolution Soccer 2008   |SLES-54913, SLUS-21685|Import data from PES 6|
 |Pro Evolution Soccer 2009   |SLES-55406, SLUS-21821|Import data from PES 2008|
@@ -330,7 +330,7 @@ This is the single largest memory card group, both in terms of number of games a
 #### Group 42 - XEBP_100.42
 | Game Title                  |Title IDs   |Cross-Game Features                                     |
 |:--------------------------:|:-----------:|:-------------------------------------------------------:|
-|Monster Hunter              |SCES-52707, SLES-52707, SLPM-65495, SLUS-20896, TLES-52707||
+|Monster Hunter              |SCES-52707, SLES-52707, SLPM-65495, SLUS-20896||
 |Monster Hunter G            |SLPM-74248, SLKA-25219, SLPM-65869|Unlock 4th gallery if a Monster Hunter save file that has been online is present.|
 
 #### Group 43 - XEBP_100.43

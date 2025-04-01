@@ -35,6 +35,7 @@ Multiple devices and title IDs can be listed in their respective columns for eac
 |Dragon Ball Z Infinite World      |SLUS_218.42|✅    |MX4SIO  | ✅         |❌             |❌             | ✅       |❔| |
 |Dragon Ball Z Budokai Tenkaichi 3 |SLUS_216.78|✅    |MX4SIO  | ✅         |❌             |❌             | ✅       | ❔||
 |Dragon Ball Z Budokai Tenkaichi 3 |SLES_549.43|✅    |UDPBD USB| ✅          |❌             |❌             | ✅       |❔| |
+|Dragon Ball Z Budokai Tenkaichi 3 |SLES_549.43|✅    |HDL| ❌          |❌             |❌             | ❌       |❌| |
 |Downhill Domination         |SCUS_971.77|✅    |UDPBD USB| ❌         |❌             |❌             | ✅       |❌ |Disable Fast reads to prevent crashes.|
 |Echo the Dolphin            |SLUS_203.94|✅  |USB|❌          |❌             |❌          | ❌     |❌||
 |Family Guy Video Game!      |SLUS_215.60|✅    |UDPBD  | ✅         |❌             |❌             | ❌       | ❔||

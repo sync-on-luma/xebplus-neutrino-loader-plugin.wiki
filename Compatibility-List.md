@@ -43,6 +43,7 @@ Multiple devices and title IDs can be listed in their respective columns for eac
 |FIFA Street|SLES_530.64|✅   |UDPBD| ❌           |❌             |❌             | ❌       | ❌|Tested using default settings on 2.7|
 |Garfield                    |SLES_528.43|✅    |MX4SIO| ❌        |❌             |❌             | ❌       |❔| |
 |The Getaway                 |SCUS_971.33|✅    |HDD    | ✅         |❌             |❌             | ❌       | ❔||
+|GigaWing Generations        |SLES_535.48|✅    |HDD| ❌         |❌             |❌             | ❌ |❌      | |
 |God of War                  |SCUS_973.99 SCES_531.33|✅    |UDPBD USB| ✅        |❌             |❌             | ❌| ❔      | |
 |Grand Theft Auto III        |SLUS_200.62 SLES_507.93 SLES_503.30|✅    |HDD UDPBD MMCE|  ✅         |❌             |❌             | ❌| ❔      | |
 |Grand Theft Auto: San Andreas|SLUS_209.46|✅    |UDPBD USB| ✅         |  ❌           |❌             | ❌       |❌ ||
@@ -50,7 +51,7 @@ Multiple devices and title IDs can be listed in their respective columns for eac
 |Gran Turismo 3: A-Spec      |SCES-50294|✅    |UDPBD  | ✅         |❌             |❌             | ❌       |❔||
 |Gran Turismo 4              |SCUS_973.28|✅    |UDPBD  | ✅         |❌             |❌             | ❌       | ❌||
 |Gran Turismo Concept: 2002 Tokyo-Geneva|SCES_508.58|✅    |UDPBD  | ✅         |❌             |❌             |✅|❔|Tested on PAL PS2.|
-|Guilty Gear XX Accent Core  |SLUS_216.52|✅    |UDPBD  | ✅         |❌             |❌             | ❌       | ❔||
+|Guilty Gear XX Accent Core  |SLUS_216.52|✅    |HDD UDPBD  | ✅         |❌             |❌             | ❌       | ❔||
 |Half-Life                   |SLUS_200.66|✅    |HDD    | ❌          |❌             |❌             | ❌       | ❔||
 |Half-Life                   |SLUS_200.66|✅    |UDPBD USB| ✅         |❌             |❌             | ✅       |❌ ||
 |Harvey Birdman: Attorney at Law|SLUS_216.80|✅    |HDD  | ✅         |❌             |❌             | ❌       | ❔||
@@ -121,6 +122,7 @@ Multiple devices and title IDs can be listed in their respective columns for eac
 |Shadow of the Colossus      |SCUS_974.72 SCES_533.26|✅    |UDPBD USB| ✅         |❌             |❌             | ❌ |❌      | |
 |Shadow Man 2 - The Scond Coming|SLUS_204.13|✅    |HDD| ❌         |❌             |❌             | ❌ |❌      | |
 |Shox                        |SLUS_205.33 |✅    |HDD UDPBD  | ✅         |❌             |❌             | ❌       |❔ ||
+|Silpheed: The Lost Planet   |SLUS_200.85|✅    |HDD| ❌         |❌             |❌             | ❌ |❌      | |
 |Singstar 90's               |SCUS_976.26 |✅    |HDD    | ✅         |❌             |❌             | ❌       |❔ ||
 |Singstar Boy Bands vs Girl Bands|SCES_551.78|✅    |HDD    | ✅         |❌             |❌             | ❌       |❔| |
 |Sly Cooper / Sly Raccoon    |SCUS_971.98 SCES_509.17|✅    |UDPBD  | ✅         |❌             |❌             | ❌ |❌      | |

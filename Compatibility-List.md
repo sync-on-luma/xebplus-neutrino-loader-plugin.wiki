@@ -21,8 +21,8 @@ Multiple devices and title IDs can be listed in their respective columns for eac
 |Avatar: The Last Airbender - The Burning Earth|SLUS_215.88|✅    |MX4SIO |❌            |✅             |❌             | ❌       | ❔||
 |Biohazard - Outbreak        |SLPM_654.28|✅    |MX4SIO  | ✅         |❌             |❌             | ✅       | ❔||
 |Biohazard - Outbreak - File 2        |SLPM_656.92|✅  |MX4SIO  | ✅         |❌             |❌             | ✅    |  ❔ | |
-|Black                       |SLES_538.86|✅    |USB UDPBD  | ✅         |❌             |❌             | ❌       | ❔||
-|Bloody Roar 3               |SLUS_202.12|✅    |HDD    | ✅         |❌             |❌             | ❌       | ❔||
+|Black                       |SLES_538.86|✅    |USB UDPBD  | ✅         |❌             |❌             | ❌       | ❌||
+|Bloody Roar 3               |SLUS_202.12 SLPM-62055|✅    |HDD UDPBD| ✅         |❌             |❌             | ❌       | ❔||
 |Breath of Fire Dragon Quarter|SLUS_204.99|✅   |MX4SIO | ✅         |❔             |❔             | ❔       | ❔||
 |Capcom vs SNK 2             |SLUS_202.46|✅    |UDPBD  | ✅         |❌             |❌             | ❌       | ❔||
 |Castlevania Lament of Innocence |SLUS_207.33|✅|MX4SIO | ❔         |❔             |❔             | ❔       | ❔||
@@ -80,6 +80,7 @@ Multiple devices and title IDs can be listed in their respective columns for eac
 |Marvel vs Capcom 2          |SLUS_204.86|✅    |HDD UDPBD| ✅         |❌             |❌             | ❌       | ❔||
 |MegaMan Anniversary Collection|SLUS_208.33|✅  |UDPBD  | ✅         |❌             |❌             | ❌       | ❔||
 |MegaMan X Collection        |SLUS_213.70|✅    |UDPBD  | ✅         |❌             |❌             | ❌       | ❔||
+|Melty Blood: Act Cadenza    |SLPM_664.38|✅   |UDPBD | ✅ |❌|❌|❌|❔||
 |Metal Gear Solid 2: Substance|SLUS_205.54 SLES_820.09|✅    |UDPBD  | ✅         |❌             |❌             | ✅       | ❌|NTSC ONLY: Emulate DVD-DL must be enabled.|
 |Metal Gear Solid 3: Subsistence|SLUS_213.59 SLUS_212.43 SLES_820.48 SLES_820.49|✅    |UDPBD  |✅          |❌             |❌             | ✅| ❌      | |
 |Mortal Kombat Armageddon|SLES_541.56|✅   |UDPBD| ❌           |❌             |❌             | ❌       | ❌|Tested using default settings on 2.7|
@@ -153,6 +154,7 @@ Multiple devices and title IDs can be listed in their respective columns for eac
 |Ultimate Spider-Man         |SLUS_212.85|✅    |UDPBD  | ✅         |❌             |❌             | ❌       | ❔||
 |War of the Monsters         |SCUS_971.97|✅    |HDD    | ✅        |❌             |❌             | ❌       | ❔||
 |Whiplash                    |SLUS_206.84|✅    |HDD MX4SIO| ✅        |❌             |❌             | ❌       |❔| |
+|Wallace & Gromit: Curse of the Ware-Rabbit|SLES_536.21|✅ |UDPBD|✅ |❌             |❌             | ❌       | ❌||
 |WRC: World Rally Championship|SCES_501.39|✅   |UDPBD  | ✅           |❌             |❌             | ❌       | ❔||
 |WWE SmackDown! Here Comes the Pain|SLES_520.36|✅   |UDPBD MMCE| ❌           |❌             |❌             | ❌       | ❌|Tested using default settings on 2.6.6|
 |Xenosaga Episode I          |SLUS_204.69|✅    |MX4SIO| ❌        |❌             |❌             | ❌       |❔| |

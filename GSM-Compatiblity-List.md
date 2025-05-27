@@ -33,6 +33,6 @@ Multiple title IDs can be listed in their respective columns for each title. If 
 |SOCOM 3: U.S. Navy SEALs|SCUS_974.74 SCES_533.00|Default    |240p   480p|None         ||
 |SOCOM: U.S. Navy SEALs: Combined Assault|SCUS_975.45|Default    |240p   480p|None         ||
 |Sonic Gems Collection|SLPM_660.74|Default Progressive|240p   480p|None|Only Sonic The Fighters may run at 240p|
-|Sonic Heores           |SLUS_207.18 |Default    |240p   480p|None         ||
+|Sonic Heroes           |SLUS_207.18 |Default    |240p   480p|None         ||
 |Yakuza                 |SLUS_213.48 |Default    |240p   480p|None         ||
 |Yakuza 2               |SLUS_217.69 |Default    |240p   480p|None         ||

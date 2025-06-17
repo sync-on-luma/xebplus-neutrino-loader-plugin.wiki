@@ -77,6 +77,7 @@ Multiple devices and title IDs can be listed in their respective columns for eac
 |Killzone                    |SCUS_974.02 SCES_520.04|✅    |MX4SIO UDPBD USB| ✅           |❌             |❌             | ❌       | ❌||
 |Klonoa 2                    |SLUS_201.51 SCES_503.54|✅    |HDD UDPBD USB| ❌           |❌             |❌             | ❌       |❌|Fast reads cause audio issues.|
 |LEGO Star Wars              |SLUS_210.83|✅    |MX4SIO | ✅           |❌             |❌             | ❌       | ❔||
+|LEGO Star Wars              |SLUS_210.83|✅    |MMCE   | ✅           | ✅             |❌             | ❌       | ❌ ||
 |Marvel vs Capcom 2          |SLUS_204.86|✅    |HDD UDPBD| ✅         |❌             |❌             | ❌       | ❔||
 |MegaMan Anniversary Collection|SLUS_208.33|✅  |UDPBD  | ✅         |❌             |❌             | ❌       | ❔||
 |MegaMan X Collection        |SLUS_213.70|✅    |UDPBD  | ✅         |❌             |❌             | ❌       | ❔||

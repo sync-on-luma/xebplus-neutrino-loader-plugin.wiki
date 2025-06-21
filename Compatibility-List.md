@@ -69,7 +69,7 @@ Multiple devices and title IDs can be listed in their respective columns for eac
 |Kidou Senshi Gundam Ver 1.5       |SLPS_250.61|✅    |MX4SIO  | ✅         |❌             |❌             | ✅    |❔   | |
 |King Arthur                 |SLUS_210.46|✅    |USB    | ✅           |❌             |❌             | ❌       |❔ ||
 |King of Fighters 2000       |SLUS_208.34|✅    |MX4SIO  | ✅         |❌             |❌             | ✅       |❔ ||
-|King of Fighters: Maximum Impact|SLES_528.98|✅    |MMCE  | ❌          |❌             |❌             | ❌        |❌  ||
+|King of Fighters: Maximum Impact|SLES_528.98|✅    |MMCE USB | ❌          |❌             |❌             | ❌        |❌  ||
 |Kingdom Hearts              |SLUS_203.70|✅    |UDPBD  | ✅         |❌             |❌             | ❌       |❔ ||
 |Kingdom Hearts Final Mix    |SLPS_251.98|✅    |UDPBD  | ✅         |❌             |❌             | ✅       |❔ ||
 |Kingdom Hearts II Final Mix |SLPM_666.75|✅    |UDPBD  | ✅         |❌             |❌             | ✅       | ❔||

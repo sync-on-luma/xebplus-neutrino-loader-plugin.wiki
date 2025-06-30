@@ -555,3 +555,4 @@ The following is a list of multi-disc games that do not appear in any of the abo
 |Space Channel 5 - Special Edition           |SLUS-20806, SLUS-20807|XEBP_000.15|
 |Star Ocean 3 - Till the End of Time         |SCPS-55019, SLES-82028, SLES-82029, SLUS-20488, SLUS-20891, SLPM-66478, SLPM-66479, SCAJ-20070, SLPM-65438, SLPM-65439, SLPM-65209|XEBP_000.16|
 |Stepping Selection                          |SLPS-20018, SLPS-20019|XEBP_000.17|
+|Ribbit King Plus                            |SLUS_20837, SLUS_20914|XEBP_000.18|

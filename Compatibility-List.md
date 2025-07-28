@@ -91,6 +91,7 @@ Multiple devices and title IDs can be listed in their respective columns for eac
 |Namco Museum 50th Anniversary|SLUS_202.73GH|✅ |UDPBD  | ✅         |❌             |❌             | ❌       | ❌||
 |NASCAR Thunder 2004          |SLUS_208.24|✅    |MX4SIO  | ✅         |❌             |❌             |✅        |❔ ||
 |NBA Street Vol. 2|SLUS_206.51|✅   |UDPBD MMCE| ❌           |❌             |❌             | ❌       | ❌|Tested using default settings on 2.6.6|
+|Need for Speed: Underground 2|SLUS_210.65|✅    |MX4SIO | ✅           |❌             |❌             | ❌       | ❌||
 |Need for Speed: Most Wanted: Black Edition|SLUS_213.51|✅ |UDPBD USB| ✅         |❌             |❌             | ✅       |❔ ||
 |Need for Speed: Carbon      |SLUS_214.93|✅    |MX4SIO | ✅           |❌             |❌             | ❌       | ❔||
 |Need for Speed: ProStreet   |SLUS_216.58|✅    |MX4SIO | ✅           |❌             |❌             | ❌       | ❔||

@@ -22,7 +22,8 @@ Multiple devices and title IDs can be listed in their respective columns for eac
 |Biohazard - Outbreak        |SLPM_654.28|✅    |MX4SIO  | ✅         |❌             |❌             | ✅       | ❔||
 |Biohazard - Outbreak - File 2        |SLPM_656.92|✅  |MX4SIO  | ✅         |❌             |❌             | ✅    |  ❔ | |
 |Black                       |SLES_538.86|✅    |USB UDPBD  | ✅         |❌             |❌             | ❌       | ❌||
-|Bloody Roar 3               |SLUS_202.12 SLPM-62055|✅    |HDD UDPBD| ✅         |❌             |❌             | ❌       | ❔||
+|Bloody Roar 3               |SLUS_202.12 SLPM-620.55|✅    |HDD UDPBD| ✅         |❌             |❌             | ❌       | ❔||
+|Bomberman Land 3            |SLPM_626.43|✅   |USB | ✅         |❌             |❌             | ❌       | ❌||
 |Breath of Fire Dragon Quarter|SLUS_204.99|✅   |MX4SIO | ✅         |❔             |❔             | ❔       | ❔||
 |Capcom vs SNK 2             |SLUS_202.46|✅    |UDPBD  | ✅         |❌             |❌             | ❌       | ❔||
 |Castlevania Lament of Innocence |SLUS_207.33|✅|MX4SIO | ❔         |❔             |❔             | ❔       | ❔||

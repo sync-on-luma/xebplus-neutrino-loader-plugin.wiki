@@ -532,6 +532,11 @@ The cross-game features in this group are region locked.
 |Simple 2000 Series Vol.61: The OaneChapara|SLPM-62525, SLKA-15045||
 |Simple 2000 Series Vol.80: The O-Ane-Chan Puruu|SLPM-62638|Unlock Saki, and Aya's outfits if a Simple Seris 61 save file is present.|
 
+#### Group 72 - XEBP_100.72
+| Game Title                  |Title IDs   |Cross-Game Features                                     |
+|:--------------------------:|:-----------:|:-------------------------------------------------------:|
+|Saru! Get You! 2|SCPS-15025, SCPS-19206, SCPS-19308, SCPS-55035||
+|Saru! Get You! 2: Ukki Ukki Disc|PAPX-90330|Edit Saru! Get You! 2 save data to unlock the Saru Buster.|
 
 ## Multi-Disc Games
 The following is a list of multi-disc games that do not appear in any of the above groups. All title IDs for all discs are listed in the Title IDs field, and together form a single memory card group.

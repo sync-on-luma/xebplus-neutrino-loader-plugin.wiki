@@ -159,6 +159,7 @@ Multiple devices and title IDs can be listed in their respective columns for eac
 |Whiplash                    |SLUS_206.84|✅    |HDD MX4SIO| ✅        |❌             |❌             | ❌       |❔| |
 |Wallace & Gromit: Curse of the Ware-Rabbit|SLES_536.21|✅ |UDPBD|✅ |❌             |❌             | ❌       | ❌||
 |WRC: World Rally Championship|SCES_501.39|✅   |UDPBD  | ✅           |❌             |❌             | ❌       | ❔||
+|WRC II Extreme              |SCES_509.34|✅   |UDPBD  | ✅           |✅             |❌             | ❌       | ❌ ||
 |WWE SmackDown! Here Comes the Pain|SLES_520.36|✅   |UDPBD MMCE| ❌           |❌             |❌             | ❌       | ❌|Tested using default settings on 2.6.6|
 |Xenosaga Episode I          |SLUS_204.69|✅    |MX4SIO| ❌        |❌             |❌             | ❌       |❔| |
 |Xenosaga Episode IIII       |SLUS_213.89 SLUS_214.17|✅    |MMCE USB   | ❌        |❌             |❌             | ❌       |❌ | |

@@ -97,7 +97,7 @@ Multiple devices and title IDs can be listed in their respective columns for eac
 |Need for Speed: Carbon      |SLUS_214.93|✅    |MX4SIO | ✅           |❌             |❌             | ❌       | ❔||
 |Need for Speed: ProStreet   |SLUS_216.58|✅    |MX4SIO | ✅           |❌             |❌             | ❌       | ❔||
 |NiGHTS into Dreams          |SLPM_669.26|✅    |USB|❌          |❌             |❌          | ❌     |❌||
-|The Operateive: No One Lives Forever|SLUS_200.28|✅    |MX4SIO MMCE USB| ❌         |❌             |❌             | ❌       | ❌||
+|The Operative: No One Lives Forever|SLUS_200.28|✅    |MX4SIO MMCE USB| ❌         |❌             |❌             | ❌       | ❌||
 |Outrun 2006                 |SLUS_212.74|✅    |UDPBD  | ✅         |❌             |❌             | ❌       | ❔||
 |Pac-Man World 2             |SLUS_202.24|✅    |MX4SIO | ✅           |❌             |❌             | ❌       | ❔||
 |Pirates of the Caribbean: At World's End|SLUS_215.45|✅    |USB|❌         |❌             |❌             | ❌       |❌| |
@@ -111,6 +111,7 @@ Multiple devices and title IDs can be listed in their respective columns for eac
 |Ratchet & Clank – Up Your Arsenal|SCUS_973.53|✅    |UDPBD USB| ✅         |❌             |❌             | ✅      | ❌| |
 |Ratchet: Deadlocked         |SCUS_974.65|✅    |HDD UDPBD USB| ✅         |❌             |❌             | ✅        | ❌| |
 |Resident Evil 4             |SLUS_211.34|✅    |UDPBD  | ✅         |❌             |✅             | ✅       | ❌| |
+|Road Trip                   |SLUS_203.98|✅    |UDPBD  |❔         |❌             |✅             |❌       |❔|Avoid crashes with Unhook Syscalls (especially with widescreen cheat active).|
 |Rule of Rose                |SLUS_214.48|✅    |MX4SIO| ❌         |❌             |❌             | ❌       |❔| |
 |Rygar: The Legendary Adventure|SLUS_204.71|✅    |HDD   | ❌         |❌             |❌             | ❌       |❌| |
 |Saru! Get You! Million Monkeys         |SCPS_151.15|✅    |MX4SIO| ✅         |❌             |❌             | ✅     |❔  
@@ -124,9 +125,9 @@ Multiple devices and title IDs can be listed in their respective columns for eac
 |Sega Classics Collection    |SLUS_210.09|✅    |MX4SIO  |✅         |❌             |❌             |✅        | ❔||
 |Sega Rally 2006             |SLPM_662.12|✅    |USB|❌          |❌             |❌          | ❌     |❌||
 |Shadow of the Colossus      |SCUS_974.72 SCES_533.26|✅    |UDPBD USB| ✅         |❌             |❌             | ❌ |❌      | |
-|Shadow Man 2 - The Scond Coming|SLUS_204.13|✅    |HDD| ❌         |❌             |❌             | ❌ |❌      | |
+|Shadow Man 2 - The Second Coming|SLUS_204.13|✅    |HDD| ❌         |❌             |❌             | ❌ |❌      | |
 |Shox                        |SLUS_205.33 |✅    |HDD UDPBD  | ✅         |❌             |❌             | ❌       |❔ ||
-|Silpheed: The Lost Planet   |SLUS_200.85|✅    |HDD| ❌         |❌             |❌             | ❌ |❌      | |
+|Slipheed: The Lost Planet   |SLUS_200.85|✅    |HDD| ❌         |❌             |❌             | ❌ |❌      | |
 |Singstar 90's               |SCUS_976.26 |✅    |HDD    | ✅         |❌             |❌             | ❌       |❔ ||
 |Singstar Boy Bands vs Girl Bands|SCES_551.78|✅    |HDD    | ✅         |❌             |❌             | ❌       |❔| |
 |Sly Cooper / Sly Raccoon    |SCUS_971.98 SCES_509.17|✅    |UDPBD  | ✅         |❌             |❌             | ❌ |❌      | |
@@ -138,14 +139,14 @@ Multiple devices and title IDs can be listed in their respective columns for eac
 |SOCOM: U.S. Navy SEALs: Combined Assault|SCUS_975.45 SCES_544.77|✅    |UDPBD USB| ✅         |❌             |❌             | ✅ |❌      | |
 |Sonic Gems Collection       |SLES_533.50|✅    |UDPBD  | ✅         |❌             |❌             | ❌       | ❔||
 |Sonic Mega Collection Plus  |SLUS_209.17|✅    |UDPBD  | ✅         |❌             |❌             | ✅       | ❌||
-|Sonic Heores                |SLUS_207.18|✅    |UDPBD  | ✅         |❌             |❌             | ✅       | ❌||
-|Sonic Unleashed             |SLUS_218.46|✅    |UDPBD USB| ✅         |❌             |❌             | ✅       | ❔||
+|Sonic Heroes                |SLUS_207.18|✅    |UDPBD  | ✅         |❌             |❌             | ✅       | ❌||
+|Sonic Unleashed             |SLUS_218.46|✅    |UDPBD USB| ✅         |✅             |❌             | ✅       | ❔|UDPBD: Needed synchronous reads to avoid freeze on an Apotos werehog stage.|
 |Street Fighter Anniversary Collection|SLUS_209.49|✅    |UDPBD  | ✅        |❌             |❌             | ❌    |❔   | |
 |Street Fighter Alpha Anthology|SLUS_213.17|✅    |UDPBD  | ✅         |❌             |❌             | ❌       | ❔||
 |Tekken 5                    |SLUS_210.59|✅    |UDPBD  | ✅         |❌             |❌             | ❌       | ❔||
 |Test Drive                  |SCUS_202.13|✅    |UDPBD  | ✅         |❌             |❌             | ❌       | ❔||
 |Tiger Woods PGA Tour 2004   |SLUS_207.57|✅    |MX4SIO | ✅         |❌             |❌             | ❌       | ❔||
-|Tim Burton's The Nighmare Before Christmas - Oogie's Revenge|SLUS_208.60|✅|MX4SIO | ❔|❔ |❔      | ❔       | ❔||
+|Tim Burton's The Nightmare Before Christmas - Oogie's Revenge|SLUS_208.60|✅|MX4SIO | ❔|❔ |❔      | ❔       | ❔||
 |Thunder Force VI            |SLPM_550.96|✅  |USB|❌          |❌             |❌          | ❌     |❌||
 |TNA Impact!|SLES_551.50|✅   |UDPBD| ❌           |❌             |❌             | ❌       | ❌|Tested using default settings on 2.6.6|
 |Tokyo Xtreme Racer Zero     |SLUS_201.89|✅    |UDPBD  | ❌         |✅             |✅             | ❌       | ❔||

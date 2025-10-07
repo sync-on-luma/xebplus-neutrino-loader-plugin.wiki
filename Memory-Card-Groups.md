@@ -515,7 +515,7 @@ The cross-game features in this group are region locked.
 The cross-game features in this group are region locked.
 | Game Title                  |Title IDs   |Cross-Game Features                                     |
 |:--------------------------:|:-----------:|:-------------------------------------------------------:|
-|Simple 2000 Series Vol. 87: The Senko|SLPS-20441||
+|Simple 2000 Series Vol. 87: The Senko (also known as The Nadeshiko)|SLPS-20441||
 |Simple 2000 Series Vol.101: The Oanechan Pon|SLPS-20466|Unlock Hana and Kiku if a Simple Series 87 save file is present.|
 
 #### Group 70 - XEBP_100.70
@@ -523,7 +523,7 @@ The cross-game features in this group are region locked.
 | Game Title                  |Title IDs   |Cross-Game Features                                     |
 |:--------------------------:|:-----------:|:-------------------------------------------------------:|
 |Zombie Zone                 |SCES-53398, SLES-53398||
-|Zombie Hunters              |SCES-54461, SLES-54461|Unlock Saki, and Aya's outfits if a Zombie Zone save file is present.|
+|Zombie Hunters  (also known as Zombie Zone: Other Side)             |SCES-54461, SLES-54461|Unlock Saki, and Aya's outfits if a Zombie Zone save file is present.|
 
 #### Group 71 - XEBP_100.71
 The cross-game features in this group are region locked.

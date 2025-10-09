@@ -475,10 +475,13 @@ The cross-game features in this group are region-locked.
 |Sonic Gems Collection       |SLES-53350, SLPM-66074|Have a Sonic Heroes or SMC+ save file to unlock Vectorman.|
 
 #### Group 63 - XEBP_100.63
+The cross-game features in this group are region-locked.
 | Game Title                  |Title IDs   |Cross-Game Features                                     |
 |:--------------------------:|:-----------:|:-------------------------------------------------------:|
-|Ace Combat 5: The Unsung War|SLUS-20851, SLPS-25418, SCKA-20042||
-|Ace Combat Zero: The Belkan War|SLUS-21346, SLPS-25629, SCKA-20070|Beat the game in all 3 ace styles with AC5 save data OR obtain 3 Supreme Medals to unlock ADF-01 Falken.|
+|Ace Combat 04 - Shattered Skies|SLUS-20152, SLPS-25052, SCES-50410||
+|Ace Combat 5: The Unsung War|SLUS-20851, SLPS-25418, SCKA-20042, SCES-52424||
+|Ace Combat Zero: The Belkan War|SLUS-21346, SLPS-25629, SCKA-20070, SCES-54041|-The **X-02** can be unlocked automatically if an **AC04** save file is on your memory card, without which it requires completing two campaigns with different ace styles on any difficulty (Earning any two regular ace style medals).<br>-The **Falken** can be unlocked easier with an **AC5** save file and additionally completing three campaigns with different ace styles (Having the AC5 save file removes the usual “supreme” ace style requirement.).<br>-Both AC04 and AC5 save files can be completely empty — no progress or completion are needed.
+|
 
 #### Group 64 - XEBP_100.64
 | Game Title                  |Title IDs   |Cross-Game Features                                     |

@@ -538,6 +538,12 @@ The cross-game features in this group are region locked.
 |Saru! Get You! 2|SCPS-15025, SCPS-19206, SCPS-19308, SCPS-55035||
 |Saru! Get You! 2: Ukki Ukki Disc|PAPX-90330|Edit Saru! Get You! 2 save data to unlock the Saru Buster.|
 
+#### Group 73 - XEBP_100.73
+| Game Title                  |Title IDs   |Cross-Game Features                                     |
+|:--------------------------:|:-----------:|:-------------------------------------------------------:|
+|King of Colosseum: Shin Nihon x Zen Nihon x Pancrase Disc (Also informally known as "King Of Colosseum Red" due to its red cover)|SLPM-65176||
+|King of Colosseum: Noah x Zero-One Disc (Also informally known as "King Of Colosseum Green" due to its green cover)|SLPM-65206|King Of Colosseum Green has new game modes and a different roster, but can use a convoluted process to import save from King Of Colosseum Red to unlock all of its content in the green release as well as additional modes.|
+
 ## Multi-Disc Games
 The following is a list of multi-disc games that do not appear in any of the above groups. All title IDs for all discs are listed in the Title IDs field, and together form a single memory card group.
 

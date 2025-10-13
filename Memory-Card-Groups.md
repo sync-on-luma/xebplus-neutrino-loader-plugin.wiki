@@ -465,7 +465,9 @@ The cross-game features in this group are region-locked.
 |:--------------------------:|:-----------:|:-------------------------------------------------------:|
 |Armored Core 2              |SCES-50079, SLES-50079, SLPS-25007, SLUS-20014
 |Armored Core 2 - Another Age|SCCS-40011, SCES-50905, SCPS-55024, SLES-50905, SLPS-25040, SLUS-20249, SLPS-73411|Continue an Armored Core 2 save (does not work in PAL versions).|
-|Armored Core 3              |SCES-51399, SCPS-55014, SLES-51399, SLPS-25112, SLUS-20435, SCAJ-20011, SLPS-25169, SLPS-73420, SLPS-73417|Unlock fist-person mode if AC2 or Another Age save data is present.|
+|Armored Core 3              |SCES-51399, SCPS-55014, SLES-51399, SLPS-25112, SLUS-20435, SCAJ-20011, SLPS-25169, SLPS-73420, SLPS-73417|Toggle First Person View - Load from a memory card with an Armored Core 2 and/or Armored Core 2: Another Age saved game on it. Pause the game during a mission, arena battle or VS battle, and simultaneously keep pressed (in this order) the L1, R2, down, Square and X. The point of view switches to first person. Pause and then Unpause to go back to default view. |
+|Silent Line: Armored Core	 |SLUS-20644, SLPS 25169, SLKA 25041, SLES-52203|Continue an Armored Core 3 save|
+
 
 #### Group 62 - XEBP_100.62
 | Game Title                  |Title IDs   |Cross-Game Features                                     |
@@ -480,8 +482,7 @@ The cross-game features in this group are region-locked.
 |:--------------------------:|:-----------:|:-------------------------------------------------------:|
 |Ace Combat 04 - Shattered Skies|SLUS-20152, SLPS-25052, SCES-50410||
 |Ace Combat 5: The Unsung War|SLUS-20851, SLPS-25418, SCKA-20042, SCES-52424||
-|Ace Combat Zero: The Belkan War|SLUS-21346, SLPS-25629, SCKA-20070, SCES-54041|-The **X-02** can be unlocked automatically if an **AC04** save file is on your memory card, without which it requires completing two campaigns with different ace styles on any difficulty (Earning any two regular ace style medals).<br>-The **Falken** can be unlocked easier with an **AC5** save file and additionally completing three campaigns with different ace styles (Having the AC5 save file removes the usual “supreme” ace style requirement.).<br>-Both AC04 and AC5 save files can be completely empty — no progress or completion are needed.
-|
+|Ace Combat Zero: The Belkan War|SLUS-21346, SLPS-25629, SCKA-20070, SCES-54041|-The **X-02** can be unlocked automatically if an **AC04** save file is on your memory card, without which it requires completing two campaigns with different ace styles on any difficulty (Earning any two regular ace style medals).<br>-The **Falken** can be unlocked easier with an **AC5** save file and additionally completing three campaigns with different ace styles (Having the AC5 save file removes the usual “supreme” ace style requirement.).<br>-Both AC04 and AC5 save files can be completely empty — no progress or completion are needed.|
 
 #### Group 64 - XEBP_100.64
 | Game Title                  |Title IDs   |Cross-Game Features                                     |

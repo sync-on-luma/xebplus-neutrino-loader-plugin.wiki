@@ -555,6 +555,12 @@ The cross-game features in this group are region locked.
 |The Suffering|SLUS 20636, SLES-52531, SLED-52488, SLES-52439, SLES-51693||
 |The Suffering: Ties That Bind|SLUS 21189, SLES-53528, SLES-53526, SLES-53527, SLED-53627, SLES-53626|Completed save(s) from The Suffering (first game) can carry over to Ties That Bind, which will affect your starting morality and dialogue in the sequel. Game saves of the different endings of The Suffering allows you to decide with which morality to start with|
 
+#### Group 75 - XEBP_100.75
+| Game Title                  |Title IDs   |Cross-Game Features                                     |
+|:--------------------------:|:-----------:|:-------------------------------------------------------:|
+|Champions of Norrath|SLUS-20565, SLES-52373, SLES-52325||
+|Champions: Return to Arms|SLUS-20973, SLUS 20973, SLES-53039|Characters from the first game Champions of Norrath can be imported into the sequel Champions: Call to Arms with their levels and items, by pressing Triangle to scan memory card at the character creation screen.|
+
 ## Multi-Disc Games
 The following is a list of multi-disc games that do not appear in any of the above groups. All title IDs for all discs are listed in the Title IDs field, and together form a single memory card group.
 

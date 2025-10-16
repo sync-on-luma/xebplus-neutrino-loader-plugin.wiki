@@ -562,7 +562,7 @@ The cross-game features in this group are region locked.
 |Champions of Norrath|SLUS-20565, SLES-52373, SLES-52325||
 |Champions: Return to Arms|SLUS-20973, SLUS 20973, SLES-53039|Characters from the first game Champions of Norrath can be imported into the sequel Champions: Call to Arms with their levels and items, by pressing Triangle to scan memory card at the character creation screen.|
 
-#### Group 61 - XEBP_100.76
+#### Group 61 - XEBP_000.01 (Note: used to be Multi disk group for Armored Cored: Nexus)
 Armored Core Memory Card Group 2
 | Game Title                  |Title IDs   |Cross-Game Features                                     |
 |:--------------------------:|:-----------:|:-------------------------------------------------------:|

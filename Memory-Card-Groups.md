@@ -461,6 +461,7 @@ The cross-game features in this group are region-locked.
 |Makai Senki Disgaea 2       |SLPS-73103, SLPS-25608, SLPS-25607, SLPS-73254|Unlock Lady Samurai if Makai Senki Disaea save data is present.|
 
 #### Group 61 - XEBP_100.61
+Armored Core Memory Card Group 1
 | Game Title                  |Title IDs   |Cross-Game Features                                     |
 |:--------------------------:|:-----------:|:-------------------------------------------------------:|
 |Armored Core 2              |SCES-50079, SLES-50079, SLPS-25007, SLUS-20014
@@ -561,12 +562,19 @@ The cross-game features in this group are region locked.
 |Champions of Norrath|SLUS-20565, SLES-52373, SLES-52325||
 |Champions: Return to Arms|SLUS-20973, SLUS 20973, SLES-53039|Characters from the first game Champions of Norrath can be imported into the sequel Champions: Call to Arms with their levels and items, by pressing Triangle to scan memory card at the character creation screen.|
 
+#### Group 61 - XEBP_100.76
+Armored Core Memory Card Group 2
+| Game Title                  |Title IDs   |Cross-Game Features                                     |
+|:--------------------------:|:-----------:|:-------------------------------------------------------:|
+|Armored Core: Nexus|SLES-82036, SLPS-25338, SCAJ-20076, SLUS-20986, SLKA-25201, SLPS-73202, SLPS-25339, SLES-82037, SLUS-21079, SLKA-25202, SCAJ-20077, SLPS-73203|
+|Armored Core: Nine Breaker|SLUS 21200, SCKA 20047, SLPS 25408, SLES-53819|Import an Armored Core: Nexus save using the "CONVERT" option. As per manual "Only those parts that were available in your Armored Core: Nexus GARAGE are carried over. Parts that were never earned, discovered or purchased from the SHOP in Armored Core: Nexus do not carry over"|
+|Armored Core: Last Raven|SLUS-21338, SLPS 25730, SLPM 68520, SLPS 25462, SLES-53820|Import an Armored Core: Nexus **or** Armored Core: Nine Breaker save using the "CONVERT" option.As per manual "Only those parts that were available in your Armored Core: Nexus or Armored Core: Nine Breaker GARAGE are carried over. Parts that were never earned, discovered or purchased from the SHOP in Armored Core: Nexus or Armored Core: Nine Breaker do not carry over. Tuned parts are reverted to their default status. All converted parts are considered as "Used" and have a reduced sell price. Credits are not carried over."|
+
 ## Multi-Disc Games
 The following is a list of multi-disc games that do not appear in any of the above groups. All title IDs for all discs are listed in the Title IDs field, and together form a single memory card group.
 
 | Game Title                                 |Title IDs    |Group ID    |
 |:------------------------------------------:|:-----------:|:-----------:|
-|Armored Core Nexus                          |SLES-82036, SLPS-25338, SCAJ-20076, SLUS-20986, SLKA-25201, SLPS-73202, SLPS-25339, SLES-82037, SLUS-21079, SLKA-25202, SCAJ-20077, SLPS-73203|XEBP_000.01|
 |Ayumi Hamasaki Dome Tour 2001 - A Visual Mix|SLPM-65086, SLPM-65087|XEBP_000.02|
 |Basic Studio                                |SLPS-20084, SLPS-20085|XEBP_000.03|
 |beatmania IIDX 16 EMPRESS + PREMIUM BEST|SLPM-55221, SLPM-55222|XEBP_000.04|

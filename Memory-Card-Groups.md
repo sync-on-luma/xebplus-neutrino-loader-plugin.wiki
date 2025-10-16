@@ -546,8 +546,8 @@ The cross-game features in this group are region locked.
 #### Group 73 - XEBP_100.73
 | Game Title                  |Title IDs   |Cross-Game Features                                     |
 |:--------------------------:|:-----------:|:-------------------------------------------------------:|
-|King of Colosseum: Shin Nihon x Zen Nihon x Pancrase Disc (Also informally known as "King Of Colosseum Red" due to its red cover)|SLPM-65176||
-|King of Colosseum: Noah x Zero-One Disc (Also informally known as "King Of Colosseum Green" due to its green cover)|SLPM-65206|King Of Colosseum Green has new game modes and a different roster, but can use a convoluted process to import save from King Of Colosseum Red to unlock all of its content in the green release as well as additional Events(more tournament and league options). 
+|King of Colosseum: Shin Nihon x Zen Nihon x Pancrase Disc|SLPM-65176||
+|King of Colosseum: Noah x Zero-One Disc|SLPM-65206|King Of Colosseum Green has new game modes and a different roster, but can use a convoluted process to import save from King Of Colosseum Red to unlock all of its content in the green release as well as additional Events(more tournament and league options). 
 .|
 
 #### Group 74 - XEBP_100.74
@@ -562,8 +562,9 @@ The cross-game features in this group are region locked.
 |Champions of Norrath|SLUS-20565, SLES-52373, SLES-52325||
 |Champions: Return to Arms|SLUS-20973, SLUS 20973, SLES-53039|Characters from the first game Champions of Norrath can be imported into the sequel Champions: Call to Arms with their levels and items, by pressing Triangle to scan memory card at the character creation screen.|
 
-#### Group 61 - XEBP_000.01 (Note: used to be Multi disk group for Armored Cored: Nexus)
-Armored Core Memory Card Group 2
+#### Group 76 - XEBP_000.01
+Armored Core Memory Card Group 2  
+Note: Previously a multi disc group for Armored Cored: Nexus. Group ID maintained for compatibility.
 | Game Title                  |Title IDs   |Cross-Game Features                                     |
 |:--------------------------:|:-----------:|:-------------------------------------------------------:|
 |Armored Core: Nexus|SLES-82036, SLPS-25338, SCAJ-20076, SLUS-20986, SLKA-25201, SLPS-73202, SLPS-25339, SLES-82037, SLUS-21079, SLKA-25202, SCAJ-20077, SLPS-73203|

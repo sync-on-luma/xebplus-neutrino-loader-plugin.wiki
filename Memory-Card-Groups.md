@@ -19,14 +19,14 @@ Please note that individual title IDs may only appear in one group each. For mul
 |Jak 3                      |SCED-52952, SCES-52460, SCKA-20040, SCUS-97330, SLES-52460, SCUS-97516||
 |Jak II (Renegade)          |SCPS-15021, SCPS-15057, SCES-51608, SLES-51608, SCKA-20010, SCUS-97265||
 |Jak & Daxter - The Precursor Legacy|PAPX-90223, SCES-50361, SCUS-97124|
-|Ratchet Deadlocked         |SCKA-20060, SCUS-97465, SCES-53285, SLES-53285, SCPS-15100, SCAJ-20157, SCPS-19321, SCPS-19328||
+|Ratchet Deadlocked         |SCKA-20060, SCUS-97465, SCES-53285, SLES-53285, SCPS-15100, SCAJ-20157, SCPS-19321, SCPS-19328|Easily unlock Jak as a purchaseable skin by having a Jak-X: Combat Racing save|
 
 #### Group 02 - XEBP_100.02
 | Game Title                  |Title IDs   |Cross-Game Features                                     |
 |:--------------------------:|:-----------:|:-------------------------------------------------------:|
-|Ratchet & Clank: Up Your Arsenal|SCES-52456, SCKA-20037, SCPS-15084, SLES-52456, SCAJ-20109, SCPS-19309|Unlock a bonus skin if Ratchet & Clank save data is present.|
-|Ratchet & Clank: Going Commando|SCKA-20011, SCPS-15056, SCPS-19317, SCUS-97268, SCUS-97513|Start the game with 5 weapons if you have a completed Ratchet & Clank save game.|
-|Ratchet & Clank             |PBPX-95516, SCED-51075, SCES-50916, SCKA-20120, SCPS-15037, SCUS-97199, SLES-50916||
+|Ratchet & Clank             |PBPX-95516, SCED-51075, SCES-50916, SCKA-20120, SCPS-15037, SCUS-97199, SLES-50916|
+|Ratchet & Clank: Going Commando|SCKA-20011, SCPS-15056, SCPS-19317, SCUS-97268, SCUS-97513|A save file from **Ratchet & Clank** with the five returning weapons unlocked (Bomb Glove, Walloper, Decoy Glove, Tesla Claw, and Visibomb Gun), will make them available to purchase for free from the Gadgetron vendor in Vuckovar Canyon (On a per weapon basis).|
+|Ratchet & Clank: Up Your Arsenal|SCES-52456, SCKA-20037, SCPS-15084, SLES-52456, SCAJ-20109, SCPS-19309|-Unlock a bonus skin if any save data from the first **Ratchet & Clank** is present. <br>-Also having a save file from the first **Ratchet & Clank** past the second hoverboard race (but not to game completion, which will reset the unlock until you get past that point again) will also unlock a 10% discount applicable on any and all purchases except ammo. <br>-Having a save file from **Ratchet & Clank:Going Commando** with the five returning weapons unlocked (Miniturret Glove, Lava Gun, Shield Charger, Bouncer, and Plasma Coil) will allow you to get them free from Slim Cognito on Aquatos (On a per weapon basis).|
 
 #### Group 03 - XEBP_100.03
 | Game Title                  |Title IDs   |Cross-Game Features                                     |

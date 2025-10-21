@@ -126,6 +126,7 @@ Multiple devices and title IDs can be listed in their respective columns for eac
 |Sega Rally 2006             |SLPM_662.12|✅    |USB|❌          |❌             |❌          | ❌     |❌||
 |Shadow of the Colossus      |SCUS_974.72 SCES_533.26|✅    |UDPBD USB| ✅         |❌             |❌             | ❌ |❌      | |
 |Shadow Man 2 - The Second Coming|SLUS_204.13|✅    |HDD| ❌         |❌             |❌             | ❌ |❌      | |
+|Shin Megami Tensei: Persona 3 FES|SLES_553.54|✅    |UDPBD|✅    |✅    |❔|✅|❔|
 |Shox                        |SLUS_205.33 |✅    |HDD UDPBD  | ✅         |❌             |❌             | ❌       |❔ ||
 |Slipheed: The Lost Planet   |SLUS_200.85|✅    |HDD| ❌         |❌             |❌             | ❌ |❌      | |
 |Singstar 90's               |SCUS_976.26 |✅    |HDD    | ✅         |❌             |❌             | ❌       |❔ ||

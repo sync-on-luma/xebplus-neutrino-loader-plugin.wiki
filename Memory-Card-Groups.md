@@ -218,7 +218,7 @@ This is a large memory card group. The total space required for all save files i
 |NCAA Football 06            |SLUS-21214   ||
 |NFL Street 2                |SCES-52982, SLES-52982, SLUS-21118||
 |Burnout 3: Takedown         |SCES-52584, SCES-52585, SLAJ-25053, SLES-52584, SLES-52585, SLPM-65719, SLUS-21050, SLPM-65958, SLPM-66962, SLKA-25206||
-|Burnout Revenge             |SCES-53506, SCES-53507, SLES-5350, SLES-53507, SLPM-66108, SLUS-21242, SLKA-25304, SLAJ-25066, SLPM-66652, SLPM-55004|Unlock the Dominator Assassin if Burnout 3 save data is present.<br>Unclock the Madden Bus if Madden '06 Save data is present<br>Unlock the Black Elite Racer early if Black save data is present.|
+|Burnout Revenge             |SCES-53506, SCES-53507, SLES-53506, SLES-53507, SLPM-66108, SLUS-21242, SLKA-25304, SLAJ-25066, SLPM-66652, SLPM-55004|Unlock the Dominator Assassin if Burnout 3 save data is present.<br>Unclock the Madden Bus if Madden '06 Save data is present<br>Unlock the Black Elite Racer early if Black save data is present.|
 |Black                      |SCES-53886, SCES-54030, SLAJ-25078, SLES-54030, SLPM-66354, SLUS-21376, SLUS-29180, SLPM-66731, SLPM-66961, SLES-53886||
 
 #### Group 28 - XEBP_100.28

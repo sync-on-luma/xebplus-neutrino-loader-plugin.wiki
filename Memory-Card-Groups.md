@@ -276,7 +276,7 @@ This is a large memory card group. The total space required for all save files i
 |:--------------------------:|:-----------:|:-------------------------------------------------------:|
 |Dyanasty Warriors 5         |SCES-53339, SLES-53339, SLUS-21153||
 |Dynasty Warriors 5: Xtreme Legends|SCES-53860, SCES-53861, SCES-53862, SLES-53860, SLES-53861, SLES-53862, SLUS-21299|Import save data from Dynasty Warriors 5.|
-|Dynasty Warriors 5: Empires |SSCES-54095, SCES-54096, SCES-54097, SLES-54095, SLES-54096, SLES-54097, SLUS-21398|Import save data from Dynasty Warriors 5 and Xtreme Legends.|
+|Dynasty Warriors 5: Empires |SCES-54095, SCES-54096, SCES-54097, SLES-54095, SLES-54096, SLES-54097, SLUS-21398|Import save data from Dynasty Warriors 5 and Xtreme Legends.|
 |Romance of the Three Kingdoms IX|SLUS-20879, SLPM-65423, SLPM-66172, SLKA-25266, SLPM-66813, SLPM-66523, SLPM-66971||
 |Romance of the Three Kingdoms X|SLUS-21202, SLPM-65891, SLPM-66560|Unlock 6 new portraits if ROTK IX save data is present.<br>Unlock scenario 9 if Dynasty Warriors 5 save data is present.|
 |Romance of the Three Kingdoms XI|SLUS-21584, SLPM-66549, SLPM-66701|Unlock 2 extra scenarios if ROTK X save data is present.|

@@ -546,8 +546,8 @@ The cross-game features in this group are region locked.
 #### Group 73 - XEBP_100.73
 | Game Title                  |Title IDs   |Cross-Game Features                                     |
 |:--------------------------:|:-----------:|:-------------------------------------------------------:|
-|King of Colosseum: Shin Nihon x Zen Nihon x Pancrase Disc|SLPM-65176||
-|King of Colosseum: Noah x Zero-One Disc|SLPM-65206|King Of Colosseum Green has new game modes and a different roster, but can use a convoluted process to import save from King Of Colosseum Red to unlock all of its content in the green release as well as additional Events(more tournament and league options). 
+|King of Colosseum: Shin Nihon x Zen Nihon x Pancrase Disc|SLPM-65176|Referred to as King Of Colosseum Red due to its red cover|
+|King of Colosseum: Noah x Zero-One Disc|SLPM-65206|Referred to as King Of Colosseum Green due to its green cover.  Has new game modes and a different roster, but can use a convoluted process to import save from King Of Colosseum Red to unlock all of its content in the green release as well as additional Events (more tournament and league options). Save combining guide: https://www.thesmackdownhotel.com/games/king-of-colosseum-green 
 .|
 
 #### Group 74 - XEBP_100.74

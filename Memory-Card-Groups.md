@@ -580,7 +580,7 @@ The following is a list of multi-disc games that do not appear in any of the abo
 |Basic Studio                                |SLPS-20084, SLPS-20085|XEBP_000.03|
 |beatmania IIDX 16 EMPRESS + PREMIUM BEST|SLPM-55221, SLPM-55222|XEBP_000.04|
 |Bravo Music - Chou-Meikyokuban Limited Edition|SCPS-11019, SCPS-11020|XEBP_000.05|
-|Cy Girls                                    |SLES-82021, SLES-82020, SLUS-20697, SLUS-20854, SLES-82021, SLPM-65506, SLPM-65507, SLPM-65742, SLPM-65743, SLPM-65504, SLPM-65505|XEBP_000.06|
+|Cy Girls / COOL GIRL (JAPAN)                   |SLES-82021, SLES-82020, SLUS-20697, SLUS-20854, SLES-82021, SLPM-65506, SLPM-65507, SLPM-65742, SLPM-65743, SLPM-65504, SLPM-65505|XEBP_000.06|
 |Devil May Cry 2                             |SLES-82011, SLPM-65232, SCCS-40002, SLUS-20484, SCCS-40003, SLUS-20627, SLES-82012, SLPM-65233|XEBP_000.07|
 |Dream Audition Super Hit                    |SLPS-20140, SLPS-20141|XEBP_000.08|
 |The Fear                                    |SLPM-65040, SLPM-65041, SLPM-65042, SLPM-65043|XEBP_000.09|

@@ -596,4 +596,5 @@ The following is a list of multi-disc games that do not appear in any of the abo
 |0 Story                                     |SLPM-65002, SLPM-65003|XEBP_000.19|
 |D.C. II P.S. - Da Capo II - Plus Situation  |SLPM-66924, SLPM-66925, SLPM-66922, SLPM-66923, SLPM-55171, SLPM-55172|XEBP_000.20|
 |Densha de go! 3                             |SLPM-62049, SLPM-62050|XEBP_000.21|
-
+|Galaxy Angel II - Mugen Kairou no Kagi      |SLPM-66779, SLPM-66780|XEBP_000.22|
+|Galaxy Angel II - Eigou Kaiki no Toki       |SLPM-55118, SLPM-55119|XEBP_000.23|

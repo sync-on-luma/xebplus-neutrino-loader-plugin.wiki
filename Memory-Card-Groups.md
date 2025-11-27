@@ -306,7 +306,7 @@ This is the single largest memory card group, both in terms of number of games a
 | Game Title                  |Title IDs   |Cross-Game Features                                     |
 |:--------------------------:|:-----------:|:-------------------------------------------------------:|
 |Pro Evolution Soccer        |SCES-50412, SCES-50462, SLES-50412, SLES-50462||
-|Pro Evolution Soccer 2      |SLES-51114, SCES-51114||
+|Pro Evolution Soccer 2      |SLES-51114, SCES-51114|Import options file from PES 1|
 |Pro Evolution Soccer 3      |SCES-51912, SCES-51915, SLES-51912, SLES-51915|Import data from PES 1 & 2|
 |Pro Evolution Soccer 4      |SCES-52760, SCES-52800, SLES-52760, SLES-52800|Import data from PES 3|
 |Pro Evolution Soccer 5      |SCES-53444, SCES-53544, SCES-53545, SLES-53444, SLES-53544, SLES-53545|Import data from PES 4|

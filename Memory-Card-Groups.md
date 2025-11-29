@@ -585,7 +585,7 @@ The following is a list of multi-disc games that do not appear in any of the abo
 |Dream Audition Super Hit                    |SLPS-20140, SLPS-20141|XEBP_000.08|
 |The Fear                                    |SLPM-65040, SLPM-65041, SLPM-65042, SLPM-65043|XEBP_000.09|
 |Grandia III                                 |SCAJ-20141, SLPM-65976, SLPM-85976, SLUS-21334, SLUS-21345|XEBP_000.10|
-|Love Story                                  |SLPM-65002, SLPM-65003|XEBP_000.11|
+|Love Story/0 Story                          |SLPM-65002, SLPM-65003|XEBP_000.11|
 |Ryu ga Gotoku 2                             |SLPM-66602, SLKA-25280, SLKA-25281, SLPM-74301|XEBP_000.12|
 |Onimusha - Dawn of Dreams                   |SLES-82038, SLES-82039, SLUS-21180, SLUS-21362, SCKA-20086, SCKA-20087, SLPM-66275, SLPM-66276, SLPM-74251, SLPM-74232|XEBP_000.13|
 |Shin Sangoku Musou 5 Special                |SLAJ-25104, SLAJ-25105, SLAJ-35007, SLAJ-35008, SLKA-35005, SLKA-35006, SLPM-55082, SLPM-55083, SLPM-74286, SLPM-74287|XEBP_000.14|
@@ -593,7 +593,6 @@ The following is a list of multi-disc games that do not appear in any of the abo
 |Star Ocean 3 - Till the End of Time         |SCPS-55019, SLES-82028, SLES-82029, SLUS-20488, SLUS-20891, SLPM-66478, SLPM-66479, SCAJ-20070, SLPM-65438, SLPM-65439, SLPM-65209|XEBP_000.16|
 |Stepping Selection                          |SLPS-20018, SLPS-20019|XEBP_000.17|
 |Ribbit King Plus                            |SLUS_20837, SLUS_20914|XEBP_000.18|
-|0 Story                                     |SLPM-65002, SLPM-65003|XEBP_000.19|
 |D.C. II P.S. - Da Capo II - Plus Situation  |SLPM-66924, SLPM-66925, SLPM-66922, SLPM-66923, SLPM-55171, SLPM-55172|XEBP_000.20|
 |Densha de go! 3                             |SLPM-62049, SLPM-62050|XEBP_000.21|
 |Galaxy Angel II - Mugen Kairou no Kagi      |SLPM-66779, SLPM-66780|XEBP_000.22|

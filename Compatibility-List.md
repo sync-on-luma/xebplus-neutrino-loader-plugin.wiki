@@ -109,6 +109,7 @@ Multiple devices and title IDs can be listed in their respective columns for eac
 |Ratchet & Clank             |SCUS_971.99|✅    |HDD UDPBD USB|  ❌          |   ❌          |✅             |  ✅    | ❌ | |
 |Ratchet & Clank - Going Commando|SCUS_972.68|✅    |UDPBD USB| ✅         |❌             |❌             | ✅      | ❌| |
 |Ratchet & Clank – Up Your Arsenal|SCUS_973.53|✅    |UDPBD USB| ✅         |❌             |❌             | ✅      | ❌| |
+|Ratchet & Clank 3|SCES_524.56|❌    |UDPBD| ❌         |❌             |❌             | ❌      | ❌| |
 |Ratchet: Deadlocked         |SCUS_974.65|✅    |HDD UDPBD USB| ✅         |❌             |❌             | ✅        | ❌| |
 |Resident Evil 4             |SLUS_211.34|✅    |UDPBD  | ✅         |❌             |✅             | ✅       | ❌| |
 |Road Trip                   |SLUS_203.98|✅    |UDPBD  |❔         |❌             |✅             |❌       |❔|Avoid crashes with Unhook Syscalls (especially with widescreen cheat active).|

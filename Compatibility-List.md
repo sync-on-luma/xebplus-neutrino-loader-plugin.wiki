@@ -25,6 +25,7 @@ Multiple devices and title IDs can be listed in their respective columns for eac
 |Bloody Roar 3               |SLUS_202.12 SLPM-620.55|✅    |HDD UDPBD| ✅         |❌             |❌             | ❌       | ❔||
 |Bomberman Land 3            |SLPM_626.43|✅   |USB | ✅         |❌             |❌             | ❌       | ❌||
 |Breath of Fire Dragon Quarter|SLUS_204.99|✅   |MX4SIO | ✅         |❔             |❔             | ❔       | ❔||
+|Call of Duty: Finest Hour    |SLUS_207.25|✅    |UDPBD  | ❌         |❌             |❌             | ❌       | ❌|Emulate DVD-DL if loading stucks.|
 |Capcom vs SNK 2             |SLUS_202.46|✅    |UDPBD  | ✅         |❌             |❌             | ❌       | ❔||
 |Castlevania Lament of Innocence |SLUS_207.33|✅|MX4SIO | ❔         |❔             |❔             | ❔       | ❔||
 |Crazy Taxi                  |SLUS_202.02|✅    |UDPBD  | ✅         |❌             |❌             | ❌       | ❔||

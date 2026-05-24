@@ -25,7 +25,7 @@ Multiple devices and title IDs can be listed in their respective columns for eac
 |Bloody Roar 3               |SLUS_202.12 SLPM-620.55|✅    |HDD UDPBD| ✅         |❌             |❌             | ❌       | ❔||
 |Bomberman Land 3            |SLPM_626.43|✅   |USB | ✅         |❌             |❌             | ❌       | ❌||
 |Breath of Fire Dragon Quarter|SLUS_204.99|✅   |MX4SIO | ✅         |❔             |❔             | ❔       | ❔||
-|Call of Duty: Finest Hour    |SLUS_207.25|✅    |UDPBD  | ❌         |❌             |❌             | ❌       | ❌|Emulate DVD-DL if loading stucks.|
+|Call of Duty: Finest Hour    |SLUS_207.25|✅    |UDPBD  | ❌         |❌             |❌             | ❌       | ❌|Emulate DVD-DL if game gets stuck loading.|
 |Capcom vs SNK 2             |SLUS_202.46|✅    |UDPBD  | ✅         |❌             |❌             | ❌       | ❔||
 |Castlevania Lament of Innocence |SLUS_207.33|✅|MX4SIO | ❔         |❔             |❔             | ❔       | ❔||
 |Crazy Taxi                  |SLUS_202.02|✅    |UDPBD  | ✅         |❌             |❌             | ❌       | ❔||
@@ -60,7 +60,7 @@ Multiple devices and title IDs can be listed in their respective columns for eac
 |Headhunter                  |SLUS_204.16|✅    |MX4SIO | ❌         |❌             |❌             | ❌       | ❔|Little FMVs stuttering|
 |Hitman: Blood Money         |SLUS_211.08|✅    |MX4SIO MMCE USB| ❌         |❌             |❌             | ❌       | ❌||
 |Hot Shots Tennis|SCUS_976.10|❌    |MX4SIO  | ❌         |✅             |❌             | ✅      |❔ |If enabled, boot logo will show, but game will fail to load.|
-|Hyper Street Fighter II: The Anniversary Edition|SLES_524.44|✅    |UDPBD  | ❌         |❌             |❌             | ❌       | ❔||
+|Hyper Street Fighter II: The Anniversary Edition|SLES_524.44|✅    |UDPBD  | ❌         |❌             |❌             | ❌       | ❌||
 |Ico                         |SCUS_971.13 SCES_507.60|✅    |MX4SIO UDPBD USB|❌            |   ❌          |❌            |  ✅      |❌||
 |Initial D - Special Stage (EN Tr) |SLPM_652.68|✅  |USB|❌          |❌             |❌          | ❌     |❌||
 |Jak & Daxter                |SCUS_971.24|✅    |HDD MX4SIO UDPBD USB|✅         |   ❌          |✅             |  ✅      |❌| |
@@ -80,7 +80,7 @@ Multiple devices and title IDs can be listed in their respective columns for eac
 |Klonoa 2                    |SLUS_201.51 SCES_503.54|✅    |HDD UDPBD USB| ❌           |❌             |❌             | ❌       |❌|Fast reads cause audio issues.|
 |LEGO Star Wars              |SLUS_210.83|✅    |MX4SIO | ✅           |❌             |❌             | ❌       | ❔||
 |LEGO Star Wars              |SLUS_210.83|✅    |MMCE   | ✅           | ✅             |❌             | ❌       | ❌ ||
-|Marvel vs Capcom 2          |SLUS_204.86|✅    |HDD UDPBD| ✅         |❌             |❌             | ❌       | ❔||
+|Marvel vs Capcom 2          |SLUS_204.86|✅    |HDD UDPBD| ✅         |❌             |❌             | ❌       | ❌||
 |MegaMan Anniversary Collection|SLUS_208.33|✅  |UDPBD  | ✅         |❌             |❌             | ❌       | ❔||
 |MegaMan X Collection        |SLUS_213.70|✅    |UDPBD  | ✅         |❌             |❌             | ❌       | ❔||
 |Melty Blood: Act Cadenza    |SLPM_664.38|✅   |UDPBD | ✅ |❌|❌|❌|❔||

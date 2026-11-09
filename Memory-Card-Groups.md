@@ -571,6 +571,12 @@ Note: Previously a multi disc group for Armored Cored: Nexus. Group ID maintaine
 |Armored Core: Nine Breaker|SLUS 21200, SCKA 20047, SLPS 25408, SLES-53819|Import an Armored Core: Nexus save using the "CONVERT" option. As per manual "Only those parts that were available in your Armored Core: Nexus GARAGE are carried over. Parts that were never earned, discovered or purchased from the SHOP in Armored Core: Nexus do not carry over"|
 |Armored Core: Last Raven|SLUS-21338, SLPS 25730, SLPM 68520, SLPS 25462, SLES-53820|Import an Armored Core: Nexus **or** Armored Core: Nine Breaker save using the "CONVERT" option.As per manual "Only those parts that were available in your Armored Core: Nexus or Armored Core: Nine Breaker GARAGE are carried over. Parts that were never earned, discovered or purchased from the SHOP in Armored Core: Nexus or Armored Core: Nine Breaker do not carry over. Tuned parts are reverted to their default status. All converted parts are considered as "Used" and have a reduced sell price. Credits are not carried over."|
 
+#### Group 77 - XEBP_100.76
+| Game Title                  |Title IDs   |Cross-Game Features                                     |
+|:--------------------------:|:-----------:|:-------------------------------------------------------:|
+|Yoshitsune Eiyuuden                 |SLPS-25454||
+|Yoshitsune Eiyuuden Shura             |SLPS-25553|Import items and character development from Yoshitsune Eiyuuden, note that some items have been renamed, if character development is less developed then default they will become default, and items that don't exist won't be transferred.|
+
 ## Multi-Disc Games
 The following is a list of multi-disc games that do not appear in any of the above groups. All title IDs for all discs are listed in the Title IDs field, and together form a single memory card group.
 

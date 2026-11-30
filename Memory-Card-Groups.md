@@ -192,9 +192,9 @@ This is a large memory card group. The total space required for all save files i
 |NCAA Football 2004          |SLUS-20719   |EA Sports Bio.|
 |NCAA Football 2005          |SLUS-20991   |EA Sports Bio.|
 |Tiger Woods PGA Tour 2004   |SCES-51887, SLES-51887, SLUS-20757|EA Sports Bio.|
-|NASCAR Thunder 2004         |SLUS_20754, SLUS_20824|EA Sports Bio.|
+|NASCAR Thunder 2004         |SLUS-20754, SLUS-20824|EA Sports Bio.|
 |MVP Baseball   2004         |SLUS-20868   |EA Sports Bio.|
-|FIFA Soccer 2004            |SLUS-20750, SCES-51953, SCES-51963, SCES-51964, SLES-51953, SLES-51963, SLES-51964,|EA Sports Bio.<br>Play as additional teams from Total Club Manager 2004.|
+|FIFA Soccer 2004            |SLUS-20750, SCES-51953, SCES-51963, SCES-51964, SLES-51953, SLES-51963, SLES-51964|EA Sports Bio.<br>Play as additional teams from Total Club Manager 2004.|
 |Fight Night 2004            |SCES-52374, SLES-52374, SLPM-65587, SLUS-20906|EA Sports Bio.|
 |NHL 2004                    |SCES-51798, SLES-51798, SLUS-20756|EA Sports Bio.|
 |Total Club Manager 2004     |SLES-52022|Export teams to FIFA 2004|
@@ -202,13 +202,13 @@ This is a large memory card group. The total space required for all save files i
 #### Group 25 - XEBP_100.25
 | Game Title                  |Title IDs   |Cross-Game Features                                     |
 |:--------------------------:|:-----------:|:-------------------------------------------------------:|
-|Madden NFL 2002               |SCES_50422, SLES_50422, SLUS-20263, SLPS-25079|Import draft class from NCAA Football 2002.|
+|Madden NFL 2002               |SCES-50422, SLES-50422, SLUS-20263, SLPS-25079|Import draft class from NCAA Football 2002.|
 |NCAA Football 2002            |SLUS-20241   ||
 
 #### Group 26 - XEBP_100.26
 | Game Title                  |Title IDs   |Cross-Game Features                                     |
 |:--------------------------:|:-----------:|:-------------------------------------------------------:|
-|Madden NFL 2003               |SCES_51154, SLES_51154, SLUS-20529, SLPS-25157|Import draft class from NCAA Football 2003.|
+|Madden NFL 2003               |SCES-51154, SLES-51154, SLUS-20529, SLPS-25157|Import draft class from NCAA Football 2003.|
 |NCAA Football 2003            |SLUS-20530   ||
 
 #### Group 27 - XEBP_100.27
@@ -393,8 +393,8 @@ Nickelodeon Cross-Save was a feature present in four Nicktoons games from 2005. 
 #### Group 51 - XEBP_100.51
 | Game Title                  |Title IDs   |Cross-Game Features                                     |
 |:--------------------------:|:-----------:|:-------------------------------------------------------:|
-|Metal Gear Solid 3 - Subsistance            |SLES-82042, SLES-82044, SLES-82046, SLES-82048, SLES-82050, SLES-82052, SLES-82043, SLES-82045, SLES-82047, SLES-82049, SLES-82051, SLES-82053, SLKA-25353, SLKA-25354, SLUS-21243, SLPM-66223, SLPM-66224,SLPM-66220, SLPM-66221, SLPM-66222, SLUS-21359, SLUS-21360, SLPM-66117, SLPM-66118, SLPM-66119|
-|Metal Gear and Metal Gear 2 Solid Snake|SLPM-55237,SLPM-66795, SLPM-66799, SLPM-74258|Unlock boss survival mode if a completed MGS3 - Substance save file is present.|
+|Metal Gear Solid 3 - Subsistance            |SLES-82042, SLES-82044, SLES-82046, SLES-82048, SLES-82050, SLES-82052, SLES-82043, SLES-82045, SLES-82047, SLES-82049, SLES-82051, SLES-82053, SLKA-25353, SLKA-25354, SLUS-21243, SLPM-66223, SLPM-66224, SLPM-66220, SLPM-66221, SLPM-66222, SLUS-21359, SLUS-21360, SLPM-66117, SLPM-66118, SLPM-66119|
+|Metal Gear and Metal Gear 2 Solid Snake|SLPM-55237, SLPM-66795, SLPM-66799, SLPM-74258|Unlock boss survival mode if a completed MGS3 - Substance save file is present.|
 
 #### Group 52 - XEBP_100.52
 This group may be incomplete and / or need to be split into multiple groups. English-language information about this series is sparse and often poorly translated.
@@ -404,13 +404,13 @@ This group may be incomplete and / or need to be split into multiple groups. Eng
 |Mahou Sensei Negima! 2-Jikanme Tatakau Otometachi! Mahora Daiundokai SP|SLPM-66062, SLPM-66063|Alternate costume if trust level is at 9999 and a Negima Part 1 save file is present.|
 |Mahou Sensei Negima! Kagai Jugyou Otome no Dokidoki Beachside|SLPM-66329||
 |Negima!? 3-Jikanme Koi to Mahou to Sekaiju Densetsu|SLPM-66592, SLPM-66593|Unlock swimsuits if Negima Doki Doki beachside save file is present.|
-Negima!? Dream Tactic Yumemiru Otome Princess|SLPM-66704, SLPM-66705|Unlockable items tied to the presence of another save file. Most likely from another game in this group, but unable to verify.|
+|Negima!? Dream Tactic Yumemiru Otome Princess|SLPM-66704, SLPM-66705|Unlockable items tied to the presence of another save file. Most likely from another game in this group, but unable to verify.|
 
 #### Group 53 - XEBP_100.53
 | Game Title                  |Title IDs   |Cross-Game Features                                     |
 |:--------------------------:|:-----------:|:-------------------------------------------------------:|
 |Yakuza                      |SLUS-21348, SLKA-25342, SLPM-66168, SLPM-74253, SLPM-74234||
-|Yakuza 2                    |SLES-55242, SLPM-66602, SLPM-66603 SLKA-25280, SLKA-25281, SLPM-74301, SLPM-74302|Unlock a number of extra items if Yakuza save data is present when starting a new game.|
+|Yakuza 2                    |SLES-55242, SLPM-66602, SLPM-66603, SLKA-25280, SLKA-25281, SLPM-74301, SLPM-74302|Unlock a number of extra items if Yakuza save data is present when starting a new game.|
 
 #### Group 54 - XEBP_100.54
 There is comparatively little information about the Sakura Taisen series available in English, so this group may be inaccurate or incomplete. 
@@ -464,10 +464,10 @@ The cross-game features in this group are region-locked.
 Armored Core Memory Card Group 1
 | Game Title                  |Title IDs   |Cross-Game Features                                     |
 |:--------------------------:|:-----------:|:-------------------------------------------------------:|
-|Armored Core 2              |SCES-50079, SLES-50079, SLPS-25007, SLUS-20014
+|Armored Core 2              |SCES-50079, SLES-50079, SLPS-25007, SLUS-20014||
 |Armored Core 2 - Another Age|SCCS-40011, SCES-50905, SCPS-55024, SLES-50905, SLPS-25040, SLUS-20249, SLPS-73411|Continue an Armored Core 2 save (does not work in PAL versions).|
 |Armored Core 3              |SCES-51399, SCPS-55014, SLES-51399, SLPS-25112, SLUS-20435, SCAJ-20011, SLPS-25169, SLPS-73420, SLPS-73417|Toggle First Person View - Load from a memory card with an Armored Core 2 and/or Armored Core 2: Another Age saved game on it. Pause the game during a mission, arena battle or VS battle, and simultaneously keep pressed (in this order) the L1, R2, down, Square and X. The point of view switches to first person. Pause and then Unpause to go back to default view. |
-|Silent Line: Armored Core	 |SLUS-20644, SLPS 25169, SLKA 25041, SLES-52203|Continue an Armored Core 3 save|
+|Silent Line: Armored Core	 |SLUS-20644, SLPS-25169, SLKA-25041, SLES-52203|Continue an Armored Core 3 save|
 
 
 #### Group 62 - XEBP_100.62
@@ -553,14 +553,14 @@ The cross-game features in this group are region locked.
 #### Group 74 - XEBP_100.74
 | Game Title                  |Title IDs   |Cross-Game Features                                     |
 |:--------------------------:|:-----------:|:-------------------------------------------------------:|
-|The Suffering|SLUS 20636, SLES-52531, SLED-52488, SLES-52439, SLES-51693||
-|The Suffering: Ties That Bind|SLUS 21189, SLES-53528, SLES-53526, SLES-53527, SLED-53627, SLES-53626|Completed save(s) from The Suffering (first game) can carry over to Ties That Bind, which will affect your starting morality and dialogue in the sequel. Game saves of the different endings of The Suffering allows you to decide with which morality to start with|
+|The Suffering|SLUS-20636, SLES-52531, SLED-52488, SLES-52439, SLES-51693||
+|The Suffering: Ties That Bind|SLUS-21189, SLES-53528, SLES-53526, SLES-53527, SLED-53627, SLES-53626|Completed save(s) from The Suffering (first game) can carry over to Ties That Bind, which will affect your starting morality and dialogue in the sequel. Game saves of the different endings of The Suffering allows you to decide with which morality to start with|
 
 #### Group 75 - XEBP_100.75
 | Game Title                  |Title IDs   |Cross-Game Features                                     |
 |:--------------------------:|:-----------:|:-------------------------------------------------------:|
 |Champions of Norrath|SLUS-20565, SLES-52373, SLES-52325||
-|Champions: Return to Arms|SLUS-20973, SLUS 20973, SLES-53039|Characters from the first game Champions of Norrath can be imported into the sequel Champions: Call to Arms with their levels and items, by pressing Triangle to scan memory card at the character creation screen.|
+|Champions: Return to Arms|SLUS-20973, SLUS-20973, SLES-53039|Characters from the first game Champions of Norrath can be imported into the sequel Champions: Call to Arms with their levels and items, by pressing Triangle to scan memory card at the character creation screen.|
 
 #### Group 76 - XEBP_000.01
 Armored Core Memory Card Group 2  
@@ -568,8 +568,8 @@ Note: Previously a multi disc group for Armored Cored: Nexus. Group ID maintaine
 | Game Title                  |Title IDs   |Cross-Game Features                                     |
 |:--------------------------:|:-----------:|:-------------------------------------------------------:|
 |Armored Core: Nexus|SLES-82036, SLPS-25338, SCAJ-20076, SLUS-20986, SLKA-25201, SLPS-73202, SLPS-25339, SLES-82037, SLUS-21079, SLKA-25202, SCAJ-20077, SLPS-73203|
-|Armored Core: Nine Breaker|SLUS 21200, SCKA 20047, SLPS 25408, SLES-53819|Import an Armored Core: Nexus save using the "CONVERT" option. As per manual "Only those parts that were available in your Armored Core: Nexus GARAGE are carried over. Parts that were never earned, discovered or purchased from the SHOP in Armored Core: Nexus do not carry over"|
-|Armored Core: Last Raven|SLUS-21338, SLPS 25730, SLPM 68520, SLPS 25462, SLES-53820|Import an Armored Core: Nexus **or** Armored Core: Nine Breaker save using the "CONVERT" option.As per manual "Only those parts that were available in your Armored Core: Nexus or Armored Core: Nine Breaker GARAGE are carried over. Parts that were never earned, discovered or purchased from the SHOP in Armored Core: Nexus or Armored Core: Nine Breaker do not carry over. Tuned parts are reverted to their default status. All converted parts are considered as "Used" and have a reduced sell price. Credits are not carried over."|
+|Armored Core: Nine Breaker|SLUS-21200, SCKA-20047, SLPS-25408, SLES-53819|Import an Armored Core: Nexus save using the "CONVERT" option. As per manual "Only those parts that were available in your Armored Core: Nexus GARAGE are carried over. Parts that were never earned, discovered or purchased from the SHOP in Armored Core: Nexus do not carry over"|
+|Armored Core: Last Raven|SLUS-21338, SLPS-25730, SLPM-68520, SLPS-25462, SLES-53820|Import an Armored Core: Nexus **or** Armored Core: Nine Breaker save using the "CONVERT" option.As per manual "Only those parts that were available in your Armored Core: Nexus or Armored Core: Nine Breaker GARAGE are carried over. Parts that were never earned, discovered or purchased from the SHOP in Armored Core: Nexus or Armored Core: Nine Breaker do not carry over. Tuned parts are reverted to their default status. All converted parts are considered as "Used" and have a reduced sell price. Credits are not carried over."|
 
 #### Group 77 - XEBP_100.76
 | Game Title                  |Title IDs   |Cross-Game Features                                     |
@@ -598,7 +598,7 @@ The following is a list of multi-disc games that do not appear in any of the abo
 |Space Channel 5 - Special Edition           |SLUS-20806, SLUS-20807|XEBP_000.15|
 |Star Ocean 3 - Till the End of Time         |SCPS-55019, SLES-82028, SLES-82029, SLUS-20488, SLUS-20891, SLPM-66478, SLPM-66479, SCAJ-20070, SLPM-65438, SLPM-65439, SLPM-65209|XEBP_000.16|
 |Stepping Selection                          |SLPS-20018, SLPS-20019|XEBP_000.17|
-|Ribbit King Plus                            |SLUS_20837, SLUS_20914|XEBP_000.18|
+|Ribbit King Plus                            |SLUS-20837, SLUS-20914|XEBP_000.18|
 |D.C. II P.S. - Da Capo II - Plus Situation  |SLPM-66924, SLPM-66925, SLPM-66922, SLPM-66923, SLPM-55171, SLPM-55172|XEBP_000.20|
 |Densha de go! 3                             |SLPM-62049, SLPM-62050|XEBP_000.21|
 |Galaxy Angel II - Mugen Kairou no Kagi      |SLPM-66779, SLPM-66780|XEBP_000.22|
